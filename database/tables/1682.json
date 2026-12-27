@@ -1,0 +1,26 @@
+{
+  "id": 1682,
+  "display": "Charlie Brown Baseball (Original 2026)",
+  "xml": "Charlie Brown Baseball (Original 2026)",
+  "rom": "cbbaseball",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E109",
+    "14": "E122",
+    "25": "E109 Dark_red",
+    "28": "ON Peru",
+    "29": "ON",
+    "31": "on Lawn_green",
+    "33": "E105/E115",
+    "34": "E106",
+    "35": "E107",
+    "36": "E111",
+    "37": "E112",
+    "38": "E113",
+    "72": "on Lawn_green"
+  }
+}

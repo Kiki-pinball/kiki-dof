@@ -1,0 +1,27 @@
+{
+  "id": 1824,
+  "display": "Monster Invasion (Jolotronics 2025)",
+  "xml": "Monster Invasion (Jolotronics 2025)",
+  "rom": "monsterinvasion",
+  "aliases": [],
+  "rules": {
+    "1": "on blink fu500 fd600",
+    "2": "on",
+    "4": "on",
+    "8": "E101",
+    "9": "E102/E120",
+    "14": "E122",
+    "17": "E103",
+    "18": "E104",
+    "28": "on Saddle_brown",
+    "29": "on",
+    "31": "on Midnight_blue",
+    "33": "E105/E113",
+    "34": "E106",
+    "35": "E107",
+    "36": "E111",
+    "37": "E109/E110",
+    "38": "E112",
+    "72": "on Midnight_blue"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "80": {
+    "source": "E108 Gold FD150 AT0 AH100 ADD AS400/",
+    "normalized": "E108 Gold FD150 AT0 AH100 ADD AS400",
+    "dimmed": "E108 LGold FD150 AT0 AH100 ADD AS400"
+  },
+  "81": {
+    "source": "E110 Gold FD150 AT0 AH100 ADD AS400/",
+    "normalized": "E110 Gold FD150 AT0 AH100 ADD AS400",
+    "dimmed": "E110 LGold FD150 AT0 AH100 ADD AS400"
+  },
+  "114": {
+    "source": "E108|E110 Gold FD150 AT0 AH100 ADD AS400/",
+    "normalized": "E108|E110 Gold FD150 AT0 AH100 ADD AS400",
+    "dimmed": "E108|E110 LGold FD150 AT0 AH100 ADD AS400"
+  },
+  "116": {
+    "source": "E108 Gold FD150 AT0 AH100 ADD AS400/",
+    "normalized": "E108 Gold FD150 AT0 AH100 ADD AS400",
+    "dimmed": "E108 LGold FD150 AT0 AH100 ADD AS400"
+  },
+  "117": {
+    "source": "E110 Gold FD150 AT0 AH100 ADD AS400/",
+    "normalized": "E110 Gold FD150 AT0 AH100 ADD AS400",
+    "dimmed": "E110 LGold FD150 AT0 AH100 ADD AS400"
+  },
+  "14": {
+    "source": "E115/E130/E138",
+    "normalized": "E115 I60/E130 I60/E138 I60"
+  },
+  "1": {
+    "source": "E133 Blink fu500 fd600",
+    "normalized": "E133 Blink"
+  },
+  "85": {
+    "source": "ON Gold AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGold AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Gold L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250",
+    "dimmed": "ON LGold L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250"
+  }
+}

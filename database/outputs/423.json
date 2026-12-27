@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Blue AL0 AW34 FU200 FD150 SHPDiamond4 L4/Red AL35 AW30 FU200 FD150 SHPSquarePlop L4/Blue AL65 AW35 FU200 FD150 SHPDiamond4 L4",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "W14 Gray f200 AL0 AT0 AW100 AH15 L1/W28 Orange f200 AL0 AT0 AW100 AH15 L2/E105 Red AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W14 LGray f200 AL0 AT0 AW100 AH15 L1/W28 LOrange f200 AL0 AT0 AW100 AH15 L2/E105 LRed AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W13 Gray f200 AL0 AT0 AW100 AH15 L1/W38 Orange f200 AL0 AT0 AW100 AH15 L2/E106 Red AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W13 LGray f200 AL0 AT0 AW100 AH15 L1/W38 LOrange f200 AL0 AT0 AW100 AH15 L2/E106 LRed AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W14 Gray f200 @flshemulo@ L1/W28 Orange f200 @flshemulo@ L2/E105 Red @flshemulo@ L3/S8 Cyan @flshemuli@ L1/W27 Red f200 @flshemuli@ L2/E107 Red f200 @flshemuli@ L3/W7 Teal 600 4 @flshemuc@ L1/S9 Cyan @flshemuri@ L1/W24 Red f200 @flshemuri@ L2/E108 Red f200 @flshemuri@ L3/W13 Gray f200 @flshemuro@ L1/W38 Orange f200 @flshemuro@ L2/E106 Red @flshemuro@ L3",
+    "dimmed": "W14 LGray f200 @flshemulo@ L1/W28 LOrange f200 @flshemulo@ L2/E105 LRed @flshemulo@ L3/S8 LCyan @flshemuli@ L1/W27 LRed f200 @flshemuli@ L2/E107 LRed f200 @flshemuli@ L3/W7 LTeal 600 4 @flshemuc@ L1/S9 LCyan @flshemuri@ L1/W24 LRed f200 @flshemuri@ L2/E108 LRed f200 @flshemuri@ L3/W13 LGray f200 @flshemuro@ L1/W38 LOrange f200 @flshemuro@ L2/E106 LRed @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S19 Blue AL0 AT0",
+    "dimmed": "S19 LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W14 Gray f200/W28 Orange f200/E105 Red",
+    "dimmed": "W14 CGray f200/W28 COrange f200/E105 CRed"
+  },
+  "24": {
+    "source": "S8 Cyan/W27 Red f200/E107 Red f200",
+    "dimmed": "S8 CCyan/W27 CRed f200/E107 CRed f200"
+  },
+  "25": {
+    "source": "W7 Teal 600 4",
+    "dimmed": "W7 CTeal 600 4"
+  },
+  "26": {
+    "source": "S9 Cyan/W24 Red f200/E108 Red f200",
+    "dimmed": "S9 CCyan/W24 CRed f200/E108 CRed f200"
+  },
+  "27": {
+    "source": "W13 Gray f200/W38 Orange f200/E106 Red",
+    "dimmed": "W13 CGray f200/W38 COrange f200/E106 CRed"
+  }
+}

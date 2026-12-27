@@ -1,0 +1,26 @@
+{
+  "85": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "23": {
+    "source": "E208 Yellow FD200/E126 Red FD200/E203 Green FD200",
+    "dimmed": "E208 CYellow FD200/E126 CRed FD200/E203 CGreen FD200"
+  },
+  "24": {
+    "source": "E208 Yellow FD200/E126 Red FD200/E207 Brown FD200/E203 Green FD400",
+    "dimmed": "E208 CYellow FD200/E126 CRed FD200/E207 CBrown FD200/E203 CGreen FD400"
+  },
+  "25": {
+    "source": "E209 Cyan FD400/E126 Red FD200/E207 Brown FD200/E203|E205 Green FD600",
+    "dimmed": "E209 CCyan FD400/E126 CRed FD200/E207 CBrown FD200/E203|E205 CGreen FD600"
+  },
+  "26": {
+    "source": "E210 Yellow FD200/E126 Red FD200/E207 Brown FD200/E205 Green FD400",
+    "dimmed": "E210 CYellow FD200/E126 CRed FD200/E207 CBrown FD200/E205 CGreen FD400"
+  },
+  "27": {
+    "source": "E210 Yellow FD200/E126 Red FD200/E205 Green FD200",
+    "dimmed": "E210 CYellow FD200/E126 CRed FD200/E205 CGreen FD200"
+  }
+}

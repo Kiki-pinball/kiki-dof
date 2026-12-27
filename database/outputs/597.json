@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Blue AL0 AW19 FU200 FD150 SHPFillBottomTop L6/Red AL20 AW19 FU200 FD150 SHPLeftRight L6/Blue AL40 AW19 FU200 FD150 SHPFillBottomTop L6/Red AL60 AW19 FU200 FD150 SHPLeftRight L6/Blue AL80 AW19 FU200 FD150 SHPFillBottomTop L6",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S2",
+    "normalized": "S2 I60"
+  },
+  "74": {
+    "source": "W33 White AL0 AT0 AW100 AH15 L1/W54 Blue AL0 AT0 AW100 AH15 L2/E101 Red f200 AL0 AT0 AW100 AH15 L3/E104 Blue AL0 AT0 AW100 AH15 L4",
+    "dimmed": "W33 LWhite AL0 AT0 AW100 AH15 L1/W54 LBlue AL0 AT0 AW100 AH15 L2/E101 LRed f200 AL0 AT0 AW100 AH15 L3/E104 LBlue AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "E103 Red f200 AL0 AT0 AW100 AH15 L1/E105 Blue AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E103 LRed f200 AL0 AT0 AW100 AH15 L1/E105 LBlue AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W33 White @flshemulo@ L1/W54 Blue @flshemulo@ L2/E101 Red f200 @flshemulo@ L3/E104 Blue @flshemulo@ L4/W10 Green f200 @flshemuli@ L1/W11 Green f200 @flshemuc@ L1/W43 Red @flshemuc@ L2/E102 Red f200 @flshemuc@ L3/W12 Green f200 @flshemuri@ L1/E103 Red f200 @flshemuro@ L1",
+    "dimmed": "W33 LWhite @flshemulo@ L1/W54 LBlue @flshemulo@ L2/E101 LRed f200 @flshemulo@ L3/E104 LBlue @flshemulo@ L4/W10 LGreen f200 @flshemuli@ L1/W11 LGreen f200 @flshemuc@ L1/W43 LRed @flshemuc@ L2/E102 LRed f200 @flshemuc@ L3/W12 LGreen f200 @flshemuri@ L1/E103 LRed f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W33 White/W54 Blue/E101 Red f200/E104 Blue",
+    "dimmed": "W33 CWhite/W54 CBlue/E101 CRed f200/E104 CBlue"
+  },
+  "24": {
+    "source": "W10 Green f200",
+    "dimmed": "W10 CGreen f200"
+  },
+  "25": {
+    "source": "W11 Green f200/W43 Red/E102 Red f200",
+    "dimmed": "W11 CGreen f200/W43 CRed/E102 CRed f200"
+  },
+  "26": {
+    "source": "W12 Green f200",
+    "dimmed": "W12 CGreen f200"
+  },
+  "27": {
+    "source": "E103 Red f200/E105 Blue",
+    "dimmed": "E103 CRed f200/E105 CBlue"
+  }
+}

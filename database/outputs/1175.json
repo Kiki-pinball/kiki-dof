@@ -1,0 +1,34 @@
+{
+  "76": {
+    "source": "E140 Red @flshemulo@ L1/E141 Orange @flshemulo@ L2/E142 Yellow @flshemulo@ L3/E143 Green @flshemulo@ L4/E144 Cyan @flshemulo@ L5/E145 Blue @flshemulo@ L6/E146 Blue_violet @flshemulo@ L7/E147 Magenta @flshemulo@ L8/E148 White @flshemulo@ L9/E149 Red @flshemuli@ L10/E150 Orange @flshemuli@ L11/E151 Yellow @flshemuli@ L12/E152 Green @flshemuli@ L13/E153 Cyan @flshemuli@ L14/E154 Blue @flshemuli@ L15/E155 Blue_violet @flshemuli@ L16/E156 Magenta @flshemuli@ L17/E157 White @flshemuli@ L18/E158 Red @flshemuc@ L19/E159 Orange @flshemuc@ L20/E160 Yellow @flshemuc@ L21/E161 Green @flshemuc@ L22/E162 Cyan @flshemuc@ L23/E163 Blue @flshemuc@ L24/E164 Blue_violet @flshemuc@ L25/E165 Magenta @flshemuc@ L26/E166 White @flshemuc@ L27/E167 Red @flshemuri@ L28/E168 Orange @flshemuri@ L29/E169 Yellow @flshemuri@ L30/E170 Green @flshemuri@ L31/E171 Cyan @flshemuri@ L32/E172 Blue @flshemuri@ L33/E173 Blue_violet @flshemuri@ L34/E174 Magenta @flshemuri@ L35/E175 White @flshemuri@ L36/E176 Red @flshemuro@ L37/E177 Orange @flshemuro@ L38/E178 Yellow @flshemuro@ L39/E179 Green @flshemuro@ L40/E180 Cyan @flshemuro@ L41/E181 Blue @flshemuro@ L42/E182 Blue_violet @flshemuro@ L43/E183 Magenta @flshemuro@ L44/E184 White @flshemuro@ L45",
+    "dimmed": "E140 LRed @flshemulo@ L1/E141 LOrange @flshemulo@ L2/E142 LYellow @flshemulo@ L3/E143 LGreen @flshemulo@ L4/E144 LCyan @flshemulo@ L5/E145 LBlue @flshemulo@ L6/E146 LBlue_violet @flshemulo@ L7/E147 LMagenta @flshemulo@ L8/E148 LWhite @flshemulo@ L9/E149 LRed @flshemuli@ L10/E150 LOrange @flshemuli@ L11/E151 LYellow @flshemuli@ L12/E152 LGreen @flshemuli@ L13/E153 LCyan @flshemuli@ L14/E154 LBlue @flshemuli@ L15/E155 LBlue_violet @flshemuli@ L16/E156 LMagenta @flshemuli@ L17/E157 LWhite @flshemuli@ L18/E158 LRed @flshemuc@ L19/E159 LOrange @flshemuc@ L20/E160 LYellow @flshemuc@ L21/E161 LGreen @flshemuc@ L22/E162 LCyan @flshemuc@ L23/E163 LBlue @flshemuc@ L24/E164 LBlue_violet @flshemuc@ L25/E165 LMagenta @flshemuc@ L26/E166 LWhite @flshemuc@ L27/E167 LRed @flshemuri@ L28/E168 LOrange @flshemuri@ L29/E169 LYellow @flshemuri@ L30/E170 LGreen @flshemuri@ L31/E171 LCyan @flshemuri@ L32/E172 LBlue @flshemuri@ L33/E173 LBlue_violet @flshemuri@ L34/E174 LMagenta @flshemuri@ L35/E175 LWhite @flshemuri@ L36/E176 LRed @flshemuro@ L37/E177 LOrange @flshemuro@ L38/E178 LYellow @flshemuro@ L39/E179 LGreen @flshemuro@ L40/E180 LCyan @flshemuro@ L41/E181 LBlue @flshemuro@ L42/E182 LBlue_violet @flshemuro@ L43/E183 LMagenta @flshemuro@ L44/E184 LWhite @flshemuro@ L45"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "E140 Red/E141 Orange/E142 Yellow/E143 Green/E144 Cyan/E145 Blue/E146 Blue_violet/E147 Magenta/E148 White",
+    "dimmed": "E140 CRed/E141 COrange/E142 CYellow/E143 CGreen/E144 CCyan/E145 CBlue/E146 CBlue_violet/E147 CMagenta/E148 CWhite"
+  },
+  "24": {
+    "source": "E149 Red/E150 Orange/E151 Yellow/E152 Green/E153 Cyan/E154 Blue/E155 Blue_violet/E156 Magenta/E157 White",
+    "dimmed": "E149 CRed/E150 COrange/E151 CYellow/E152 CGreen/E153 CCyan/E154 CBlue/E155 CBlue_violet/E156 CMagenta/E157 CWhite"
+  },
+  "25": {
+    "source": "E158 Red/E159 Orange/E160 Yellow/E161 Green/E162 Cyan/E163 Blue/E164 Blue_violet/E165 Magenta/E166 White",
+    "dimmed": "E158 CRed/E159 COrange/E160 CYellow/E161 CGreen/E162 CCyan/E163 CBlue/E164 CBlue_violet/E165 CMagenta/E166 CWhite"
+  },
+  "26": {
+    "source": "E167 Red/E168 Orange/E169 Yellow/E170 Green/E171 Cyan/E172 Blue/E173 Blue_violet/E174 Magenta/E175 White",
+    "dimmed": "E167 CRed/E168 COrange/E169 CYellow/E170 CGreen/E171 CCyan/E172 CBlue/E173 CBlue_violet/E174 CMagenta/E175 CWhite"
+  },
+  "27": {
+    "source": "E176 Red/E177 Orange/E178 Yellow/E179 Green/E180 Cyan/E181 Blue/E182 Blue_violet/E183 Magenta/E184 White",
+    "dimmed": "E176 CRed/E177 COrange/E178 CYellow/E179 CGreen/E180 CCyan/E181 CBlue/E182 CBlue_violet/E183 CMagenta/E184 CWhite"
+  }
+}

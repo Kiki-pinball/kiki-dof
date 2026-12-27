@@ -1,0 +1,62 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd600",
+    "normalized": "E200 Blink"
+  },
+  "74": {
+    "source": "E204 Blue AT0 AL20 AW10 AH100",
+    "dimmed": "E204 LBlue AT0 AL20 AW10 AH100"
+  },
+  "75": {
+    "source": "E206 Blue AT0 AL20 AW10 AH100",
+    "dimmed": "E206 LBlue AT0 AL20 AW10 AH100"
+  },
+  "76": {
+    "source": "E205 White @flshemulo@ L1/E207 Red @flshemulo@ L2/E211 Red f200 @flshemulo@ L3/E215 Blue w300 f200 @flshemulo@ L4/E216 Lime @flshemulo@ L5/E219 Magenta f400 @flshemulo@ L6/E221 Magenta f200 @flshemulo@ L7/E240 Blue f200 @flshemulo@ L8/E250 Blue w600 f200 @flshemulo@ L9/E260 Deep_pink w300 f200 @flshemulo@ L10/E206 White @flshemuli@ L11/E210 Blue w150 f200 @flshemuli@ L12/E212 Red w150 f200 @flshemuli@ L13/E215 Blue w150 f200 @flshemuli@ L14/E217 Magenta f200 @flshemuli@ L15/E241 Blue f200 @flshemuli@ L16/E250 Medium_blue w450 f200 @flshemuli@ L17/E260 Dark_violet w150 f200 @flshemuli@ L18/E204 White @flshemuc@ L19/E206 White @flshemuc@ L20/E209 Blue f200 @flshemuc@ L21/E212 Red w300 f200 @flshemuc@ L22/E214 Blue w300 f200 @flshemuc@ L23/E215 Blue f200 @flshemuc@ L24/E242 Blue f200 @flshemuc@ L25/E250 Dodger_blue w300 f200 @flshemuc@ L26/E260 Blue f200 @flshemuc@ L27/E204 White @flshemuri@ L28/E210 Blue w150 f200 @flshemuri@ L29/E214 Blue w150 f200 @flshemuri@ L30/E215 Blue w150 f200 @flshemuri@ L31/E218 Magenta f200 @flshemuri@ L32/E243 Blue f200 @flshemuri@ L33/E250 Aqua w150 f200 @flshemuri@ L34/E260 Dark_violet w150 f200 @flshemuri@ L35/E203 White @flshemuro@ L36/E208 Red @flshemuro@ L37/E213 Blue f200 @flshemuro@ L38/E215 Blue w300 f200 @flshemuro@ L39/E220 Magenta f400 @flshemuro@ L40/E222 Red f200 @flshemuro@ L41/E244 Blue f200 @flshemuro@ L42/E250 White f200 @flshemuro@ L43/E260 Deep_pink w300 f200 @flshemuro@ L44",
+    "dimmed": "E205 LWhite @flshemulo@ L1/E207 LRed @flshemulo@ L2/E211 LRed f200 @flshemulo@ L3/E215 LBlue w300 f200 @flshemulo@ L4/E216 LLime @flshemulo@ L5/E219 LMagenta f400 @flshemulo@ L6/E221 LMagenta f200 @flshemulo@ L7/E240 LBlue f200 @flshemulo@ L8/E250 LBlue w600 f200 @flshemulo@ L9/E260 LDeep_pink w300 f200 @flshemulo@ L10/E206 LWhite @flshemuli@ L11/E210 LBlue w150 f200 @flshemuli@ L12/E212 LRed w150 f200 @flshemuli@ L13/E215 LBlue w150 f200 @flshemuli@ L14/E217 LMagenta f200 @flshemuli@ L15/E241 LBlue f200 @flshemuli@ L16/E250 LMedium_blue w450 f200 @flshemuli@ L17/E260 LDark_violet w150 f200 @flshemuli@ L18/E204 LWhite @flshemuc@ L19/E206 LWhite @flshemuc@ L20/E209 LBlue f200 @flshemuc@ L21/E212 LRed w300 f200 @flshemuc@ L22/E214 LBlue w300 f200 @flshemuc@ L23/E215 LBlue f200 @flshemuc@ L24/E242 LBlue f200 @flshemuc@ L25/E250 LDodger_blue w300 f200 @flshemuc@ L26/E260 LBlue f200 @flshemuc@ L27/E204 LWhite @flshemuri@ L28/E210 LBlue w150 f200 @flshemuri@ L29/E214 LBlue w150 f200 @flshemuri@ L30/E215 LBlue w150 f200 @flshemuri@ L31/E218 LMagenta f200 @flshemuri@ L32/E243 LBlue f200 @flshemuri@ L33/E250 LAqua w150 f200 @flshemuri@ L34/E260 LDark_violet w150 f200 @flshemuri@ L35/E203 LWhite @flshemuro@ L36/E208 LRed @flshemuro@ L37/E213 LBlue f200 @flshemuro@ L38/E215 LBlue w300 f200 @flshemuro@ L39/E220 LMagenta f400 @flshemuro@ L40/E222 LRed f200 @flshemuro@ L41/E244 LBlue f200 @flshemuro@ L42/E250 LWhite f200 @flshemuro@ L43/E260 LDeep_pink w300 f200 @flshemuro@ L44"
+  },
+  "86": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E201 Blue AL0 AT0 AW100 AH100/E202 White AL0 AT0 AW100 AH100",
+    "dimmed": "E201 LBlue AL0 AT0 AW100 AH100/E202 LWhite AL0 AT0 AW100 AH100"
+  },
+  "20": {
+    "source": "E205 White/E207 Red/E210 Blue w150 f200/E211 Red f200/E215 Blue w150 f200/E217 Magenta f200/E219 Magenta f400/E221 Magenta f200/E240 Blue f200/E241 Blue f200/E250 Blue w600 f200/E260 Dark_violet w150 f200",
+    "dimmed": "E205 CWhite/E207 CRed/E210 CBlue w150 f200/E211 CRed f200/E215 CBlue w150 f200/E217 CMagenta f200/E219 CMagenta f400/E221 CMagenta f200/E240 CBlue f200/E241 CBlue f200/E250 CBlue w600 f200/E260 CDark_violet w150 f200"
+  },
+  "21": {
+    "source": "E204 White/E206 White/E209 Blue f200/E212 Red w150 f200/E214 Blue w150 f200/E215 Blue f200/E242 Blue f200/E250 Dodger_blue w300 f200/E260 Blue f200",
+    "dimmed": "E204 CWhite/E206 CWhite/E209 CBlue f200/E212 CRed w150 f200/E214 CBlue w150 f200/E215 CBlue f200/E242 CBlue f200/E250 CDodger_blue w300 f200/E260 CBlue f200"
+  },
+  "22": {
+    "source": "E203 White/E208 Red/E210 Blue w150 f200/E213 Blue f200/E215 Blue w150 f200/E218 Magenta f200/E220 Magenta f400/E222 Red f200/E243 Blue f200/E244 Blue f200/E250 White f200/E260 Dark_violet w150 f200",
+    "dimmed": "E203 CWhite/E208 CRed/E210 CBlue w150 f200/E213 CBlue f200/E215 CBlue w150 f200/E218 CMagenta f200/E220 CMagenta f400/E222 CRed f200/E243 CBlue f200/E244 CBlue f200/E250 CWhite f200/E260 CDark_violet w150 f200"
+  },
+  "23": {
+    "source": "E205 White/E207 Red/E211 Red f200/E215 Blue w300 f200/E216 Lime/E219 Magenta f400/E221 Magenta f200/E240 Blue f200/E250 Blue w600 f200/E260 Deep_pink w300 f200",
+    "dimmed": "E205 CWhite/E207 CRed/E211 CRed f200/E215 CBlue w300 f200/E216 CLime/E219 CMagenta f400/E221 CMagenta f200/E240 CBlue f200/E250 CBlue w600 f200/E260 CDeep_pink w300 f200"
+  },
+  "24": {
+    "source": "E206 White/E210 Blue w150 f200/E212 Red w150 f200/E215 Blue w150 f200/E217 Magenta f200/E241 Blue f200/E250 Medium_blue w450 f200/E260 Dark_violet w150 f200",
+    "dimmed": "E206 CWhite/E210 CBlue w150 f200/E212 CRed w150 f200/E215 CBlue w150 f200/E217 CMagenta f200/E241 CBlue f200/E250 CMedium_blue w450 f200/E260 CDark_violet w150 f200"
+  },
+  "25": {
+    "source": "E204 White/E206 White/E209 Blue f200/E212 Red w300 f200/E214 Blue w300 f200/E215 Blue f200/E242 Blue f200/E250 Dodger_blue w300 f200/E260 Blue f200",
+    "dimmed": "E204 CWhite/E206 CWhite/E209 CBlue f200/E212 CRed w300 f200/E214 CBlue w300 f200/E215 CBlue f200/E242 CBlue f200/E250 CDodger_blue w300 f200/E260 CBlue f200"
+  },
+  "26": {
+    "source": "E204 White/E210 Blue w150 f200/E214 Blue w150 f200/E215 Blue w150 f200/E218 Magenta f200/E243 Blue f200/E250 Aqua w150 f200/E260 Dark_violet w150 f200",
+    "dimmed": "E204 CWhite/E210 CBlue w150 f200/E214 CBlue w150 f200/E215 CBlue w150 f200/E218 CMagenta f200/E243 CBlue f200/E250 CAqua w150 f200/E260 CDark_violet w150 f200"
+  },
+  "27": {
+    "source": "E203 White/E208 Red/E213 Blue f200/E215 Blue w300 f200/E220 Magenta f400/E222 Red f200/E244 Blue f200/E250 White f200/E260 Deep_pink w300 f200",
+    "dimmed": "E203 CWhite/E208 CRed/E213 CBlue f200/E215 CBlue w300 f200/E220 CMagenta f400/E222 CRed f200/E244 CBlue f200/E250 CWhite f200/E260 CDeep_pink w300 f200"
+  }
+}

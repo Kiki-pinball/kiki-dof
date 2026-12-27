@@ -1,0 +1,13 @@
+{
+  "id": 1424,
+  "display": "Williams The Addams Family",
+  "xml": "Williams The Addams Family",
+  "rom": "fx_wms_addams",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

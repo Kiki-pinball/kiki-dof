@@ -1,0 +1,10 @@
+{
+  "14": {
+    "source": "E128",
+    "normalized": "E128 I60"
+  },
+  "1": {
+    "source": "E130 Blink fu500 fd600",
+    "normalized": "E130 Blink"
+  }
+}

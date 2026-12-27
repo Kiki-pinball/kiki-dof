@@ -1,0 +1,54 @@
+{
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "1": {
+    "source": "On Blink fu500 fd600",
+    "normalized": "On Blink"
+  },
+  "80": {
+    "source": "E103 Green AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E105 Blue 400 2 L96 AH80 AT0 AFDEN15 AFMIN100 AFMAX200/E531/E108 Red 50 AH100 ADU AS300/E109 Gold 60 AW100 AH100 ADD AS300",
+    "dimmed": "E103 LGreen AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E105 LBlue 400 2 L96 AH80 AT0 AFDEN15 AFMIN100 AFMAX200/E531/E108 LRed 50 AH100 ADU AS300/E109 LGold 60 AW100 AH100 ADD AS300"
+  },
+  "81": {
+    "source": "E103 Green AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E105 Blue 400 2 L96 AH80 AT0 AFDEN15 AFMIN100 AFMAX200/E531/E108 Red 50 AH100 ADU AS300/E109 Gold 60 AW100 AH100 ADD AS300",
+    "dimmed": "E103 LGreen AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E105 LBlue 400 2 L96 AH80 AT0 AFDEN15 AFMIN100 AFMAX200/E531/E108 LRed 50 AH100 ADU AS300/E109 LGold 60 AW100 AH100 ADD AS300"
+  },
+  "85": {
+    "source": "ON Green_yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen_yellow AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON White AL0 AT0",
+    "dimmed": "ON LWhite AL0 AT0"
+  },
+  "23": {
+    "source": "E103 Yellow w400 f200/E107 Green w400 f200/E108 White fd800/E116 Blue f200/E109 Blue w400 f200/E105 White w400 f200",
+    "dimmed": "E103 CYellow w400 f200/E107 CGreen w400 f200/E108 CWhite fd800/E116 CBlue f200/E109 CBlue w400 f200/E105 CWhite w400 f200"
+  },
+  "24": {
+    "source": "E107 Green w400 f200/E103 Yellow w400 f200/E108 White fd800/E116 Blue f200/E109 Blue w400 f200/E105 White w400 f200",
+    "dimmed": "E107 CGreen w400 f200/E103 CYellow w400 f200/E108 CWhite fd800/E116 CBlue f200/E109 CBlue w400 f200/E105 CWhite w400 f200"
+  },
+  "25": {
+    "source": "E108 White fd800/E116 Blue f200/E107 Green w400 f200/E103 Yellow w400 f200/E116 Blue f200/E109 Blue w400 f200/E105 White w400 f200",
+    "dimmed": "E108 CWhite fd800/E116 CBlue f200/E107 CGreen w400 f200/E103 CYellow w400 f200/E116 CBlue f200/E109 CBlue w400 f200/E105 CWhite w400 f200"
+  },
+  "26": {
+    "source": "E109 Blue w400 f200/E103 Yellow w400 f200/E107 Green w400 f200/E108 White fd800/E116 Blue f200/E105 White w400 f200",
+    "dimmed": "E109 CBlue w400 f200/E103 CYellow w400 f200/E107 CGreen w400 f200/E108 CWhite fd800/E116 CBlue f200/E105 CWhite w400 f200"
+  },
+  "27": {
+    "source": "E105 White w400 f200/E109 Blue w400 f200/E103 Yellow w400 f200/E107 Green w400 f200/E108 White fd800/E116 Blue f200",
+    "dimmed": "E105 CWhite w400 f200/E109 CBlue w400 f200/E103 CYellow w400 f200/E107 CGreen w400 f200/E108 CWhite fd800/E116 CBlue f200"
+  }
+}

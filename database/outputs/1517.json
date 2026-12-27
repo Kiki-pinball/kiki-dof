@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "23": {
+    "source": "E203 blue",
+    "dimmed": "E203 Cblue"
+  },
+  "24": {
+    "source": "E207 red/E229",
+    "dimmed": "E207 Cred/E229"
+  },
+  "25": {
+    "source": "E208 red/E230 white",
+    "dimmed": "E208 Cred/E230 Cwhite"
+  },
+  "26": {
+    "source": "E209 red/E211 yellow/E231 green",
+    "dimmed": "E209 Cred/E211 Cyellow/E231 Cgreen"
+  },
+  "27": {
+    "source": "E205 blue",
+    "dimmed": "E205 Cblue"
+  }
+}

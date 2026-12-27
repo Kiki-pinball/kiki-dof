@@ -1,0 +1,13 @@
+{
+  "id": 994,
+  "display": "Aqua Teen Hunger Force",
+  "xml": "Aqua Teen Hunger Force",
+  "rom": "athf",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

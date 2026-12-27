@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "ON blink fu500 fd600",
+    "normalized": "ON blink"
+  },
+  "23": {
+    "source": "E109 red/E108 red",
+    "dimmed": "E109 Cred/E108 Cred"
+  },
+  "24": {
+    "source": "E107 red/E106 red",
+    "dimmed": "E107 Cred/E106 Cred"
+  },
+  "25": {
+    "source": "E105 red/E111 yellow",
+    "dimmed": "E105 Cred/E111 Cyellow"
+  },
+  "26": {
+    "source": "E112 yellow/E113 yellow",
+    "dimmed": "E112 Cyellow/E113 Cyellow"
+  },
+  "27": {
+    "source": "E114 yellow/E115 yellow",
+    "dimmed": "E114 Cyellow/E115 Cyellow"
+  }
+}

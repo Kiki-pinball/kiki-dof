@@ -1,0 +1,13 @@
+{
+  "id": 1075,
+  "display": "Rapid Fire",
+  "xml": "Rapid Fire",
+  "rom": "rapidfir",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

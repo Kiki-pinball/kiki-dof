@@ -1,0 +1,13 @@
+{
+  "id": 1013,
+  "display": "FP: Iron Man - Ultimate Pro",
+  "xml": "FP: Iron Man - Ultimate Pro",
+  "rom": "fp_ironman_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

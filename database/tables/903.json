@@ -1,0 +1,13 @@
+{
+  "id": 903,
+  "display": "FP: Wacky Races",
+  "xml": "FP: Wacky Races",
+  "rom": "fp_wackyraces",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

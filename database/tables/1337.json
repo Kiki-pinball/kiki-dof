@@ -1,0 +1,13 @@
+{
+  "id": 1337,
+  "display": "FP: DOF - Test Config",
+  "xml": "FP: DOF - Test Config",
+  "rom": "FP_DOF_TEST",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

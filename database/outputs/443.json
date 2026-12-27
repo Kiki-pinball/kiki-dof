@@ -1,0 +1,71 @@
+{
+  "75": {
+    "source": "E106 Red AL0 AT0 AW100 AH15 L1/E110 Chart_reuse w400 f200 AL0 AT0 AW100 AH15 L2/E112 Yellow f200 AL0 AT0 AW100 AH15 L3/",
+    "normalized": "E106 Red AL0 AT0 AW100 AH15 L1/E110 Chart_reuse w400 f200 AL0 AT0 AW100 AH15 L2/E112 Yellow f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E106 LRed AL0 AT0 AW100 AH15 L1/E110 LChart_reuse w400 f200 AL0 AT0 AW100 AH15 L2/E112 LYellow f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "87": {
+    "source": "White L6 AT0 AH20 F50 BLINK BPW10 ASDR/Chart_reuse L7 AT0 AH20 F50 BLINK BPW10 ASDL/White L6 AT80 AH20 F50 BLINK BPW10 ASDL/Chart_reuse L7 AT80 AH20 F50 BLINK BPW10 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "1": {
+    "source": "E116 Blink fu500 fd600",
+    "normalized": "E116 Blink"
+  },
+  "74": {
+    "source": "E110 Chart_reuse w400 f200 AL0 AT0 AW100 AH15 L1/E113 Red f200 AL0 AT0 AW100 AH15 L2/E117 Chart_reuse f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E110 LChart_reuse w400 f200 AL0 AT0 AW100 AH15 L1/E113 LRed f200 AL0 AT0 AW100 AH15 L2/E117 LChart_reuse f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "E110 Chart_reuse w400 f200 @flshemulo@ L1/E113 Red f200 @flshemulo@ L2/E117 Chart_reuse f200 @flshemulo@ L3/E103 White @flshemuli@ L1/E110 Yellow w200 f200 @flshemuli@ L2/E114 Yellow f200 @flshemuli@ L3/E118 Chart_reuse f200 @flshemuli@ L4/E120 Red f200 @flshemuli@ L5/E105 Red @flshemuc@ L1/E108 White fd800 @flshemuc@ L2/E110 Royal_blue f200 @flshemuc@ L3/E119 Chart_reuse f200 @flshemuc@ L4/E104 Pink @flshemuri@ L1/E110 Yellow w200 f200 @flshemuri@ L2/E111 Yellow f200 @flshemuri@ L3/E121 Red f200 @flshemuri@ L4/E106 Red @flshemuro@ L1/E110 Chart_reuse w400 f200 @flshemuro@ L2/E112 Yellow f200 @flshemuro@ L3",
+    "dimmed": "E110 LChart_reuse w400 f200 @flshemulo@ L1/E113 LRed f200 @flshemulo@ L2/E117 LChart_reuse f200 @flshemulo@ L3/E103 LWhite @flshemuli@ L1/E110 LYellow w200 f200 @flshemuli@ L2/E114 LYellow f200 @flshemuli@ L3/E118 LChart_reuse f200 @flshemuli@ L4/E120 LRed f200 @flshemuli@ L5/E105 LRed @flshemuc@ L1/E108 LWhite fd800 @flshemuc@ L2/E110 LRoyal_blue f200 @flshemuc@ L3/E119 LChart_reuse f200 @flshemuc@ L4/E104 LPink @flshemuri@ L1/E110 LYellow w200 f200 @flshemuri@ L2/E111 LYellow f200 @flshemuri@ L3/E121 LRed f200 @flshemuri@ L4/E106 LRed @flshemuro@ L1/E110 LChart_reuse w400 f200 @flshemuro@ L2/E112 LYellow f200 @flshemuro@ L3"
+  },
+  "80": {
+    "source": "E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "81": {
+    "source": "E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "85": {
+    "source": "ON Chart_reuse AT0 AL0 AW100 AH100",
+    "dimmed": "ON LChart_reuse AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "On White AL0 AT0",
+    "dimmed": "On LWhite AL0 AT0"
+  },
+  "116": {
+    "source": "E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "117": {
+    "source": "E108 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E108 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "23": {
+    "source": "E131 White/E110 Chart_reuse w400 f200/E113 Red f200/E117 Chart_reuse f200",
+    "dimmed": "E131 CWhite/E110 CChart_reuse w400 f200/E113 CRed f200/E117 CChart_reuse f200"
+  },
+  "24": {
+    "source": "E110 Yellow w200 f200/E114 Yellow f200/E118 Chart_reuse f200/E120 Red f200",
+    "dimmed": "E110 CYellow w200 f200/E114 CYellow f200/E118 CChart_reuse f200/E120 CRed f200"
+  },
+  "25": {
+    "source": "E133 Red/E108 White fd800/E110 Royal_blue f200/E119 Chart_reuse f200",
+    "dimmed": "E133 CRed/E108 CWhite fd800/E110 CRoyal_blue f200/E119 CChart_reuse f200"
+  },
+  "26": {
+    "source": "E134 Red/E110 Yellow w200 f200/E111 Yellow f200/E121 Red f200",
+    "dimmed": "E134 CRed/E110 CYellow w200 f200/E111 CYellow f200/E121 CRed f200"
+  },
+  "27": {
+    "source": "E132 Pink/E110 Chart_reuse w400 f200/E112 Yellow f200",
+    "dimmed": "E132 CPink/E110 CChart_reuse w400 f200/E112 CYellow f200"
+  }
+}

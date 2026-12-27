@@ -1,0 +1,70 @@
+{
+  "87": {
+    "source": "Orange L8 AT0 AH20 F50 BLINK BPW10 ASDR/Forest_green L9 AT0 AH20 F50 BLINK BPW10 ASDL/Orange L8 AT80 AH20 F50 BLINK BPW10 ASDL/Forest_green L9 AT80 AH20 F50 BLINK BPW10 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E128",
+    "normalized": "E128 I60"
+  },
+  "1": {
+    "source": "E129 Blink fu500 fd600",
+    "normalized": "E129 Blink"
+  },
+  "74": {
+    "source": "E107 Gold AL0 AT0 AW100 AH15 L1/E120 Red AL0 AT0 AW100 AH15 L2/E122 Gold AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E107 LGold AL0 AT0 AW100 AH15 L1/E120 LRed AL0 AT0 AW100 AH15 L2/E122 LGold AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "E106 Gold AL0 AT0 AW100 AH15 L1/E108 Gold AL0 AT0 AW100 AH15 L2/E121 Red AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E106 LGold AL0 AT0 AW100 AH15 L1/E108 LGold AL0 AT0 AW100 AH15 L2/E121 LRed AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "E107 Gold @flshemulo@ L1/E120 Red @flshemulo@ L2/E122 Gold @flshemulo@ L3/E103 Peru @flshemuli@ L1/E105 Gold @flshemuc@ L1/E113 Gray fd800 @flshemuc@ L2/E104 Peru @flshemuri@ L1/E106 Gold @flshemuro@ L1/E108 Gold @flshemuro@ L2/E121 Red @flshemuro@ L3",
+    "dimmed": "E107 LGold @flshemulo@ L1/E120 LRed @flshemulo@ L2/E122 LGold @flshemulo@ L3/E103 LPeru @flshemuli@ L1/E105 LGold @flshemuc@ L1/E113 LGray fd800 @flshemuc@ L2/E104 LPeru @flshemuri@ L1/E106 LGold @flshemuro@ L1/E108 LGold @flshemuro@ L2/E121 LRed @flshemuro@ L3"
+  },
+  "80": {
+    "source": "E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "81": {
+    "source": "E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "85": {
+    "source": "ON Forest_green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LForest_green AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Orange AL0 AT0",
+    "dimmed": "ON LOrange AL0 AT0"
+  },
+  "116": {
+    "source": "E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "117": {
+    "source": "E113 Gray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E113 LGray AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "23": {
+    "source": "E107 Gold/E120 Red/E122",
+    "dimmed": "E107 CGold/E120 CRed/E122"
+  },
+  "24": {
+    "source": "E103 Peru",
+    "dimmed": "E103 CPeru"
+  },
+  "25": {
+    "source": "E105 Gold/E113 Gray fd800",
+    "dimmed": "E105 CGold/E113 CGray fd800"
+  },
+  "26": {
+    "source": "E104 Peru",
+    "dimmed": "E104 CPeru"
+  },
+  "27": {
+    "source": "E106 Gold/E108 Gold/E121 Red",
+    "dimmed": "E106 CGold/E108 CGold/E121 CRed"
+  }
+}

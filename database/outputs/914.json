@@ -1,0 +1,34 @@
+{
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "76": {
+    "source": "W42 Cyan f200 @flshemulo@ L3/E201 Yellow @flshemuli@ L4/W52 Cyan f200 @flshemuli@ L5/W30 Cyan @flshemuc@ L6/W62 Cyan f200 @flshemuc@ L7/E202 Yellow @flshemuri@ L8/E204 Orange @flshemuro@ L9",
+    "dimmed": "W42 LCyan f200 @flshemulo@ L3/E201 LYellow @flshemuli@ L4/W52 LCyan f200 @flshemuli@ L5/W30 LCyan @flshemuc@ L6/W62 LCyan f200 @flshemuc@ L7/E202 LYellow @flshemuri@ L8/E204 LOrange @flshemuro@ L9"
+  },
+  "96": {
+    "source": "S10 Pink AL0 AT0",
+    "dimmed": "S10 LPink AL0 AT0"
+  },
+  "23": {
+    "source": "W42 Cyan f200",
+    "dimmed": "W42 CCyan f200"
+  },
+  "24": {
+    "source": "E201 Yellow/W52 Cyan f200",
+    "dimmed": "E201 CYellow/W52 CCyan f200"
+  },
+  "25": {
+    "source": "W30 Cyan/W62 Cyan f200",
+    "dimmed": "W30 CCyan/W62 CCyan f200"
+  },
+  "26": {
+    "source": "E202 Yellow",
+    "dimmed": "E202 CYellow"
+  },
+  "27": {
+    "source": "E204 Orange",
+    "dimmed": "E204 COrange"
+  }
+}

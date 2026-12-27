@@ -1,0 +1,13 @@
+{
+  "id": 1418,
+  "display": "Journey to Hiigara",
+  "xml": "Journey to Hiigara",
+  "rom": "fx_hiigara Homeworld",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

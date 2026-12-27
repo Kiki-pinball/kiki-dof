@@ -1,0 +1,33 @@
+{
+  "id": 1119,
+  "display": "Soccer",
+  "xml": "Soccer",
+  "rom": "Soccer1964",
+  "aliases": [],
+  "rules": {
+    "1": "E232 Blink",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E201",
+    "9": "E202",
+    "10": "E208|E210|E211|E212|E213|E214|E215",
+    "17": "E203",
+    "18": "E205/E130/E233",
+    "20": "E203 Yellow/E205 Yellow W200/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Red/E238 Green W300",
+    "21": "E203|E205 Yellow W100/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Yellow/E238 Green W100",
+    "22": "E203 Yellow W200/E205 Yellow/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Red/E238 Green W300",
+    "23": "E203 Yellow/E205 Yellow W200/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Red/E238 Green W300",
+    "24": "E203 Yellow W50/E205 Yellow W150/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Yellow/E238 Green W200",
+    "25": "E203|E205 Yellow W100/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Red/E238 Green W100",
+    "26": "E203 Yellow W150/E205 Yellow W50/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Yellow/E238 Green W200",
+    "27": "E203 Yellow W200/E205 Yellow/E228|E220 Yellow FD400/E208|E210|E211|E212|E213|E214|E215 Red/E238 Green W300",
+    "28": "ON Silver",
+    "29": "ON",
+    "37": "E208|E210|E211|E212|E213|E214|E215",
+    "69": "E234",
+    "70": "E235",
+    "71": "E236",
+    "85": "ON Silver AT0 AL0 AW100 AH100"
+  }
+}

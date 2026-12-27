@@ -1,0 +1,13 @@
+{
+  "id": 1415,
+  "display": "Wrath of the Elder Gods",
+  "xml": "Wrath of the Elder Gods",
+  "rom": "fx_eldergods",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

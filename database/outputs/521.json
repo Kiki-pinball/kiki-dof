@@ -1,0 +1,78 @@
+{
+  "87": {
+    "source": "Blue AL0 AW19 FU200 FD150 SHPDiamondPulse L5/Yellow AL20 AW19 FU200 FD150 SHPUpDown L5/Blue AL40 AW19 FU200 FD150 SHPDiamondPulse L5/Yellow AL60 AW19 FU200 FD150 SHPUpDown L5/Blue AL80 AW19 FU200 FD150 SHPDiamondPulse L5",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8/W53 60",
+    "normalized": "S8 I60/W53 60 I60"
+  },
+  "2": {
+    "source": "W24 Blink fu500 fd600",
+    "normalized": "W24 Blink"
+  },
+  "74": {
+    "source": "S26 Red AL0 AT0 AW100 AH15 L1/S31 Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S26 LRed AL0 AT0 AW100 AH15 L1/S31 LRed AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S19 Yellow AL0 AT0 AW100 AH15 L1/S32 Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S19 LYellow AL0 AT0 AW100 AH15 L1/S32 LRed AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "S26 Red @flshemulo@ L1/S31 Red @flshemulo@ L2/S25 Red @flshemuli@ L1/S1 Green fd800 @flshemuc@ L1/S18 Yellow @flshemuc@ L2/S28 Red @flshemuc@ L3/S29 Red @flshemuc@ L4/S20 Yellow @flshemuri@ L1/S29 Red @flshemuri@ L2/S30 Red @flshemuri@ L3/S19 Yellow @flshemuro@ L1/S32 Red @flshemuro@ L2",
+    "dimmed": "S26 LRed @flshemulo@ L1/S31 LRed @flshemulo@ L2/S25 LRed @flshemuli@ L1/S1 LGreen fd800 @flshemuc@ L1/S18 LYellow @flshemuc@ L2/S28 LRed @flshemuc@ L3/S29 LRed @flshemuc@ L4/S20 LYellow @flshemuri@ L1/S29 LRed @flshemuri@ L2/S30 LRed @flshemuri@ L3/S19 LYellow @flshemuro@ L1/S32 LRed @flshemuro@ L2"
+  },
+  "80": {
+    "source": "S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "W24 Yellow F150 AL0 AW100 AT85 AH15/W24 Blue F500 BLINK 1000  AL0 AW100 AT85 AH15/S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W24 LYellow F150 AL0 AW100 AT85 AH15/W24 LBlue F500 BLINK 1000  AL0 AW100 AT85 AH15/S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "83": {
+    "source": "S10 Yellow AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/S10 Yellow AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "S10 LYellow AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/S10 LYellow AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S11 Yellow AL0 AT0 Invert",
+    "dimmed": "S11 LYellow AL0 AT0 Invert"
+  },
+  "116": {
+    "source": "S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "W24 Yellow F150 AL0 AW100 AT85 AH15/W24 Blue F500 BLINK 1000  AL0 AW100 AT85 AH15/S1 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W24 LYellow F150 AL0 AW100 AT85 AH15/W24 LBlue F500 BLINK 1000  AL0 AW100 AT85 AH15/S1 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "118": {
+    "source": "S10 Yellow AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/S10 Yellow AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "S10 LYellow AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/S10 LYellow AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "23": {
+    "source": "S26 Red/S31 Red",
+    "dimmed": "S26 CRed/S31 CRed"
+  },
+  "24": {
+    "source": "S25 Red",
+    "dimmed": "S25 CRed"
+  },
+  "25": {
+    "source": "S1 Green fd800/S18 Yellow/S28 Red/S29 Red",
+    "dimmed": "S1 CGreen fd800/S18 CYellow/S28 CRed/S29 CRed"
+  },
+  "26": {
+    "source": "S20 Yellow/S29 Red/S30 Red",
+    "dimmed": "S20 CYellow/S29 CRed/S30 CRed"
+  },
+  "27": {
+    "source": "S19 Yellow/S32 Red",
+    "dimmed": "S19 CYellow/S32 CRed"
+  }
+}

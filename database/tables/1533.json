@@ -1,0 +1,25 @@
+{
+  "id": 1533,
+  "display": "FleetJr",
+  "xml": "FleetJr",
+  "rom": "FleetJr",
+  "aliases": [
+    "FleetSr"
+  ],
+  "rules": {
+    "10": "E110/E111",
+    "15": "E110 1000",
+    "16": "E112 1000",
+    "20": "E110 Royal_blue fd200 750",
+    "21": "E110 Royal_blue fd200 750",
+    "22": "E110 Royal_blue fd200 750",
+    "24": "E110 Royal_blue fd200 750",
+    "25": "E110 Royal_blue fd200 750",
+    "26": "E110 Royal_blue fd200 750",
+    "30": "E110 2500",
+    "32": "E110 2500",
+    "34": "E110",
+    "37": "E111",
+    "72": "ON Royal_blue"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1031,
+  "display": "FP: Strikes and Spares (Ultimate Pro)",
+  "xml": "FP: Strikes and Spares (Ultimate Pro)",
+  "rom": "fp_strikes_and_spares_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

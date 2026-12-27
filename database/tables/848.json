@@ -1,0 +1,13 @@
+{
+  "id": 848,
+  "display": "FP: Gorgar (Ultimate)",
+  "xml": "FP: Gorgar (Ultimate)",
+  "rom": "fp_gorgar_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

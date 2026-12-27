@@ -1,0 +1,19 @@
+{
+  "id": 1560,
+  "display": "Skyscraper",
+  "xml": "Skyscraper",
+  "rom": "Skyscraper",
+  "aliases": [],
+  "rules": {
+    "20": "E110 Royal_blue fd200 750",
+    "21": "E110 Royal_blue fd200 500",
+    "22": "E110 Royal_blue fd200 750",
+    "23": "E110 Royal_blue fd200 1000",
+    "24": "E110 Royal_blue fd200 750",
+    "25": "E110 Royal_blue fd200 500",
+    "26": "E110 Royal_blue fd200 750",
+    "27": "E110 Royal_blue fd200 1000",
+    "30": "E111 2500",
+    "72": "ON Indigo"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "87": {
+    "source": "Magenta AL0 AW19 FU200 FD150 SHPFillLeftRight L0/Red AL20 AW19 FU200 FD150 SHPFillRightLeft L0/Magenta AL40 AW19 FU200 FD150 SHPFillLeftRight L0/Red AL60 AW19 FU200 FD150 SHPFillRightLeft L0/Magenta AL80 AW19 FU200 FD150 SHPFillLeftRight L0",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "26": {
+    "source": "S11 Red/W26 Orchid f200/W31 Orchid f200/",
+    "normalized": "S11 Red/W26 Orchid f200/W31 Orchid f200",
+    "dimmed": "S11 CRed/W26 COrchid f200/W31 COrchid f200"
+  },
+  "74": {
+    "source": "S8 Medium_sea_green AL0 AT0 AW100 AH15 L1/W17 Yellow AL0 AT0 AW100 AH15 L2/W32 Orchid f200 AL0 AT0 AW100 AH15 L3/W35 Navy f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S8 LMedium_sea_green AL0 AT0 AW100 AH15 L1/W17 LYellow AL0 AT0 AW100 AH15 L2/W32 LOrchid f200 AL0 AT0 AW100 AH15 L3/W35 LNavy f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "S9 Medium_sea_green AL0 AT0 AW100 AH15 L1/W18 Yellow AL0 AT0 AW100 AH15 L2/W29 Orchid f200 AL0 AT0 AW100 AH15 L3/W34 Navy f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S9 LMedium_sea_green AL0 AT0 AW100 AH15 L1/W18 LYellow AL0 AT0 AW100 AH15 L2/W29 LOrchid f200 AL0 AT0 AW100 AH15 L3/W34 LNavy f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "76": {
+    "source": "S8 Medium_sea_green @flshemulo@ L1/W17 Yellow @flshemulo@ L2/W32 Orchid f200 @flshemulo@ L3/W35 Navy f200 @flshemulo@ L4/S12 Red @flshemuli@ L1/W27 Orchid f200 @flshemuli@ L2/W30 Orchid f200 @flshemuli@ L3/S10 Green @flshemuc@ L1/W8 Red 60 fd800 @flshemuc@ L2/W20 White f200 @flshemuc@ L3/S11 Red @flshemuri@ L1/W26 Orchid f200 @flshemuri@ L2/W31 Orchid f200 @flshemuri@ L3/S9 Medium_sea_green @flshemuro@ L1/W18 Yellow @flshemuro@ L2/W29 Orchid f200 @flshemuro@ L3/W34 Navy f200 @flshemuro@ L4",
+    "dimmed": "S8 LMedium_sea_green @flshemulo@ L1/W17 LYellow @flshemulo@ L2/W32 LOrchid f200 @flshemulo@ L3/W35 LNavy f200 @flshemulo@ L4/S12 LRed @flshemuli@ L1/W27 LOrchid f200 @flshemuli@ L2/W30 LOrchid f200 @flshemuli@ L3/S10 LGreen @flshemuc@ L1/W8 LRed 60 fd800 @flshemuc@ L2/W20 LWhite f200 @flshemuc@ L3/S11 LRed @flshemuri@ L1/W26 LOrchid f200 @flshemuri@ L2/W31 LOrchid f200 @flshemuri@ L3/S9 LMedium_sea_green @flshemuro@ L1/W18 LYellow @flshemuro@ L2/W29 LOrchid f200 @flshemuro@ L3/W34 LNavy f200 @flshemuro@ L4"
+  },
+  "80": {
+    "source": "W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Magenta AL0 AT0",
+    "dimmed": "ON LMagenta AL0 AT0"
+  },
+  "116": {
+    "source": "W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "W8 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W8 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "S8 Medium_sea_green/W17 Yellow/W32 Orchid f200/W35 Navy f200",
+    "dimmed": "S8 CMedium_sea_green/W17 CYellow/W32 COrchid f200/W35 CNavy f200"
+  },
+  "24": {
+    "source": "S12 Red/W27 Orchid f200/W30 Orchid f200",
+    "dimmed": "S12 CRed/W27 COrchid f200/W30 COrchid f200"
+  },
+  "25": {
+    "source": "S10 Green/W8 Red 60 fd800/W20 White f200",
+    "dimmed": "S10 CGreen/W8 CRed 60 fd800/W20 CWhite f200"
+  },
+  "27": {
+    "source": "S9 Medium_sea_green/W18 Yellow/W29 Orchid f200/W34 Navy f200",
+    "dimmed": "S9 CMedium_sea_green/W18 CYellow/W29 COrchid f200/W34 CNavy f200"
+  }
+}

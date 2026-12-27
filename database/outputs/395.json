@@ -1,0 +1,75 @@
+{
+  "80": {
+    "source": "S17 Cyan 40 L23 AT65 AH10 ASS400 ASDU/S17 Cyan 40 L23 AT85 AH10 ASS400 ASDD/S17 White BLINK M200 FU50 FD100 L23 AT75 AH10/W24 Red AT70 AH30 ADD AS300/W25 Green AT70 AH30 ADD AS300/",
+    "normalized": "S17 Cyan 40 L23 AT65 AH10 ASS400 ASDU/S17 Cyan 40 L23 AT85 AH10 ASS400 ASDD/S17 White BLINK M200 FU50 FD100 L23 AT75 AH10/W24 Red AT70 AH30 ADD AS300/W25 Green AT70 AH30 ADD AS300",
+    "dimmed": "S17 LCyan 40 L23 AT65 AH10 ASS400 ASDU/S17 LCyan 40 L23 AT85 AH10 ASS400 ASDD/S17 LWhite BLINK M200 FU50 FD100 L23 AT75 AH10/W24 LRed AT70 AH30 ADD AS300/W25 LGreen AT70 AH30 ADD AS300"
+  },
+  "87": {
+    "source": "Royal_blue AL0 AW34 FU200 FD150 SHPSquarePlop L4/Forest_green AL35 AW30 FU200 FD150 SHPFillTopBottom L4/Royal_blue AL65 AW35 FU200 FD150 SHPSquarePlop L4",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S24",
+    "normalized": "S24 I60"
+  },
+  "1": {
+    "source": "L1 m550 Blink fu500 fd600",
+    "normalized": "L1 Blink"
+  },
+  "2": {
+    "source": "W23 Blink fu500 fd600",
+    "normalized": "W23 Blink"
+  },
+  "74": {
+    "source": "S9 Golden_rod AL0 AT0 AW100 AH15 L1/S20 Forest_green AL0 AT0 AW100 AH15 L2/S25 Dark_khaki AL0 AT0 AW100 AH15 L3/W6 Dark_violet f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S9 LGolden_rod AL0 AT0 AW100 AH15 L1/S20 LForest_green AL0 AT0 AW100 AH15 L2/S25 LDark_khaki AL0 AT0 AW100 AH15 L3/W6 LDark_violet f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "S10 Golden_rod AL0 AT0 AW100 AH15 L1/S22 Forest_green AL0 AT0 AW100 AH15 L2/S29 Light_golden_rod AL0 AT0 AW100 AH15 L3/W9 Sea_green f200 AL0 AT0 AW100 AH15 L4/W13 Sea_green f200 AL0 AT0 AW100 AH15 L5",
+    "dimmed": "S10 LGolden_rod AL0 AT0 AW100 AH15 L1/S22 LForest_green AL0 AT0 AW100 AH15 L2/S29 LLight_golden_rod AL0 AT0 AW100 AH15 L3/W9 LSea_green f200 AL0 AT0 AW100 AH15 L4/W13 LSea_green f200 AL0 AT0 AW100 AH15 L5"
+  },
+  "76": {
+    "source": "S9 Golden_rod @flshemulo@ L1/S20 Forest_green @flshemulo@ L2/S25 Dark_khaki @flshemulo@ L3/W6 Dark_violet f200 @flshemulo@ L4/S19 Coral @flshemuli@ L1/S27 Spring_green @flshemuli@ L2/S31 Gold @flshemuli@ L3/S11 Golden_rod @flshemuc@ L1/S21 Firebrick @flshemuc@ L2/W7 Sea_green f200 @flshemuc@ L3/S19 Coral @flshemuri@ L1/S26 Dark_khaki @flshemuri@ L2/S32 Gold @flshemuri@ L3/W8 Sea_green f200 @flshemuri@ L4/W44 Brown @flshemuri@ L5/S10 Golden_rod @flshemuro@ L1/S22 Forest_green @flshemuro@ L2/S29 Light_golden_rod @flshemuro@ L3/W9 Sea_green f200 @flshemuro@ L4/W13 Sea_green f200 @flshemuro@ L5",
+    "dimmed": "S9 LGolden_rod @flshemulo@ L1/S20 LForest_green @flshemulo@ L2/S25 LDark_khaki @flshemulo@ L3/W6 LDark_violet f200 @flshemulo@ L4/S19 LCoral @flshemuli@ L1/S27 LSpring_green @flshemuli@ L2/S31 LGold @flshemuli@ L3/S11 LGolden_rod @flshemuc@ L1/S21 LFirebrick @flshemuc@ L2/W7 LSea_green f200 @flshemuc@ L3/S19 LCoral @flshemuri@ L1/S26 LDark_khaki @flshemuri@ L2/S32 LGold @flshemuri@ L3/W8 LSea_green f200 @flshemuri@ L4/W44 LBrown @flshemuri@ L5/S10 LGolden_rod @flshemuro@ L1/S22 LForest_green @flshemuro@ L2/S29 LLight_golden_rod @flshemuro@ L3/W9 LSea_green f200 @flshemuro@ L4/W13 LSea_green f200 @flshemuro@ L5"
+  },
+  "81": {
+    "source": "S18 Cyan 40 L23 AT65 AH10 ASS400 ASDU/S18 Cyan 40 L23 AT85 AH10 ASS400 ASDD/ S18 White BLINK M200 FU50 FD100 L23 AT75 AH10/ W29 Red AT70 AH30 ADD AS300/ W28 Green AT70 AH30 ADD AS300/ W33 Yellow AT70 AH30 ADD AS300/ W23 Royal_blue L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/ W23 Forest_green L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/ W23 Royal_blue INVERT 100 1 W10 L2 AS200 ASDU/ W23 Forest_green INVERT 300 1 W50 FD250 L3 AS200 ASDU",
+    "dimmed": "S18 LCyan 40 L23 AT65 AH10 ASS400 ASDU/S18 LCyan 40 L23 AT85 AH10 ASS400 ASDD/S18 LWhite BLINK M200 FU50 FD100 L23 AT75 AH10/W29 LRed AT70 AH30 ADD AS300/W28 LGreen AT70 AH30 ADD AS300/W33 LYellow AT70 AH30 ADD AS300/W23 LRoyal_blue L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/W23 LForest_green L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/W23 LRoyal_blue INVERT 100 1 W10 L2 AS200 ASDU/W23 LForest_green INVERT 300 1 W50 FD250 L3 AS200 ASDU"
+  },
+  "85": {
+    "source": "ON Forest_green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LForest_green AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E101 Royal_blue AL0 AT0/S19 Coral AL0 AT0/S20 Forest_green AL0 AT0/S21 Firebrick AL0 AT0/S22 Forest_green AL0 AT0/S25 Dark_khaki AL0 AT0/S26 Dark_khaki AL0 AT0/S27 Spring_green AL0 AT0/S29 Light_golden_rod AL0 AT0/S31 Gold AL0 AT0/S32 Gold AL0 AT0",
+    "dimmed": "E101 LRoyal_blue AL0 AT0/S19 LCoral AL0 AT0/S20 LForest_green AL0 AT0/S21 LFirebrick AL0 AT0/S22 LForest_green AL0 AT0/S25 LDark_khaki AL0 AT0/S26 LDark_khaki AL0 AT0/S27 LSpring_green AL0 AT0/S29 LLight_golden_rod AL0 AT0/S31 LGold AL0 AT0/S32 LGold AL0 AT0"
+  },
+  "108": {
+    "source": "W23 Forest_green AT0 AL0 AW100 AH100 Blink fu500 fd600",
+    "dimmed": "W23 LForest_green AT0 AL0 AW100 AH100 Blink fu500 fd600"
+  },
+  "117": {
+    "source": "W23 Royal_blue L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/W23 Forest_green L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15",
+    "dimmed": "W23 LRoyal_blue L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/W23 LForest_green L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15"
+  },
+  "23": {
+    "source": "S9 Golden_rod/S20 Forest_green/S25 Dark_khaki/W6 Dark_violet f200",
+    "dimmed": "S9 CGolden_rod/S20 CForest_green/S25 CDark_khaki/W6 CDark_violet f200"
+  },
+  "24": {
+    "source": "S19 Coral/S27 Spring_green/S31 Gold",
+    "dimmed": "S19 CCoral/S27 CSpring_green/S31 CGold"
+  },
+  "25": {
+    "source": "S11 Golden_rod/S21 Firebrick/W7 Sea_green f200",
+    "dimmed": "S11 CGolden_rod/S21 CFirebrick/W7 CSea_green f200"
+  },
+  "26": {
+    "source": "S19 Coral/S26 Dark_khaki/S32 Gold/W8 Sea_green f200/W44 Brown",
+    "dimmed": "S19 CCoral/S26 CDark_khaki/S32 CGold/W8 CSea_green f200/W44 CBrown"
+  },
+  "27": {
+    "source": "S10 Golden_rod/S22 Forest_green/S29 Light_golden_rod/W9 Sea_green f200/W13 Sea_green f200",
+    "dimmed": "S10 CGolden_rod/S22 CForest_green/S29 CLight_golden_rod/W9 CSea_green f200/W13 CSea_green f200"
+  }
+}

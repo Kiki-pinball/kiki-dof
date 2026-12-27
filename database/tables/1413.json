@@ -1,0 +1,13 @@
+{
+  "id": 1413,
+  "display": "Garfield",
+  "xml": "Garfield",
+  "rom": "fx_garfield",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

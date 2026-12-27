@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 blink fd500 fu600",
+    "normalized": "E200 blink"
+  },
+  "23": {
+    "source": "E203 white",
+    "dimmed": "E203 Cwhite"
+  },
+  "24": {
+    "source": "E208 red",
+    "dimmed": "E208 Cred"
+  },
+  "25": {
+    "source": "E209 red",
+    "dimmed": "E209 Cred"
+  },
+  "26": {
+    "source": "E207 red",
+    "dimmed": "E207 Cred"
+  },
+  "27": {
+    "source": "E205 white",
+    "dimmed": "E205 Cwhite"
+  }
+}

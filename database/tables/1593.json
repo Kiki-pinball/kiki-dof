@@ -1,0 +1,17 @@
+{
+  "id": 1593,
+  "display": "Jukebox_Seeburg1965",
+  "xml": "Jukebox_Seeburg1965",
+  "rom": "Jukebox_Seeburg1965",
+  "aliases": [],
+  "rules": {
+    "4": "ON Blink",
+    "23": "E101 Blue f200",
+    "24": "E102 Blue f200",
+    "25": "E103 Blue f200",
+    "26": "E104 Blue f200",
+    "27": "E105 Blue f200",
+    "29": "ON",
+    "72": "ON Dark_blue"
+  }
+}

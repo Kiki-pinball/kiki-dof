@@ -1,0 +1,25 @@
+{
+  "id": 1369,
+  "display": "Indiana Jones The Last Movie",
+  "xml": "Indiana Jones The Last Movie",
+  "rom": "indiana_jones_last_movie",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102/E123",
+    "10": "E107",
+    "11": "E109",
+    "12": "E110",
+    "14": "E122",
+    "15": "E124 I24/E136 I24",
+    "17": "E103",
+    "18": "E104",
+    "29": "ON",
+    "36": "E109",
+    "37": "E107",
+    "38": "E110"
+  }
+}

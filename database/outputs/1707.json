@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPVLinePulse L8/Blue AL20 AW19 FU200 FD150 SHPFillLeftRight L8/Red AL40 AW19 FU200 FD150 SHPVLinePulse L8/Blue AL60 AW19 FU200 FD150 SHPFillLeftRight L8/Red AL80 AW19 FU200 FD150 SHPVLinePulse L8",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E128",
+    "normalized": "E128 I60"
+  },
+  "1": {
+    "source": "E130 Blink fu500 fd600",
+    "normalized": "E130 Blink"
+  },
+  "74": {
+    "source": "E116 Cyan f200 AL0 AT0 AW100 AH15 L0/E119 Green f200 AL0 AT0 AW100 AH15 L1/E121 Cyan f200 AL0 AT0 AW100 AH15 L2/E126 Orange w400 f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E116 LCyan f200 AL0 AT0 AW100 AH15 L0/E119 LGreen f200 AL0 AT0 AW100 AH15 L1/E121 LCyan f200 AL0 AT0 AW100 AH15 L2/E126 LOrange w400 f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "E104 Red AL0 AT0 AW100 AH15 L0/E120 Green f200 AL0 AT0 AW100 AH15 L1/E123 Cyan f200 AL0 AT0 AW100 AH15 L2/E126 Orange w400 f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E104 LRed AL0 AT0 AW100 AH15 L0/E120 LGreen f200 AL0 AT0 AW100 AH15 L1/E123 LCyan f200 AL0 AT0 AW100 AH15 L2/E126 LOrange w400 f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "E116 Cyan f200 @flshemulo@ L0/E119 Green f200 @flshemulo@ L1/E121 Cyan f200 @flshemulo@ L2/E126 Orange w400 f200 @flshemulo@ L3/E107 Blue @flshemuli@ L0/E117 Blue f200 @flshemuli@ L1/E122 Blue f200 @flshemuli@ L2/E126 Green w200 f200 @flshemuli@ L3/E109 Blue @flshemuc@ L0/E118 Green f200 @flshemuc@ L1/E124 White fd800 @flshemuc@ L2/E126 Cyan f200 @flshemuc@ L3/E111 Blue  L0/E115 White @flshemuri@ L1/E126 Green w200 f200 @flshemuri@ L2/E104 Red @flshemuro@ L0/E120 Green f200 @flshemuro@ L1/E123 Cyan f200 @flshemuro@ L2/E126 Orange w400 f200 @flshemuro@ L3",
+    "dimmed": "E116 LCyan f200 @flshemulo@ L0/E119 LGreen f200 @flshemulo@ L1/E121 LCyan f200 @flshemulo@ L2/E126 LOrange w400 f200 @flshemulo@ L3/E107 LBlue @flshemuli@ L0/E117 LBlue f200 @flshemuli@ L1/E122 LBlue f200 @flshemuli@ L2/E126 LGreen w200 f200 @flshemuli@ L3/E109 LBlue @flshemuc@ L0/E118 LGreen f200 @flshemuc@ L1/E124 LWhite fd800 @flshemuc@ L2/E126 LCyan f200 @flshemuc@ L3/E111 LBlue  L0/E115 LWhite @flshemuri@ L1/E126 LGreen w200 f200 @flshemuri@ L2/E104 LRed @flshemuro@ L0/E120 LGreen f200 @flshemuro@ L1/E123 LCyan f200 @flshemuro@ L2/E126 LOrange w400 f200 @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Midnight_blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMidnight_blue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Midnight_blue AL0 AT0",
+    "dimmed": "ON LMidnight_blue AL0 AT0"
+  },
+  "20": {
+    "source": "E116 Cyan f200/E119 Green f200/E121 Cyan f200/E107 Blue/E117 Blue f200/E122 Blue f200/E126 Green w200 f200",
+    "dimmed": "E116 CCyan f200/E119 CGreen f200/E121 CCyan f200/E107 CBlue/E117 CBlue f200/E122 CBlue f200/E126 CGreen w200 f200"
+  },
+  "21": {
+    "source": "E109 Blue/E118 Green f200/E124 White fd800/E126 Cyan f200",
+    "dimmed": "E109 CBlue/E118 CGreen f200/E124 CWhite fd800/E126 CCyan f200"
+  },
+  "22": {
+    "source": "E111 Blue/E115 White/E126 Green w200 f200/E104 Red/E120 Green f200/E123 Cyan f200",
+    "dimmed": "E111 CBlue/E115 CWhite/E126 CGreen w200 f200/E104 CRed/E120 CGreen f200/E123 CCyan f200"
+  },
+  "23": {
+    "source": "E116 Cyan f200/E119 Green f200/E121 Cyan f200/E126 Orange w400 f200",
+    "dimmed": "E116 CCyan f200/E119 CGreen f200/E121 CCyan f200/E126 COrange w400 f200"
+  },
+  "24": {
+    "source": "E107 Blue/E117 Blue f200/E122 Blue f200/E126 Green w200 f200",
+    "dimmed": "E107 CBlue/E117 CBlue f200/E122 CBlue f200/E126 CGreen w200 f200"
+  },
+  "25": {
+    "source": "E109 Blue/E118 Green f200/E124 White fd800/E126 Cyan f200",
+    "dimmed": "E109 CBlue/E118 CGreen f200/E124 CWhite fd800/E126 CCyan f200"
+  },
+  "26": {
+    "source": "E111 Blue/E115 White/E126 Green w200 f200",
+    "dimmed": "E111 CBlue/E115 CWhite/E126 CGreen w200 f200"
+  },
+  "27": {
+    "source": "E104 Red/E120 Green f200/E123 Cyan f200/E126 Orange w400 f200",
+    "dimmed": "E104 CRed/E120 CGreen f200/E123 CCyan f200/E126 COrange w400 f200"
+  }
+}

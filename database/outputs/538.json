@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "White AL0 AW34 FU200 FD150 SHPPointPlop L7/Light_sea_green AL35 AW30 FU200 FD150 SHPArrowRight L7/White AL65 AW35 FU200 FD150 SHPPointPlop L7",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "W10 White AL0 AT0 AW100 AH15 L1/W12 Brown AL0 AT0 AW100 AH15 L2/W24 Light_sea_green f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W10 LWhite AL0 AT0 AW100 AH15 L1/W12 LBrown AL0 AT0 AW100 AH15 L2/W24 LLight_sea_green f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W11 White AL0 AT0 AW100 AH15 L1/W31 Light_sea_green f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W11 LWhite AL0 AT0 AW100 AH15 L1/W31 LLight_sea_green f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W10 White @flshemulo@ L1/W12 Brown @flshemulo@ L2/W24 Light_sea_green f200 @flshemulo@ L3/W13 Brown @flshemuli@ L1/W23 Light_sea_green f200 @flshemuli@ L2/W14 Brown @flshemuc@ L1/W15 Brown @flshemuri@ L1/W30 Light_sea_green f200 @flshemuri@ L2/W32 Light_sea_green f200 @flshemuri@ L3/W11 White @flshemuro@ L1/W31 Light_sea_green f200 @flshemuro@ L2",
+    "dimmed": "W10 LWhite @flshemulo@ L1/W12 LBrown @flshemulo@ L2/W24 LLight_sea_green f200 @flshemulo@ L3/W13 LBrown @flshemuli@ L1/W23 LLight_sea_green f200 @flshemuli@ L2/W14 LBrown @flshemuc@ L1/W15 LBrown @flshemuri@ L1/W30 LLight_sea_green f200 @flshemuri@ L2/W32 LLight_sea_green f200 @flshemuri@ L3/W11 LWhite @flshemuro@ L1/W31 LLight_sea_green f200 @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Light_sea_green AL0 AT0",
+    "dimmed": "ON LLight_sea_green AL0 AT0"
+  },
+  "23": {
+    "source": "W10 White/W12 Brown/W24 Light_sea_green f200",
+    "dimmed": "W10 CWhite/W12 CBrown/W24 CLight_sea_green f200"
+  },
+  "24": {
+    "source": "W13 Brown/W23 Light_sea_green f200",
+    "dimmed": "W13 CBrown/W23 CLight_sea_green f200"
+  },
+  "25": {
+    "source": "W14 Brown",
+    "dimmed": "W14 CBrown"
+  },
+  "26": {
+    "source": "W15 Brown/W30 Light_sea_green f200/W32 Light_sea_green f200",
+    "dimmed": "W15 CBrown/W30 CLight_sea_green f200/W32 CLight_sea_green f200"
+  },
+  "27": {
+    "source": "W11 White/W31 Light_sea_green f200",
+    "dimmed": "W11 CWhite/W31 CLight_sea_green f200"
+  }
+}

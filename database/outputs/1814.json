@@ -1,0 +1,34 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "96": {
+    "source": "ON Royal_blue",
+    "dimmed": "ON LRoyal_blue"
+  },
+  "20": {
+    "source": "E130 White",
+    "dimmed": "E130 CWhite"
+  },
+  "21": {
+    "source": "E122 Cyan",
+    "dimmed": "E122 CCyan"
+  },
+  "22": {
+    "source": "E130 White",
+    "dimmed": "E130 CWhite"
+  },
+  "23": {
+    "source": "E130 White",
+    "dimmed": "E130 CWhite"
+  },
+  "25": {
+    "source": "E122 Cyan",
+    "dimmed": "E122 CCyan"
+  },
+  "27": {
+    "source": "E130 White",
+    "dimmed": "E130 CWhite"
+  }
+}

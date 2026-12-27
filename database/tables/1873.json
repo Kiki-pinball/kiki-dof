@@ -1,0 +1,23 @@
+{
+  "id": 1873,
+  "display": "Elvira's House of Horrors (Stern 2019) VPMU",
+  "xml": "Elvira's House of Horrors (Stern 2019) VPMU",
+  "rom": "ehoh_113h",
+  "aliases": [],
+  "rules": {
+    "8": "S3",
+    "9": "S4",
+    "10": "S23/S15/S18",
+    "11": "S21/S13/S14",
+    "12": "S22/S1/S2/S11/S17",
+    "15": "S7",
+    "17": "S5",
+    "18": "S6",
+    "33": "S21",
+    "34": "S23",
+    "35": "S22",
+    "36": "S13/S14",
+    "37": "S15/S18",
+    "38": "S1/S2/S11/S17"
+  }
+}

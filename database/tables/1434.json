@@ -1,0 +1,13 @@
+{
+  "id": 1434,
+  "display": "Star Trek Discovery",
+  "xml": "Star Trek Discovery",
+  "rom": "fx_startrek_discovery",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

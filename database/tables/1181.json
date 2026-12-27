@@ -1,0 +1,43 @@
+{
+  "id": 1181,
+  "display": "Dealers Choice",
+  "xml": "Dealers Choice",
+  "rom": "DealersChoice_1973",
+  "aliases": [
+    "LuckyAce_1974"
+  ],
+  "rules": {
+    "1": "E127 Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E106 @dt@",
+    "11": "E105 @dt@",
+    "12": "E107 @dt@",
+    "14": "E228",
+    "17": "E103",
+    "18": "E104",
+    "19": "E126 300",
+    "23": "E103 Green/E114 Red/E116 Green f200/E121 Blue w400 f200/E202 Yellow",
+    "24": "E105 Yellow/E117 Blue f200/E121 Green w200 f200/E204 Yellow",
+    "25": "E121 Yellow f200/E130 White fd800",
+    "26": "E106 Yellow/E118 Blue f200/E121 Green w200 f200/E205 Yellow",
+    "27": "E104 Green/E115 Red/E119 Green f200/E121 Blue w400 f200/E203 Yellow",
+    "28": "ON Red",
+    "29": "ON",
+    "30": "E130 850",
+    "31": "ON Red/E201 White",
+    "33": "E105 @dt@",
+    "35": "E107 @dt@",
+    "37": "E106 @dt@",
+    "72": "ON Red/E201 White",
+    "76": "E103 Green @flshemulo@ L1/E108 Red @flshemulo@ L2/E116 Green f200 @flshemulo@ L3/E121 Blue w400 f200 @flshemulo@ L4/E126 Yellow @flshemulo@ L5/E105 Yellow @flshemuli@ L6/E107 Blue f200 @flshemuli@ L7/E121 Green w200 f200 @flshemuli@ L8/E128 Yellow @flshemuli@ L9/E126 Yellow f200 @flshemuc@ L10/E130 White fd800 @flshemuc@ L11/E106 Yellow @flshemuri@ L12/E130 Blue f200 @flshemuri@ L13/E121 Green w200 f200 @flshemuri@ L14/E205 Yellow @flshemuri@ L15/E104 Green @flshemuro@ L16/E115 Red @flshemuro@ L17/E119 Green f200 @flshemuro@ L18/E121 Blue w400 f200 @flshemuro@ L19/E203 Yellow @flshemuro@ L20",
+    "80": "E120 Brown AT80 AH20 AL0 AW100 700 5/E120 Brown AT80 AH20 AL0 AW100 700 5",
+    "81": "E120 White L0 ADU AS250 BLINK 300 BPW13 AL0 AW100 AT85 AH15/E120 Blue L1 ADU AS350 BLINK 390 BPW13 W400 AL0 AW100 AT85 AH15/E120 Brown AT80 AH20 AL0 AW100 700 5",
+    "82": "E126 @strblft@ 300 L0/E126 @strbrgt@ 300 L0",
+    "85": "ON Red AT0 AL0 AW100 AH100",
+    "96": "ON Red AL0 AT0/E201 White AL0 AT0"
+  }
+}

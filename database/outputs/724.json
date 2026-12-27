@@ -1,0 +1,34 @@
+{
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "86": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S10 Orange AL0 AT0",
+    "dimmed": "S10 LOrange AL0 AT0"
+  },
+  "23": {
+    "source": "W15 Green f200/W50 Red f200/E108 Yellow",
+    "dimmed": "W15 CGreen f200/W50 CRed f200/E108 CYellow"
+  },
+  "24": {
+    "source": "W30 Green f200/E104 Orange/E106 Yellow",
+    "dimmed": "W30 CGreen f200/E104 COrange/E106 CYellow"
+  },
+  "25": {
+    "source": "S9 Red fd800/W4 Green f200/E109 Yellow",
+    "dimmed": "S9 CRed fd800/W4 CGreen f200/E109 CYellow"
+  },
+  "26": {
+    "source": "W14 Green f200/W31 Green f200/E105 Orange/E107 Yellow",
+    "dimmed": "W14 CGreen f200/W31 CGreen f200/E105 COrange/E107 CYellow"
+  },
+  "27": {
+    "source": "W16 Green f200/W24 Green f200/W51 Red f200/E110 Yellow",
+    "dimmed": "W16 CGreen f200/W24 CGreen f200/W51 CRed f200/E110 CYellow"
+  }
+}

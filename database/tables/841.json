@@ -1,0 +1,13 @@
+{
+  "id": 841,
+  "display": "FP: Dead Hunters",
+  "xml": "FP: Dead Hunters",
+  "rom": "fp_deadhunters",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

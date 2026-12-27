@@ -1,0 +1,70 @@
+{
+  "87": {
+    "source": "Beige L0 AT0/Tomato L1 AT0 AL0 AW50 BLINK F500 ASDL/Tomato L1 AT0 AL50 AW50 BLINK F500 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E313",
+    "normalized": "E313 I60"
+  },
+  "1": {
+    "source": "E312 Blink fu500 fd600",
+    "normalized": "E312 Blink"
+  },
+  "74": {
+    "source": "E311 Lime w400 f200 AL0 AT0 AW100 AH15 L0/E315 Yellow f200 AL0 AT0 AW100 AH15 L1/E317 White f200 AL0 AT0 AW100 AH15 L2/E324 White AL0 AT0 AW100 AH15 L3/E326 Yellow AL0 AT0 AW100 AH15 L4",
+    "dimmed": "E311 LLime w400 f200 AL0 AT0 AW100 AH15 L0/E315 LYellow f200 AL0 AT0 AW100 AH15 L1/E317 LWhite f200 AL0 AT0 AW100 AH15 L2/E324 LWhite AL0 AT0 AW100 AH15 L3/E326 LYellow AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "E311 Lime w400 f200 AL0 AT0 AW100 AH15 L0/E316 Yellow f200 AL0 AT0 AW100 AH15 L1/E318 White f200 AL0 AT0 AW100 AH15 L2/E325 White AL0 AT0 AW100 AH15 L3/E329 Red AL0 AT0 AW100 AH15 L4",
+    "dimmed": "E311 LLime w400 f200 AL0 AT0 AW100 AH15 L0/E316 LYellow f200 AL0 AT0 AW100 AH15 L1/E318 LWhite f200 AL0 AT0 AW100 AH15 L2/E325 LWhite AL0 AT0 AW100 AH15 L3/E329 LRed AL0 AT0 AW100 AH15 L4"
+  },
+  "76": {
+    "source": "E311 Lime w400 f200 @flshemulo@ L0/E315 Yellow f200 @flshemulo@ L1/E317 White f200 @flshemulo@ L2/E324 White @flshemulo@ L3/E326 Yellow @flshemulo@ L4/E311 Royal_blue w200 f200 @flshemuli@ L0/E319 White f200 @flshemuli@ L1/E327 Red @flshemuli@ L2/E309 White fd800 @flshemuc@ L0/E311 Gold f200 @flshemuc@ L1/E314 Yellow f200 @flshemuc@ L2/E311 Royal_blue w200 f200 @flshemuri@ L0/E320 White f200 @flshemuri@ L1/E328 Yellow @flshemuri@ L2/E311 Lime w400 f200 @flshemuro@ L0/E316 Yellow f200 @flshemuro@ L1/E318 White f200 @flshemuro@ L2/E325 White @flshemuro@ L3/E329 Red @flshemuro@ L4",
+    "dimmed": "E311 LLime w400 f200 @flshemulo@ L0/E315 LYellow f200 @flshemulo@ L1/E317 LWhite f200 @flshemulo@ L2/E324 LWhite @flshemulo@ L3/E326 LYellow @flshemulo@ L4/E311 LRoyal_blue w200 f200 @flshemuli@ L0/E319 LWhite f200 @flshemuli@ L1/E327 LRed @flshemuli@ L2/E309 LWhite fd800 @flshemuc@ L0/E311 LGold f200 @flshemuc@ L1/E314 LYellow f200 @flshemuc@ L2/E311 LRoyal_blue w200 f200 @flshemuri@ L0/E320 LWhite f200 @flshemuri@ L1/E328 LYellow @flshemuri@ L2/E311 LLime w400 f200 @flshemuro@ L0/E316 LYellow f200 @flshemuro@ L1/E318 LWhite f200 @flshemuro@ L2/E325 LWhite @flshemuro@ L3/E329 LRed @flshemuro@ L4"
+  },
+  "80": {
+    "source": "E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "81": {
+    "source": "E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "85": {
+    "source": "ON Tomato AT0 AL0 AW100 AH100",
+    "dimmed": "ON LTomato AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Beige AL0 AT0",
+    "dimmed": "ON LBeige AL0 AT0"
+  },
+  "116": {
+    "source": "E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "117": {
+    "source": "E309 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E309 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "23": {
+    "source": "E311 Lime w400 f200/E315 Yellow f200/E317 White f200/E324 White/E326 Yellow",
+    "dimmed": "E311 CLime w400 f200/E315 CYellow f200/E317 CWhite f200/E324 CWhite/E326 CYellow"
+  },
+  "24": {
+    "source": "E311 Royal_blue w200 f200/E319 White f200/E327 Red",
+    "dimmed": "E311 CRoyal_blue w200 f200/E319 CWhite f200/E327 CRed"
+  },
+  "25": {
+    "source": "E309 White fd800/E311 Gold f200/E314 Yellow f200",
+    "dimmed": "E309 CWhite fd800/E311 CGold f200/E314 CYellow f200"
+  },
+  "26": {
+    "source": "E311 Royal_blue w200 f200/E320 White f200/E328 Yellow",
+    "dimmed": "E311 CRoyal_blue w200 f200/E320 CWhite f200/E328 CYellow"
+  },
+  "27": {
+    "source": "E311 Lime w400 f200/E316 Yellow f200/E318 White f200/E325 White/E329 Red",
+    "dimmed": "E311 CLime w400 f200/E316 CYellow f200/E318 CWhite f200/E325 CWhite/E329 CRed"
+  }
+}

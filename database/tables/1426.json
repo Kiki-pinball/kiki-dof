@@ -1,0 +1,13 @@
+{
+  "id": 1426,
+  "display": "Godzilla vs Kong",
+  "xml": "Godzilla vs Kong",
+  "rom": "fx_godzillakong",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

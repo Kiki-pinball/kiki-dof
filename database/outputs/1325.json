@@ -1,0 +1,58 @@
+{
+  "14": {
+    "source": "E108",
+    "normalized": "E108 I60"
+  },
+  "1": {
+    "source": "E121 Blink fu500 fd550",
+    "normalized": "E121 Blink"
+  },
+  "76": {
+    "source": "E144 Green @flshemulo@ L4/E310 Blue 1000 20 @flshemulo@ L5/E311 Blue 500 10 @flshemulo@ L6/E312 Blue 250 5 @flshemulo@ L7/E316 Purple 1000 20 @flshemulo@ L8/E317 Purple 500 10 @flshemulo@ L9/E318 Purple 250 5 @flshemulo@ L10/E128 White @flshemuli@ L11/E313 Blue 1000 20 @flshemuli@ L12/E314 Blue 500 10 @flshemuli@ L13/E315 Blue 250 5 @flshemuli@ L14/E109 Yellow fd800 @flshemuc@ L15/E319 Red 1000 20 @flshemuc@ L16/E320 Red 500 10 @flshemuc@ L17/E321 Red 250 5 @flshemuc@ L18/E129 White @flshemuri@ L19/E147 Brown @flshemuri@ L20/E304 Red 1000 20 @flshemuri@ L21/E305 Red 500 10 @flshemuri@ L22/E306 Red 250 5 @flshemuri@ L23/E307 Purple 1000 20 @flshemuri@ L24/E308 Purple 500 10 @flshemuri@ L25/E309 Purple 250 5 @flshemuri@ L26/E145 Green @flshemuro@ L27/E301 Red 1000 20 @flshemuro@ L28/E302 Red 500 10 @flshemuro@ L29/E303 Red 250 5 @flshemuro@ L30",
+    "dimmed": "E144 LGreen @flshemulo@ L4/E310 LBlue 1000 20 @flshemulo@ L5/E311 LBlue 500 10 @flshemulo@ L6/E312 LBlue 250 5 @flshemulo@ L7/E316 LPurple 1000 20 @flshemulo@ L8/E317 LPurple 500 10 @flshemulo@ L9/E318 LPurple 250 5 @flshemulo@ L10/E128 LWhite @flshemuli@ L11/E313 LBlue 1000 20 @flshemuli@ L12/E314 LBlue 500 10 @flshemuli@ L13/E315 LBlue 250 5 @flshemuli@ L14/E109 LYellow fd800 @flshemuc@ L15/E319 LRed 1000 20 @flshemuc@ L16/E320 LRed 500 10 @flshemuc@ L17/E321 LRed 250 5 @flshemuc@ L18/E129 LWhite @flshemuri@ L19/E147 LBrown @flshemuri@ L20/E304 LRed 1000 20 @flshemuri@ L21/E305 LRed 500 10 @flshemuri@ L22/E306 LRed 250 5 @flshemuri@ L23/E307 LPurple 1000 20 @flshemuri@ L24/E308 LPurple 500 10 @flshemuri@ L25/E309 LPurple 250 5 @flshemuri@ L26/E145 LGreen @flshemuro@ L27/E301 LRed 1000 20 @flshemuro@ L28/E302 LRed 500 10 @flshemuro@ L29/E303 LRed 250 5 @flshemuro@ L30"
+  },
+  "80": {
+    "source": "E322 White AT0 AW100 AL0 AH100/E310|E311|E313|E314 Blue AT33 AW100 AL0 AH33 AFDEN25 M1500/E316|E317 Red AT0 AW100 AL0 AH10 AFDEN25 M1500",
+    "dimmed": "E322 LWhite AT0 AW100 AL0 AH100/E310|E311|E313|E314 LBlue AT33 AW100 AL0 AH33 AFDEN25 M1500/E316|E317 LRed AT0 AW100 AL0 AH10 AFDEN25 M1500"
+  },
+  "81": {
+    "source": "E322 White AT0 AW100 AL0 AH100/E301|E302|E304|E305 Green AT33 AW100 AL0 AH33 AFDEN25 M1500/E307|E308 Red AT0 AW100 AL0 AH10 AFDEN25 M1500",
+    "dimmed": "E322 LWhite AT0 AW100 AL0 AH100/E301|E302|E304|E305 LGreen AT33 AW100 AL0 AH33 AFDEN25 M1500/E307|E308 LRed AT0 AW100 AL0 AH10 AFDEN25 M1500"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E118 Blue AL0 AT0",
+    "dimmed": "E118 LBlue AL0 AT0"
+  },
+  "116": {
+    "source": "E322 White AT0 AW100 AL0 AH100/E310|E311|E313|E314 Blue AT33 AW100 AL0 AH33 AFDEN25 M1500/E316|E317 Red AT0 AW100 AL0 AH10 AFDEN25 M1500",
+    "dimmed": "E322 LWhite AT0 AW100 AL0 AH100/E310|E311|E313|E314 LBlue AT33 AW100 AL0 AH33 AFDEN25 M1500/E316|E317 LRed AT0 AW100 AL0 AH10 AFDEN25 M1500"
+  },
+  "117": {
+    "source": "E322 White AT0 AW100 AL0 AH100/E301|E302|E304|E305 Green AT33 AW100 AL0 AH33 AFDEN25 M1500/E307|E308 Red AT0 AW100 AL0 AH10 AFDEN25 M1500",
+    "dimmed": "E322 LWhite AT0 AW100 AL0 AH100/E301|E302|E304|E305 LGreen AT33 AW100 AL0 AH33 AFDEN25 M1500/E307|E308 LRed AT0 AW100 AL0 AH10 AFDEN25 M1500"
+  },
+  "23": {
+    "source": "E144 Green/E310 Blue 1000 20/E311 Blue 500 10/E312 Blue 250 5/E316 Purple 1000 20/E317 Purple 500 10/E318 Purple 250 5",
+    "dimmed": "E144 CGreen/E310 CBlue 1000 20/E311 CBlue 500 10/E312 CBlue 250 5/E316 CPurple 1000 20/E317 CPurple 500 10/E318 CPurple 250 5"
+  },
+  "24": {
+    "source": "E128 White/E313 Blue 1000 20/E314 Blue 500 10/E315 Blue 250 5",
+    "dimmed": "E128 CWhite/E313 CBlue 1000 20/E314 CBlue 500 10/E315 CBlue 250 5"
+  },
+  "25": {
+    "source": "E109 Yellow fd800/E319 Red 1000 20/E320 Red 500 10/E321 Red 250 5",
+    "dimmed": "E109 CYellow fd800/E319 CRed 1000 20/E320 CRed 500 10/E321 CRed 250 5"
+  },
+  "26": {
+    "source": "E129 White/E147 Brown/E304 Red 1000 20/E305 Red 500 10/E306 Red 250 5/E307 Purple 1000 20/E308 Purple 500 10/E309 Purple 250 5",
+    "dimmed": "E129 CWhite/E147 CBrown/E304 CRed 1000 20/E305 CRed 500 10/E306 CRed 250 5/E307 CPurple 1000 20/E308 CPurple 500 10/E309 CPurple 250 5"
+  },
+  "27": {
+    "source": "E145 Green/E301 Red 1000 20/E302 Red 500 10/E303 Red 250 5",
+    "dimmed": "E145 CGreen/E301 CRed 1000 20/E302 CRed 500 10/E303 CRed 250 5"
+  }
+}

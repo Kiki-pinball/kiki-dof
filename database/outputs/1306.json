@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "E111",
+    "normalized": "E111 I60"
+  },
+  "23": {
+    "source": "E114 Red/E116 Blue f200",
+    "dimmed": "E114 CRed/E116 CBlue f200"
+  },
+  "24": {
+    "source": "E114 Red f200/E115 Green",
+    "dimmed": "E114 CRed f200/E115 CGreen"
+  },
+  "25": {
+    "source": "E115 Green/E116 Blue f200",
+    "dimmed": "E115 CGreen/E116 CBlue f200"
+  },
+  "26": {
+    "source": "E114 Red f200",
+    "dimmed": "E114 CRed f200"
+  },
+  "27": {
+    "source": "E114 Red/E115 Green f200/E114 Red",
+    "dimmed": "E114 CRed/E115 CGreen f200/E114 CRed"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Orange L0 AT0/Red L1 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250/White L2 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S14",
+    "normalized": "S14 I60"
+  },
+  "74": {
+    "source": "S20 Orange AL0 AT0 AW100 AH15 L1/W10 Red f200 AL0 AT0 AW100 AH15 L2/W18 Red AL0 AT0 AW100 AH15 L3/W18 Yellow w60 AL0 AT0 AW100 AH15 L4/W29 Purple f200 AL0 AT0 AW100 AH15 L5",
+    "dimmed": "S20 LOrange AL0 AT0 AW100 AH15 L1/W10 LRed f200 AL0 AT0 AW100 AH15 L2/W18 LRed AL0 AT0 AW100 AH15 L3/W18 LYellow w60 AL0 AT0 AW100 AH15 L4/W29 LPurple f200 AL0 AT0 AW100 AH15 L5"
+  },
+  "75": {
+    "source": "S21 Orange AL0 AT0 AW100 AH15 L1/W37 Red AL0 AT0 AW100 AH15 L2/W37 Yellow w60 AL0 AT0 AW100 AH15 L3/W39 Red AL0 AT0 AW100 AH15 L4/W39 Yellow w60 AL0 AT0 AW100 AH15 L5/W41 Red f200 AL0 AT0 AW100 AH15 L6",
+    "dimmed": "S21 LOrange AL0 AT0 AW100 AH15 L1/W37 LRed AL0 AT0 AW100 AH15 L2/W37 LYellow w60 AL0 AT0 AW100 AH15 L3/W39 LRed AL0 AT0 AW100 AH15 L4/W39 LYellow w60 AL0 AT0 AW100 AH15 L5/W41 LRed f200 AL0 AT0 AW100 AH15 L6"
+  },
+  "76": {
+    "source": "S20 Orange @flshemulo@ L1/W10 Red f200 @flshemulo@ L2/W18 Red @flshemulo@ L3/W18 Yellow w60 @flshemulo@ L4/W29 Purple f200 @flshemulo@ L5/S17 Green @flshemuli@ L1/W30 Purple f200 @flshemuli@ L2/W45 Yellow f200 @flshemuli@ L3/S19 Green @flshemuc@ L1/W9 Yellow 60 fd800 @flshemuc@ L2/W31 Purple f200 @flshemuc@ L3/S18 Green @flshemuri@ L1/W42 Yellow f200 @flshemuri@ L2/S21 Orange @flshemuro@ L1/W37 Red @flshemuro@ L2/W37 Yellow w60 @flshemuro@ L3/W39 Red @flshemuro@ L4/W39 Yellow w60 @flshemuro@ L5/W41 Red f200 @flshemuro@ L6",
+    "dimmed": "S20 LOrange @flshemulo@ L1/W10 LRed f200 @flshemulo@ L2/W18 LRed @flshemulo@ L3/W18 LYellow w60 @flshemulo@ L4/W29 LPurple f200 @flshemulo@ L5/S17 LGreen @flshemuli@ L1/W30 LPurple f200 @flshemuli@ L2/W45 LYellow f200 @flshemuli@ L3/S19 LGreen @flshemuc@ L1/W9 LYellow 60 fd800 @flshemuc@ L2/W31 LPurple f200 @flshemuc@ L3/S18 LGreen @flshemuri@ L1/W42 LYellow f200 @flshemuri@ L2/S21 LOrange @flshemuro@ L1/W37 LRed @flshemuro@ L2/W37 LYellow w60 @flshemuro@ L3/W39 LRed @flshemuro@ L4/W39 LYellow w60 @flshemuro@ L5/W41 LRed f200 @flshemuro@ L6"
+  },
+  "80": {
+    "source": "W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Orange AL0 AT0",
+    "dimmed": "ON LOrange AL0 AT0"
+  },
+  "116": {
+    "source": "W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "W9 Yellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W9 LYellow AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "S20 Orange/W10 Red f200/W18 Red/W18 Yellow w60/W29 Purple f200",
+    "dimmed": "S20 COrange/W10 CRed f200/W18 CRed/W18 CYellow w60/W29 CPurple f200"
+  },
+  "24": {
+    "source": "S17 Green/W30 Purple f200/W45 Yellow f200",
+    "dimmed": "S17 CGreen/W30 CPurple f200/W45 CYellow f200"
+  },
+  "25": {
+    "source": "S19 Green/W9 Yellow 60 fd800/W31 Purple f200",
+    "dimmed": "S19 CGreen/W9 CYellow 60 fd800/W31 CPurple f200"
+  },
+  "26": {
+    "source": "S18 Green/W42 Yellow f200",
+    "dimmed": "S18 CGreen/W42 CYellow f200"
+  },
+  "27": {
+    "source": "S21 Orange/W37 Red/W37 Yellow w60/W39 Red/W39 Yellow w60/W41 Red f200",
+    "dimmed": "S21 COrange/W37 CRed/W37 CYellow w60/W39 CRed/W39 CYellow w60/W41 CRed f200"
+  }
+}

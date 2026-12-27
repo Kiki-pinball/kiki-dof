@@ -1,0 +1,19 @@
+{
+  "id": 1505,
+  "display": "Wimbledon (Electromatic 1978)",
+  "xml": "Wimbledon (Electromatic 1978)",
+  "rom": "wimbledon",
+  "aliases": [],
+  "rules": {
+    "1": "E123 Blink fu500 fd600",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102",
+    "14": "E122",
+    "25": "E124 Red",
+    "28": "ON Orange",
+    "29": "ON",
+    "69": "E131",
+    "71": "E132"
+  }
+}

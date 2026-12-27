@@ -1,0 +1,26 @@
+{
+  "id": 1874,
+  "display": "Metallica Remastered (Stern 2024)",
+  "xml": "Metallica Remastered (Stern 2024)",
+  "rom": "mtlr_105h",
+  "aliases": [],
+  "rules": {
+    "1": "L2|L3",
+    "2": "L4|L5|L6",
+    "4": "L1",
+    "8": "S3 Max30",
+    "9": "S4 MAX30",
+    "14": "S51 I40 MAX30/S14 I40 MAX30",
+    "15": "S7 M600 I30",
+    "17": "S5 MAX60",
+    "18": "S6 MAX60",
+    "33": "W36|W37|W38 @t@",
+    "34": "W54|W70 @t@",
+    "35": "S12 MAX60/S8 MAX60/W31 @t@",
+    "36": "S11/S9 MAX60/W37|W38 @t@/W39|W40|W41 @dt@",
+    "37": "S29 60/S29 60 Invert/S19 Max60",
+    "38": "S12 MAX60/W56|W57 @t@",
+    "89": "L4|L5|L6",
+    "106": "L4 Red/L5 Green/L6 Blue"
+  }
+}

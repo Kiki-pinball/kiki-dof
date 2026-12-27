@@ -1,0 +1,38 @@
+{
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "76": {
+    "source": "W32 Red f200 @flshemulo@ L3/W37 Blue @flshemulo@ L4/W24 Light_sea_green f200 @flshemuli@ L5/W40 Red @flshemuli@ L6/W38 Red @flshemuc@ L7/W23 Light_sea_green f200 @flshemuri@ L8/W39 Red @flshemuri@ L9/W31 Red f200 @flshemuro@ L10/W36 Blue @flshemuro@ L11",
+    "dimmed": "W32 LRed f200 @flshemulo@ L3/W37 LBlue @flshemulo@ L4/W24 LLight_sea_green f200 @flshemuli@ L5/W40 LRed @flshemuli@ L6/W38 LRed @flshemuc@ L7/W23 LLight_sea_green f200 @flshemuri@ L8/W39 LRed @flshemuri@ L9/W31 LRed f200 @flshemuro@ L10/W36 LBlue @flshemuro@ L11"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S19 Blue AL0 AT0",
+    "dimmed": "S19 LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W32 Red f200/W37 Blue",
+    "dimmed": "W32 CRed f200/W37 CBlue"
+  },
+  "24": {
+    "source": "W24 Light_sea_green f200/W40 Red",
+    "dimmed": "W24 CLight_sea_green f200/W40 CRed"
+  },
+  "25": {
+    "source": "W38 Red",
+    "dimmed": "W38 CRed"
+  },
+  "26": {
+    "source": "W23 Light_sea_green f200/W39 Red",
+    "dimmed": "W23 CLight_sea_green f200/W39 CRed"
+  },
+  "27": {
+    "source": "W31 Red f200/W36 Blue",
+    "dimmed": "W31 CRed f200/W36 CBlue"
+  }
+}

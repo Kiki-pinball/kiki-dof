@@ -1,0 +1,43 @@
+{
+  "id": 1177,
+  "display": "Circus (Bally)",
+  "xml": "Circus (Bally)",
+  "rom": "Circus_1973",
+  "aliases": [
+    "BigShow_1974"
+  ],
+  "rules": {
+    "1": "E127 Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E120",
+    "11": "E106/E119",
+    "12": "E110/E121",
+    "13": "E105",
+    "14": "E128",
+    "17": "E103",
+    "18": "E104/E125",
+    "19": "E129",
+    "23": "E126 Green w400 f200/E111 Blue f200/E139 Red",
+    "24": "E126 Purple w200 f200/E130 White/E133 Red/E107 Blue f200/E112 Blue f200/E138 RED",
+    "25": "E124 Blue f300/E126 Red f200/E132 Lime/E108 Blue f200/E135 Orange/E137 Red",
+    "26": "E126 Blue w200 f200/E131 Red/E109 Blue f200/E113 Blue f200/E134 Orange",
+    "27": "E126 Yellow w400 f200/E114 Blue f200/E136 Orange",
+    "28": "ON White",
+    "29": "ON",
+    "33": "E119",
+    "34": "E120",
+    "35": "E121",
+    "36": "E106",
+    "37": "E105",
+    "38": "E110",
+    "69": "E141",
+    "70": "E142",
+    "71": "E143",
+    "76": "E126 Green w400 f200 @flshemulo@ L1/E111 Blue f200 @flshemulo@ L2/E139 Red @flshemulo@ L3/E126 Purple w200 f200 @flshemuli@ L4/E130 White @flshemuli@ L5/E133 Red @flshemuli@ L6/E107 Blue f200 @flshemuli@ L7/E112 Blue f200 @flshemuli@ L8/E138 RED @flshemuli@ L9/E124 Blue f300 @flshemuc@ L10/E126 Red f200 @flshemuc@ L11/E132 Lime @flshemuc@ L12/E108 Blue f200 @flshemuc@ L13/E135 Orange @flshemuc@ L14/E137 Red @flshemuc@ L15/E126 Blue w200 f200 @flshemuri@ L16/E131 Red @flshemuri@ L17/E109 Blue f200 @flshemuri@ L18/E113 Blue f200 @flshemuri@ L19/E134 Orange @flshemuri@ L20/E126 Yellow w400 f200 @flshemuro@ L21/E114 Blue f200 @flshemuro@ L22/E136 Orange @flshemuro@ L23",
+    "85": "ON White AT0 AL0 AW100 AH100"
+  }
+}

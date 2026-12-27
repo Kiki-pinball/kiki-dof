@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Cyan AL0 AW34 FU200 FD150 SHPFillTopBottom L10/Red AL35 AW30 FU200 FD150 SHPCirclePulse L10/Cyan AL65 AW35 FU200 FD150 SHPFillTopBottom L10",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S30",
+    "normalized": "S30 I60"
+  },
+  "74": {
+    "source": "S3 Red AL0 AT0 AW100 AH15 L1/S15 Red AL0 AT0 AW100 AH15 L2/S18 White AL0 AT0 AW100 AH15 L3/S19 White AL0 AT0 AW100 AH15 L4/S20 White AL0 AT0 AW100 AH15 L5",
+    "dimmed": "S3 LRed AL0 AT0 AW100 AH15 L1/S15 LRed AL0 AT0 AW100 AH15 L2/S18 LWhite AL0 AT0 AW100 AH15 L3/S19 LWhite AL0 AT0 AW100 AH15 L4/S20 LWhite AL0 AT0 AW100 AH15 L5"
+  },
+  "75": {
+    "source": "S4 Red AL0 AT0 AW100 AH15 L1/S14 Red AL0 AT0 AW100 AH15 L2/S22 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S4 LRed AL0 AT0 AW100 AH15 L1/S14 LRed AL0 AT0 AW100 AH15 L2/S22 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S3 Red @flshemulo@ L1/S15 Red @flshemulo@ L2/S18 White @flshemulo@ L3/S19 White @flshemulo@ L4/S20 White @flshemulo@ L5/S1 Yellow @flshemuli@ L1/S16 Red @flshemuli@ L2/S17 White @flshemuli@ L3/S20 White @flshemuc@ L1/S2 Yellow @flshemuri@ L1/S23 White @flshemuri@ L2/S4 Red @flshemuro@ L1/S14 Red @flshemuro@ L2/S22 White @flshemuro@ L3",
+    "dimmed": "S3 LRed @flshemulo@ L1/S15 LRed @flshemulo@ L2/S18 LWhite @flshemulo@ L3/S19 LWhite @flshemulo@ L4/S20 LWhite @flshemulo@ L5/S1 LYellow @flshemuli@ L1/S16 LRed @flshemuli@ L2/S17 LWhite @flshemuli@ L3/S20 LWhite @flshemuc@ L1/S2 LYellow @flshemuri@ L1/S23 LWhite @flshemuri@ L2/S4 LRed @flshemuro@ L1/S14 LRed @flshemuro@ L2/S22 LWhite @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S32 Cyan AL0 AT0",
+    "dimmed": "S32 LCyan AL0 AT0"
+  },
+  "23": {
+    "source": "S3 Red/S15 Red/S18 White/S19 White/S20 White",
+    "dimmed": "S3 CRed/S15 CRed/S18 CWhite/S19 CWhite/S20 CWhite"
+  },
+  "24": {
+    "source": "S1 Yellow/S16 Red/S17 White",
+    "dimmed": "S1 CYellow/S16 CRed/S17 CWhite"
+  },
+  "25": {
+    "source": "S20 White",
+    "dimmed": "S20 CWhite"
+  },
+  "26": {
+    "source": "S2 Yellow/S23 White",
+    "dimmed": "S2 CYellow/S23 CWhite"
+  },
+  "27": {
+    "source": "S4 Red/S14 Red/S22 White",
+    "dimmed": "S4 CRed/S14 CRed/S22 CWhite"
+  }
+}

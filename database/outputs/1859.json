@@ -1,0 +1,86 @@
+{
+  "74": {
+    "source": "L161 Red AT80 AH20 F200/L164 Gold AT50 AH30 F200/L165 Purple AT35 AH25 F200/L172 Deep_pink AT15 AH30 F200",
+    "dimmed": "L161 LRed AT80 AH20 F200/L164 LGold AT50 AH30 F200/L165 LPurple AT35 AH25 F200/L172 LDeep_pink AT15 AH30 F200"
+  },
+  "75": {
+    "source": "L162 Red AT80 AH20 F200/L169 Magenta AT60 AH30 F200/L170 Gold AT50 AH30 F200/L173 Deep_pink AT15 AH30 F200/L177 Orange AT25 AH30 F200",
+    "dimmed": "L162 LRed AT80 AH20 F200/L169 LMagenta AT60 AH30 F200/L170 LGold AT50 AH30 F200/L173 LDeep_pink AT15 AH30 F200/L177 LOrange AT25 AH30 F200"
+  },
+  "76": {
+    "source": "L175 White AH100 F200/L178 White AH100 F200/L179 Red AH100 F200/L176 Blue AH100 F200",
+    "dimmed": "L175 LWhite AH100 F200/L178 LWhite AH100 F200/L179 LRed AH100 F200/L176 LBlue AH100 F200"
+  },
+  "80": {
+    "source": "S48 Gold 50 AH100 ADD AS300/S5 Red 100 AT80 AH20 ADD AS300/W37 Gold 40 AT40 AL0 AH30 AW100 AS400 ADD L25/W38 Purple 40 AT30 AL0 AH25 AW100 AS400 ADD L25/W59 Blue_violet 40 AT40 AL0 AH20 AW100 AS400 ADD L25/W28|W29|W35|W36 Deep_pink 40 AT25 AL0 AH20 AW100 AS400 ADD L25/L178 White AH100 F200/L179 Red AH100 F200",
+    "dimmed": "S48 LGold 50 AH100 ADD AS300/S5 LRed 100 AT80 AH20 ADD AS300/W37 LGold 40 AT40 AL0 AH30 AW100 AS400 ADD L25/W38 LPurple 40 AT30 AL0 AH25 AW100 AS400 ADD L25/W59 LBlue_violet 40 AT40 AL0 AH20 AW100 AS400 ADD L25/W28|W29|W35|W36 LDeep_pink 40 AT25 AL0 AH20 AW100 AS400 ADD L25/L178 LWhite AH100 F200/L179 LRed AH100 F200"
+  },
+  "81": {
+    "source": "S46 Gold 50 AH100 ADU AS300/S6 Red 100 AT80 AH20 ADU AS300/W49 Gold 40 AT40 AL0 AH30 AW100 AS400 ADU L25/W46 Purple 40 AT30 AL0 AH25 AW100 AS400 ADU L25/W48 Blue_violet 40 AT40 AL0 AH20 AW100 AS400 ADU L25/W33|W34|W50 Deep_pink 40 AT25 AL0 AH20 AW100 AS400 ADU L25/L178 White AH100 F200/L179 Red AH100 F200",
+    "dimmed": "S46 LGold 50 AH100 ADU AS300/S6 LRed 100 AT80 AH20 ADU AS300/W49 LGold 40 AT40 AL0 AH30 AW100 AS400 ADU L25/W46 LPurple 40 AT30 AL0 AH25 AW100 AS400 ADU L25/W48 LBlue_violet 40 AT40 AL0 AH20 AW100 AS400 ADU L25/W33|W34|W50 LDeep_pink 40 AT25 AL0 AH20 AW100 AS400 ADU L25/L178 LWhite AH100 F200/L179 LRed AH100 F200"
+  },
+  "82": {
+    "source": "L178 White 200 AH100/L179 Red 200 AH100",
+    "dimmed": "L178 SWhite 200 AH100/L179 SRed 200 AH100"
+  },
+  "83": {
+    "source": "L171 Gold AH100 F200/L172|L173 Deep_pink AH100 F200/L181 Gold AH100 F200",
+    "dimmed": "L171 LGold AH100 F200/L172|L173 LDeep_pink AH100 F200/L181 LGold AH100 F200"
+  },
+  "84": {
+    "source": "L171 Gold 500 AH100/L175 White 300 AH100",
+    "dimmed": "L171 LGold 500 AH100/L175 LWhite 300 AH100"
+  },
+  "85": {
+    "source": "ON Gold AH100",
+    "dimmed": "ON LGold AH100"
+  },
+  "96": {
+    "source": "ON Blue_violet AL0 AT0/L172|L173 Deep_pink F200 AL0 AT0/L171 Gold F200 AL0 AT0/L178 White F200 AL0 AT0/L179 Red F200 AL0 AT0/L181 Gold F200 AL0 AT0",
+    "dimmed": "ON LBlue_violet AL0 AT0/L172|L173 LDeep_pink F200 AL0 AT0/L171 LGold F200 AL0 AT0/L178 LWhite F200 AL0 AT0/L179 LRed F200 AL0 AT0/L181 LGold F200 AL0 AT0"
+  },
+  "107": {
+    "source": "L4 Red AH100/L5 Green AH100/L6 Blue AH100",
+    "dimmed": "L4 LRed AH100/L5 LGreen AH100/L6 LBlue AH100"
+  },
+  "109": {
+    "source": "L47 Gold AH100",
+    "dimmed": "L47 LGold AH100"
+  },
+  "112": {
+    "source": "L2 Gold AH100",
+    "dimmed": "L2 LGold AH100"
+  },
+  "20": {
+    "source": "L161 Red f200/L164 Gold f200/L165 Purple f200/L172 Deep_pink f200",
+    "dimmed": "L161 CRed f200/L164 CGold f200/L165 CPurple f200/L172 CDeep_pink f200"
+  },
+  "21": {
+    "source": "L166|L167|L168 Blue_violet f200/L171 Gold f200/L175 White f200/L178 White f200/L179 Red f200",
+    "dimmed": "L166|L167|L168 CBlue_violet f200/L171 CGold f200/L175 CWhite f200/L178 CWhite f200/L179 CRed f200"
+  },
+  "22": {
+    "source": "L162 Red f200/L169 Magenta f200/L170 Gold f200/L173 Deep_pink f200/L181 Gold f200",
+    "dimmed": "L162 CRed f200/L169 CMagenta f200/L170 CGold f200/L173 CDeep_pink f200/L181 CGold f200"
+  },
+  "23": {
+    "source": "L161 Red f200/L164 Gold f200/L165 Purple f200",
+    "dimmed": "L161 CRed f200/L164 CGold f200/L165 CPurple f200"
+  },
+  "24": {
+    "source": "L172 Deep_pink f200/L160 Gold f200",
+    "dimmed": "L172 CDeep_pink f200/L160 CGold f200"
+  },
+  "25": {
+    "source": "L166|L167|L168 Blue_violet f200/L171 Gold f200/L175 White f200/L178 White f200/L179 Red f200",
+    "dimmed": "L166|L167|L168 CBlue_violet f200/L171 CGold f200/L175 CWhite f200/L178 CWhite f200/L179 CRed f200"
+  },
+  "26": {
+    "source": "L169 Magenta f200/L170 Gold f200/L173 Deep_pink f200/L177 Orange f200",
+    "dimmed": "L169 CMagenta f200/L170 CGold f200/L173 CDeep_pink f200/L177 COrange f200"
+  },
+  "27": {
+    "source": "L162 Red f200/L176 Blue f200/L181 Gold f200",
+    "dimmed": "L162 CRed f200/L176 CBlue f200/L181 CGold f200"
+  }
+}

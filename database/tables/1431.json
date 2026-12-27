@@ -1,0 +1,13 @@
+{
+  "id": 1431,
+  "display": "A Samiurai's Vengence",
+  "xml": "A Samiurai's Vengence",
+  "rom": "fx_samiurai",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

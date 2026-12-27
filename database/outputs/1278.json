@@ -1,0 +1,38 @@
+{
+  "14": {
+    "source": "E108",
+    "normalized": "E108 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd600",
+    "normalized": "E200 Blink"
+  },
+  "76": {
+    "source": "E203 Blue @flshemulo@ L1/E216 Red f400  @flshemulo@ L2/E250 Medium_slate_blue w300 f200 @flshemulo@ L3/E240 Medium_purple w600 f200 @flshemulo@ L4/E220 Medium_purple f200 @flshemulo@ L5/E225 Dark_orange f200 @flshemulo@ L6/E207 Blue @flshemulo@ L7/E250 Medium_slate_blue w150 f200 @flshemuli@ L8/E240 Dark_orange w450 f200 @flshemuli@ L9/E221 Dark_slate_blue f200 @flshemuli@ L10/E217 Red f200 @flshemuli@ L11/E211 Red f200 @flshemuli@ L12/E250 Medium_slate_blue f200 @flshemuc@ L13/E226 Dark_orange fd800 @flshemuc@ L14/E240 Medium_purple w300 f200 @flshemuc@ L15/E222 Red f200 @flshemuc@ L16/E209 Red f200 @flshemuc@ L17/E250 Medium_slate_blue w150 f200 @flshemuri@ L18/E240 Dark_orange w150 f200 @flshemuri@ L19/E223 Dark_slate_blue f200 @flshemuri@ L20/E218 Red f200 @flshemuri@ L21/E210 Blue @flshemuri@ L22/E205 Blue @flshemuro@ L23/E250 Medium_slate_blue w300 f200 @flshemuro@ L24/E240 Medium_purple f200 @flshemuro@ L25/E224 Medium_purple f200 @flshemuro@ L26/E226 Dark_orange f200 @flshemuro@ L27/E208 Red @flshemuro@ L28",
+    "dimmed": "E203 LBlue @flshemulo@ L1/E216 LRed f400  @flshemulo@ L2/E250 LMedium_slate_blue w300 f200 @flshemulo@ L3/E240 LMedium_purple w600 f200 @flshemulo@ L4/E220 LMedium_purple f200 @flshemulo@ L5/E225 LDark_orange f200 @flshemulo@ L6/E207 LBlue @flshemulo@ L7/E250 LMedium_slate_blue w150 f200 @flshemuli@ L8/E240 LDark_orange w450 f200 @flshemuli@ L9/E221 LDark_slate_blue f200 @flshemuli@ L10/E217 LRed f200 @flshemuli@ L11/E211 LRed f200 @flshemuli@ L12/E250 LMedium_slate_blue f200 @flshemuc@ L13/E226 LDark_orange fd800 @flshemuc@ L14/E240 LMedium_purple w300 f200 @flshemuc@ L15/E222 LRed f200 @flshemuc@ L16/E209 LRed f200 @flshemuc@ L17/E250 LMedium_slate_blue w150 f200 @flshemuri@ L18/E240 LDark_orange w150 f200 @flshemuri@ L19/E223 LDark_slate_blue f200 @flshemuri@ L20/E218 LRed f200 @flshemuri@ L21/E210 LBlue @flshemuri@ L22/E205 LBlue @flshemuro@ L23/E250 LMedium_slate_blue w300 f200 @flshemuro@ L24/E240 LMedium_purple f200 @flshemuro@ L25/E224 LMedium_purple f200 @flshemuro@ L26/E226 LDark_orange f200 @flshemuro@ L27/E208 LRed @flshemuro@ L28"
+  },
+  "85": {
+    "source": "ON Medium_slate_blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMedium_slate_blue AT0 AL0 AW100 AH100"
+  },
+  "23": {
+    "source": "E203 Blue/E216 Red f400/E250 Medium_slate_blue w300 f200/E240 Medium_purple w600 f200/E220 Medium_purple f200/E225 Dark_orange f200/E207 Blue",
+    "dimmed": "E203 CBlue/E216 CRed f400/E250 CMedium_slate_blue w300 f200/E240 CMedium_purple w600 f200/E220 CMedium_purple f200/E225 CDark_orange f200/E207 CBlue"
+  },
+  "24": {
+    "source": "E250 Medium_slate_blue w150 f200/E240 Dark_orange w450 f200/E221 Dark_slate_blue f200/E217 Red f200/E211 Red f200",
+    "dimmed": "E250 CMedium_slate_blue w150 f200/E240 CDark_orange w450 f200/E221 CDark_slate_blue f200/E217 CRed f200/E211 CRed f200"
+  },
+  "25": {
+    "source": "E250 Medium_slate_blue f200/E226 Dark_orange fd800/E240 Medium_purple w300 f200/E222 Red f200/E209 Red f200",
+    "dimmed": "E250 CMedium_slate_blue f200/E226 CDark_orange fd800/E240 CMedium_purple w300 f200/E222 CRed f200/E209 CRed f200"
+  },
+  "26": {
+    "source": "E250 Medium_slate_blue w150 f200/E240 Dark_orange w150 f200/E223 Dark_slate_blue f200/E218 Red f200/E210 Blue",
+    "dimmed": "E250 CMedium_slate_blue w150 f200/E240 CDark_orange w150 f200/E223 CDark_slate_blue f200/E218 CRed f200/E210 CBlue"
+  },
+  "27": {
+    "source": "E205 Blue/E250 Medium_slate_blue w300 f200/E240 Medium_purple f200/E224 Medium_purple f200/E226 Dark_orange f200/E208 Red",
+    "dimmed": "E205 CBlue/E250 CMedium_slate_blue w300 f200/E240 CMedium_purple f200/E224 CMedium_purple f200/E226 CDark_orange f200/E208 CRed"
+  }
+}

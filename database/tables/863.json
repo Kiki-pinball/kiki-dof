@@ -1,0 +1,13 @@
+{
+  "id": 863,
+  "display": "FP: Paragon",
+  "xml": "FP: Paragon",
+  "rom": "fp_paragon",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

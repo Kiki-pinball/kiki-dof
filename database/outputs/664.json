@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Green AL0 AW34 FU200 FD150 SHPCross2 L2/Red AL35 AW30 FU200 FD150 SHPSquarePlop L2/Green AL65 AW35 FU200 FD150 SHPCross2 L2",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S1",
+    "normalized": "S1 I60"
+  },
+  "74": {
+    "source": "W17 Green f200 AL0 AT0 AW100 AH15 L0/W48 Red f200 AL0 AT0 AW100 AH15 L1/W55 Blue AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W17 LGreen f200 AL0 AT0 AW100 AH15 L0/W48 LRed f200 AL0 AT0 AW100 AH15 L1/W55 LBlue AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W26 Red f200 AL0 AT0 AW100 AH15 L0/W47 Red f200 AL0 AT0 AW100 AH15 L1/W56 Blue AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W26 LRed f200 AL0 AT0 AW100 AH15 L0/W47 LRed f200 AL0 AT0 AW100 AH15 L1/W56 LBlue AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W17 Green f200 @flshemulo@ L0/W48 Red f200 @flshemulo@ L1/W55 Blue @flshemulo@ L2/W16 Green f200 @flshemuli@ L0/E101 Magenta @flshemuli@ L1/W15 Green f200 @flshemuc@ L0/W44 White @flshemuc@ L1/E102 Magenta @flshemuc@ L2/W25 Red f200 @flshemuri@ L0/W26 Red f200 @flshemuro@ L0/W47 Red f200 @flshemuro@ L1/W56 Blue @flshemuro@ L2",
+    "dimmed": "W17 LGreen f200 @flshemulo@ L0/W48 LRed f200 @flshemulo@ L1/W55 LBlue @flshemulo@ L2/W16 LGreen f200 @flshemuli@ L0/E101 LMagenta @flshemuli@ L1/W15 LGreen f200 @flshemuc@ L0/W44 LWhite @flshemuc@ L1/E102 LMagenta @flshemuc@ L2/W25 LRed f200 @flshemuri@ L0/W26 LRed f200 @flshemuro@ L0/W47 LRed f200 @flshemuro@ L1/W56 LBlue @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Turquoise AL0 AT0",
+    "dimmed": "ON LTurquoise AL0 AT0"
+  },
+  "23": {
+    "source": "W17 Green f200/W48 Red f200/W55 Blue",
+    "dimmed": "W17 CGreen f200/W48 CRed f200/W55 CBlue"
+  },
+  "24": {
+    "source": "W16 Green f200/E101 Magenta",
+    "dimmed": "W16 CGreen f200/E101 CMagenta"
+  },
+  "25": {
+    "source": "W15 Green f200/W44 White/E102 Magenta",
+    "dimmed": "W15 CGreen f200/W44 CWhite/E102 CMagenta"
+  },
+  "26": {
+    "source": "W25 Red f200",
+    "dimmed": "W25 CRed f200"
+  },
+  "27": {
+    "source": "W26 Red f200/W47 Red f200/W56 Blue",
+    "dimmed": "W26 CRed f200/W47 CRed f200/W56 CBlue"
+  }
+}

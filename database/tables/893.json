@@ -1,0 +1,13 @@
+{
+  "id": 893,
+  "display": "FP: Tribute to the 80's - Astrohits",
+  "xml": "FP: Tribute to the 80's - Astrohits",
+  "rom": "fp_astrohits",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

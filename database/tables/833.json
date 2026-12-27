@@ -1,0 +1,13 @@
+{
+  "id": 833,
+  "display": "FP: Blue vs Pink",
+  "xml": "FP: Blue vs Pink",
+  "rom": "fp_bvp",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

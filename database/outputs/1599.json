@@ -1,0 +1,34 @@
+{
+  "14": {
+    "source": "E111",
+    "normalized": "E111 I60"
+  },
+  "76": {
+    "source": "E201 Yellow @flshemulo@ L0/E206 Blue @flshemulo@ L1/E207 Red @flshemulo@ L2/E208 Red @flshemulo@ L3/E211 Blue @flshemulo@ L4/E108 Yellow @flshemulo@ L5/E203 Dark_orange @flshemuli@ L6/E206 Blue @flshemuli@ L7/E207 Red @flshemuli@ L8/E208 Red @flshemuli@ L9/E211 Red @flshemuli@ L10/E204 Red @flshemuc@ L11/E208 Red @flshemuc@ L12/E250 Deep_pink @flshemuc@ L13/E109 Yellow @flshemuc@ L14/E212 Yellow @flshemuc@ L15/E205 Dark_orange @flshemuri@ L16/E209 Yellow @flshemuri@ L17/E210 Lime_green @flshemuri@ L18/E208 Red @flshemuri@ L19/E211 Yellow @flshemuri@ L20/E202 Yellow @flshemuro@ L21/E209 Yellow @flshemuro@ L22/E210 Lime_green @flshemuro@ L23/E208 Red @flshemuro@ L24/E211 Lime_green @flshemuro@ L25/E110 Yellow @flshemuro@ L26",
+    "dimmed": "E201 LYellow @flshemulo@ L0/E206 LBlue @flshemulo@ L1/E207 LRed @flshemulo@ L2/E208 LRed @flshemulo@ L3/E211 LBlue @flshemulo@ L4/E108 LYellow @flshemulo@ L5/E203 LDark_orange @flshemuli@ L6/E206 LBlue @flshemuli@ L7/E207 LRed @flshemuli@ L8/E208 LRed @flshemuli@ L9/E211 LRed @flshemuli@ L10/E204 LRed @flshemuc@ L11/E208 LRed @flshemuc@ L12/E250 LDeep_pink @flshemuc@ L13/E109 LYellow @flshemuc@ L14/E212 LYellow @flshemuc@ L15/E205 LDark_orange @flshemuri@ L16/E209 LYellow @flshemuri@ L17/E210 LLime_green @flshemuri@ L18/E208 LRed @flshemuri@ L19/E211 LYellow @flshemuri@ L20/E202 LYellow @flshemuro@ L21/E209 LYellow @flshemuro@ L22/E210 LLime_green @flshemuro@ L23/E208 LRed @flshemuro@ L24/E211 LLime_green @flshemuro@ L25/E110 LYellow @flshemuro@ L26"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "23": {
+    "source": "E201 Yellow/E206 Blue/E207 Red/E208 Red/E211 Blue/E108 Yellow",
+    "dimmed": "E201 CYellow/E206 CBlue/E207 CRed/E208 CRed/E211 CBlue/E108 CYellow"
+  },
+  "24": {
+    "source": "E203 Dark_orange/E206 Blue/E207 Red/E208 Red/E211 Red",
+    "dimmed": "E203 CDark_orange/E206 CBlue/E207 CRed/E208 CRed/E211 CRed"
+  },
+  "25": {
+    "source": "E204 Red/E208 Red/E250 Deep_pink/E109 Yellow/E212 Yellow",
+    "dimmed": "E204 CRed/E208 CRed/E250 CDeep_pink/E109 CYellow/E212 CYellow"
+  },
+  "26": {
+    "source": "E205 Dark_orange/E209 Yellow/E210 Lime_green/E208 Red/E211 Yellow",
+    "dimmed": "E205 CDark_orange/E209 CYellow/E210 CLime_green/E208 CRed/E211 CYellow"
+  },
+  "27": {
+    "source": "E202 Yellow/E209 Yellow/E210 Lime_green/E208 Red/E211 Lime_green/E110 Yellow",
+    "dimmed": "E202 CYellow/E209 CYellow/E210 CLime_green/E208 CRed/E211 CLime_green/E110 CYellow"
+  }
+}

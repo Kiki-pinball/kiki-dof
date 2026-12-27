@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Cyan AL0 AW19 FU200 FD150 SHPArrowRight L3/Red AL20 AW19 FU200 FD150 SHPDiamondPulse L3/Cyan AL40 AW19 FU200 FD150 SHPArrowRight L3/Red AL60 AW19 FU200 FD150 SHPDiamondPulse L3/Cyan AL80 AW19 FU200 FD150 SHPArrowRight L3",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S3",
+    "normalized": "S3 I60"
+  },
+  "74": {
+    "source": "S13 Gray AL0 AT0 AW100 AH15 L1/W27 Gray AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S13 LGray AL0 AT0 AW100 AH15 L1/W27 LGray AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S12 Cyan AL0 AT0 AW100 AH15 L1/W28 Green f200 AL0 AT0 AW100 AH15 L2/W29 Cyan f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S12 LCyan AL0 AT0 AW100 AH15 L1/W28 LGreen f200 AL0 AT0 AW100 AH15 L2/W29 LCyan f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S13 Gray @flshemulo@ L1/W27 Gray @flshemulo@ L2/W10 Green f200 @flshemuli@ L1/W34 Red f200 @flshemuli@ L2/S14 Cyan @flshemuc@ L1/W12 Green f200 @flshemuri@ L1/W33 Yellow f200 @flshemuri@ L2/S12 Cyan @flshemuro@ L1/W28 Green f200 @flshemuro@ L2/W29 Cyan f200 @flshemuro@ L3",
+    "dimmed": "S13 LGray @flshemulo@ L1/W27 LGray @flshemulo@ L2/W10 LGreen f200 @flshemuli@ L1/W34 LRed f200 @flshemuli@ L2/S14 LCyan @flshemuc@ L1/W12 LGreen f200 @flshemuri@ L1/W33 LYellow f200 @flshemuri@ L2/S12 LCyan @flshemuro@ L1/W28 LGreen f200 @flshemuro@ L2/W29 LCyan f200 @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Cyan AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCyan AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "S13 Gray/W27 Gray",
+    "dimmed": "S13 CGray/W27 CGray"
+  },
+  "24": {
+    "source": "W10 Green f200/W34 Red f200",
+    "dimmed": "W10 CGreen f200/W34 CRed f200"
+  },
+  "25": {
+    "source": "S14 Cyan",
+    "dimmed": "S14 CCyan"
+  },
+  "26": {
+    "source": "W12 Green f200/W33 Yellow f200",
+    "dimmed": "W12 CGreen f200/W33 CYellow f200"
+  },
+  "27": {
+    "source": "S12 Cyan/W28 Green f200/W29 Cyan f200",
+    "dimmed": "S12 CCyan/W28 CGreen f200/W29 CCyan f200"
+  }
+}

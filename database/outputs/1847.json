@@ -1,0 +1,22 @@
+{
+  "14": {
+    "source": "E127",
+    "normalized": "E127 I60"
+  },
+  "1": {
+    "source": "on blink fu500 fd600",
+    "normalized": "on blink"
+  },
+  "24": {
+    "source": "E206 red",
+    "dimmed": "E206 Cred"
+  },
+  "25": {
+    "source": "E205 green/E207 blue/E229 red",
+    "dimmed": "E205 Cgreen/E207 Cblue/E229 Cred"
+  },
+  "26": {
+    "source": "E208 red",
+    "dimmed": "E208 Cred"
+  }
+}

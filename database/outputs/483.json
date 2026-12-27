@@ -1,0 +1,62 @@
+{
+  "87": {
+    "source": "Green L4 AT0 APCBlue/White L5 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E111",
+    "normalized": "E111 I60"
+  },
+  "1": {
+    "source": "E126 Blink fu500 fd600",
+    "normalized": "E126 Blink"
+  },
+  "74": {
+    "source": "E103 Blue AT0 AH12 L0/E117 White 150 4 AT0 AH12 ADR AS166 L1/E127 Orange fu200 AT0 AH12 L2/E127 Purple w200 fd200 AT0 AH12 L3/E134 Purple w1500 125 20 AT0 AH12 ADR AS200 L4/E150 Blue fd1000 AT0 AH12 L5/E151 Green 60 AT0 AH12 L6/E152 Green fd1000 AT0 AH12 L7/E153 Green fd2000 AT0 AH12 L8/E154 Red fd1000 AT0 AH12 L9/E155 White 250 5 AT0 AH12 L10/E240 Purple AT0 AH12 L11/E340 Purple Blink 125 AT0 AH12 ADR AS200 L12/E440 Purple Blink 125 AT0 AH12 ADR AS200 L13",
+    "dimmed": "E103 LBlue AT0 AH12 L0/E117 LWhite 150 4 AT0 AH12 ADR AS166 L1/E127 LOrange fu200 AT0 AH12 L2/E127 LPurple w200 fd200 AT0 AH12 L3/E134 LPurple w1500 125 20 AT0 AH12 ADR AS200 L4/E150 LBlue fd1000 AT0 AH12 L5/E151 LGreen 60 AT0 AH12 L6/E152 LGreen fd1000 AT0 AH12 L7/E153 LGreen fd2000 AT0 AH12 L8/E154 LRed fd1000 AT0 AH12 L9/E155 LWhite 250 5 AT0 AH12 L10/E240 LPurple AT0 AH12 L11/E340 LPurple Blink 125 AT0 AH12 ADR AS200 L12/E440 LPurple Blink 125 AT0 AH12 ADR AS200 L13"
+  },
+  "75": {
+    "source": "E104 Blue AT0 AH12 L0/E116 White f200 AT0 AH12 L1/E117 White 150 4 AT0 AH12 ADR AS166 L2/E130 Orange fu200 AT0 AH12 L3/E130 Purple w2000 fd200 AT0 AH12 L4/E134 Purple w1500 125 20 AT0 AH12 ADR AS200 L5/E150 Blue fd1000 AT0 AH12 L6/E151 Green 60 AT0 AH12 L7/E152 Green fd1000 AT0 AH12 L8/E153 Green fd2000 AT0 AH12 L9/E154 Red fd1000 AT0 AH12 L10/E155 White 250 5 AT0 AH12 L11/E242 Purple AT0 AH12 L12/E342 Purple Blink 125 AT0 AH12 ADR AS200 L13/E442 Purple Blink 125 AT0 AH12 ADR AS200 L14",
+    "dimmed": "E104 LBlue AT0 AH12 L0/E116 LWhite f200 AT0 AH12 L1/E117 LWhite 150 4 AT0 AH12 ADR AS166 L2/E130 LOrange fu200 AT0 AH12 L3/E130 LPurple w2000 fd200 AT0 AH12 L4/E134 LPurple w1500 125 20 AT0 AH12 ADR AS200 L5/E150 LBlue fd1000 AT0 AH12 L6/E151 LGreen 60 AT0 AH12 L7/E152 LGreen fd1000 AT0 AH12 L8/E153 LGreen fd2000 AT0 AH12 L9/E154 LRed fd1000 AT0 AH12 L10/E155 LWhite 250 5 AT0 AH12 L11/E242 LPurple AT0 AH12 L12/E342 LPurple Blink 125 AT0 AH12 ADR AS200 L13/E442 LPurple Blink 125 AT0 AH12 ADR AS200 L14"
+  },
+  "76": {
+    "source": "E103 Blue @flshemulo@ L1/E117 White 600 4 @flshemulo@ L2/E127 Orange fu200 @flshemulo@ L3/E127 Purple w200 fd200 @flshemulo@ L4/E134 Purple w1500 1000 20 @flshemulo@ L5/E150 Blue fd1000 @flshemulo@ L6/E151 Green 60 @flshemulo@ L7/E152 Green fd1000 @flshemulo@ L8/E153 Green fd2000 @flshemulo@ L9/E154 Red fd1000 @flshemulo@ L10/E155 White 250 5 @flshemulo@ L11/E240 Purple @flshemulo@ L12/E340 Purple Blink 400 @flshemulo@ L13/E440 Purple Blink 50 @flshemulo@ L14/E128 Orange fu200 @flshemuli@ L1/E128 Purple w200 fd200 @flshemuli@ L2/E134 Green w500 1000 20 @flshemuli@ L3/E114 White f200 @flshemuc@ L1/E117 White 600 4 @flshemuc@ L2/E134 Blue 1000 20 @flshemuc@ L3/E115 White f200 @flshemuri@ L1/E129 Orange fu200 @flshemuri@ L2/E129 Purple w200 fd200 @flshemuri@ L3/E134 Green w500 1000 20 @flshemuri@ L4/E241 Purple @flshemuri@ L5/E341 Purple Blink 400 @flshemuri@ L6/E441 Purple Blink 50 @flshemuri@ L7/E104 Blue @flshemuro@ L1/E116 White f200 @flshemuro@ L2/E117 White 600 4 @flshemuro@ L3/E130 Orange fu200 @flshemuro@ L4/E130 Purple w2000 fd200 @flshemuro@ L5/E134 Purple w1500 1000 20 @flshemuro@ L6/E150 Blue fd1000 @flshemuro@ L7/E151 Green 60 @flshemuro@ L8/E152 Green fd1000 @flshemuro@ L9/E153 Green fd2000 @flshemuro@ L10/E154 Red fd1000 @flshemuro@ L11/E155 White 250 5 @flshemuro@ L12/E242 Purple @flshemuro@ L13/E342 Purple Blink 400 @flshemuro@ L14/E442 Purple Blink 50 @flshemuro@ L15",
+    "dimmed": "E103 LBlue @flshemulo@ L1/E117 LWhite 600 4 @flshemulo@ L2/E127 LOrange fu200 @flshemulo@ L3/E127 LPurple w200 fd200 @flshemulo@ L4/E134 LPurple w1500 1000 20 @flshemulo@ L5/E150 LBlue fd1000 @flshemulo@ L6/E151 LGreen 60 @flshemulo@ L7/E152 LGreen fd1000 @flshemulo@ L8/E153 LGreen fd2000 @flshemulo@ L9/E154 LRed fd1000 @flshemulo@ L10/E155 LWhite 250 5 @flshemulo@ L11/E240 LPurple @flshemulo@ L12/E340 LPurple Blink 400 @flshemulo@ L13/E440 LPurple Blink 50 @flshemulo@ L14/E128 LOrange fu200 @flshemuli@ L1/E128 LPurple w200 fd200 @flshemuli@ L2/E134 LGreen w500 1000 20 @flshemuli@ L3/E114 LWhite f200 @flshemuc@ L1/E117 LWhite 600 4 @flshemuc@ L2/E134 LBlue 1000 20 @flshemuc@ L3/E115 LWhite f200 @flshemuri@ L1/E129 LOrange fu200 @flshemuri@ L2/E129 LPurple w200 fd200 @flshemuri@ L3/E134 LGreen w500 1000 20 @flshemuri@ L4/E241 LPurple @flshemuri@ L5/E341 LPurple Blink 400 @flshemuri@ L6/E441 LPurple Blink 50 @flshemuri@ L7/E104 LBlue @flshemuro@ L1/E116 LWhite f200 @flshemuro@ L2/E117 LWhite 600 4 @flshemuro@ L3/E130 LOrange fu200 @flshemuro@ L4/E130 LPurple w2000 fd200 @flshemuro@ L5/E134 LPurple w1500 1000 20 @flshemuro@ L6/E150 LBlue fd1000 @flshemuro@ L7/E151 LGreen 60 @flshemuro@ L8/E152 LGreen fd1000 @flshemuro@ L9/E153 LGreen fd2000 @flshemuro@ L10/E154 LRed fd1000 @flshemuro@ L11/E155 LWhite 250 5 @flshemuro@ L12/E242 LPurple @flshemuro@ L13/E342 LPurple Blink 400 @flshemuro@ L14/E442 LPurple Blink 50 @flshemuro@ L15"
+  },
+  "83": {
+    "source": "E131 Green AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E131 Green AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "E131 LGreen AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E131 LGreen AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E150 Blue fd1000 AL0 AT0/E151 Green 60 AL0 AT0/E152 Green fd1000 AL0 AT0/E153 Green fd2000 AL0 AT0/E154 Red fd1000 AL0 AT0/E155 White 250 5 AL0 AT0/E156 Green fu8000 fd8000 AL0 AT0/E157 Green fu2000 fd2000 AL0 AT0/E158 Dark_blue AL0 AT0/E159 Blue AL0 AT0/E160 Brown AL0 AT0/E161 Crimson AL0 AT0/E162 White AL0 AT0/E163 Red AL0 AT0/E164 Magenta AL0 AT0/E165 White AL0 AT0",
+    "dimmed": "E150 LBlue fd1000 AL0 AT0/E151 LGreen 60 AL0 AT0/E152 LGreen fd1000 AL0 AT0/E153 LGreen fd2000 AL0 AT0/E154 LRed fd1000 AL0 AT0/E155 LWhite 250 5 AL0 AT0/E156 LGreen fu8000 fd8000 AL0 AT0/E157 LGreen fu2000 fd2000 AL0 AT0/E158 LDark_blue AL0 AT0/E159 LBlue AL0 AT0/E160 LBrown AL0 AT0/E161 LCrimson AL0 AT0/E162 LWhite AL0 AT0/E163 LRed AL0 AT0/E164 LMagenta AL0 AT0/E165 LWhite AL0 AT0"
+  },
+  "118": {
+    "source": "E131 Green AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E131 Green AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "E131 LGreen AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E131 LGreen AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "23": {
+    "source": "E103 Blue/E117 White 600 4/E127 Orange fu200/E127 Purple w200 fd200/E134 Purple w1500 1000 20/E150 Blue fd1000/E151 Green 60/E152 Green fd1000/E153 Green fd2000/E154 Red fd1000/E155 White 250 5/E240 Purple/E340 Purple Blink 400/E440 Purple Blink 50",
+    "dimmed": "E103 CBlue/E117 CWhite 600 4/E127 COrange fu200/E127 CPurple w200 fd200/E134 CPurple w1500 1000 20/E150 CBlue fd1000/E151 CGreen 60/E152 CGreen fd1000/E153 CGreen fd2000/E154 CRed fd1000/E155 CWhite 250 5/E240 CPurple/E340 CPurple Blink 400/E440 CPurple Blink 50"
+  },
+  "24": {
+    "source": "E128 Orange fu200/E128 Purple w200 fd200/E134 Green w500 1000 20",
+    "dimmed": "E128 COrange fu200/E128 CPurple w200 fd200/E134 CGreen w500 1000 20"
+  },
+  "25": {
+    "source": "E114 White f200/E117 White 600 4/E134 Blue 1000 20",
+    "dimmed": "E114 CWhite f200/E117 CWhite 600 4/E134 CBlue 1000 20"
+  },
+  "26": {
+    "source": "E115 White f200/E129 Orange fu200/E129 Purple w200 fd200/E134 Green w500 1000 20/E241 Purple/E341 Purple Blink 400/E441 Purple Blink 50",
+    "dimmed": "E115 CWhite f200/E129 COrange fu200/E129 CPurple w200 fd200/E134 CGreen w500 1000 20/E241 CPurple/E341 CPurple Blink 400/E441 CPurple Blink 50"
+  },
+  "27": {
+    "source": "E104 Blue/E116 White f200/E117 White 600 4/E130 Orange fu200/E130 Purple w2000 fd200/E134 Purple w1500 1000 20/E150 Blue fd1000/E151 Green 60/E152 Green fd1000/E153 Green fd2000/E154 Red fd1000/E155 White 250 5/E242 Purple/E342 Purple Blink 400/E442 Purple Blink 50",
+    "dimmed": "E104 CBlue/E116 CWhite f200/E117 CWhite 600 4/E130 COrange fu200/E130 CPurple w2000 fd200/E134 CPurple w1500 1000 20/E150 CBlue fd1000/E151 CGreen 60/E152 CGreen fd1000/E153 CGreen fd2000/E154 CRed fd1000/E155 CWhite 250 5/E242 CPurple/E342 CPurple Blink 400/E442 CPurple Blink 50"
+  }
+}

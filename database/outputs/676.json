@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Orange AL0 AW34 FU200 FD150 SHPArrowRight L4/Magenta AL35 AW30 FU200 FD150 SHPFillRightLeft L4/Orange AL65 AW35 FU200 FD150 SHPArrowRight L4",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "S9 Orange AL0 AT0 AW100 AH15 L0/W9 Red f200 AL0 AT0 AW100 AH15 L1/W12 Blue f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S9 LOrange AL0 AT0 AW100 AH15 L0/W9 LRed f200 AL0 AT0 AW100 AH15 L1/W12 LBlue f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S13 Orange AL0 AT0 AW100 AH15 L0/W15 Blue f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "S13 LOrange AL0 AT0 AW100 AH15 L0/W15 LBlue f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "S9 Orange @flshemulo@ L0/W9 Red f200 @flshemulo@ L1/W12 Blue f200 @flshemulo@ L2/S4 Red @flshemuli@ L0/W13 Orange f200 @flshemuli@ L1/S6 Blue @flshemuc@ L0/E103 Cyan f200 @flshemuc@ L1/S16 Red @flshemuri@ L0/W14 Orange f200 @flshemuri@ L1/S13 Orange @flshemuro@ L0/W15 Blue f200 @flshemuro@ L1",
+    "dimmed": "S9 LOrange @flshemulo@ L0/W9 LRed f200 @flshemulo@ L1/W12 LBlue f200 @flshemulo@ L2/S4 LRed @flshemuli@ L0/W13 LOrange f200 @flshemuli@ L1/S6 LBlue @flshemuc@ L0/E103 LCyan f200 @flshemuc@ L1/S16 LRed @flshemuri@ L0/W14 LOrange f200 @flshemuri@ L1/S13 LOrange @flshemuro@ L0/W15 LBlue f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "S9 Orange/W9 Red f200/W12 Blue f200",
+    "dimmed": "S9 COrange/W9 CRed f200/W12 CBlue f200"
+  },
+  "24": {
+    "source": "S4 Red/W13 Orange f200",
+    "dimmed": "S4 CRed/W13 COrange f200"
+  },
+  "25": {
+    "source": "S6 Blue/E103 Cyan f200",
+    "dimmed": "S6 CBlue/E103 CCyan f200"
+  },
+  "26": {
+    "source": "S16 Red/W14 Orange f200",
+    "dimmed": "S16 CRed/W14 COrange f200"
+  },
+  "27": {
+    "source": "S13 Orange/W15 Blue f200",
+    "dimmed": "S13 COrange/W15 CBlue f200"
+  }
+}

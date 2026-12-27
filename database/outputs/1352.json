@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "E110",
+    "normalized": "E110 I60"
+  },
+  "23": {
+    "source": "E204 Green/E110 Red/E201 Red/E203 Yellow",
+    "dimmed": "E204 CGreen/E110 CRed/E201 CRed/E203 CYellow"
+  },
+  "24": {
+    "source": "E204 Green/E110 Red/E209 Saddle_brown/E208 Red/E202 Blue",
+    "dimmed": "E204 CGreen/E110 CRed/E209 CSaddle_brown/E208 CRed/E202 CBlue"
+  },
+  "25": {
+    "source": "E204 Green/E110 Red/E209 Saddle_brown/E208 Red/E202 Blue/E203 Yellow",
+    "dimmed": "E204 CGreen/E110 CRed/E209 CSaddle_brown/E208 CRed/E202 CBlue/E203 CYellow"
+  },
+  "26": {
+    "source": "E110 Red/E209 Saddle_brown/E208 Red/E202 Blue",
+    "dimmed": "E110 CRed/E209 CSaddle_brown/E208 CRed/E202 CBlue"
+  },
+  "27": {
+    "source": "E110 Red/E201 Red/E203 Yellow",
+    "dimmed": "E110 CRed/E201 CRed/E203 CYellow"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 871,
+  "display": "FP: Scared Stiff",
+  "xml": "FP: Scared Stiff",
+  "rom": "fp_scaredstiff",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1427,
+  "display": "Crypt of the Necrodancer",
+  "xml": "Crypt of the Necrodancer",
+  "rom": "fx_necrodancer",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "20": {
+    "source": "E103 White 150/E105 White 150/E121 Blue 400",
+    "dimmed": "E103 CWhite 150/E105 CWhite 150/E121 CBlue 400"
+  },
+  "21": {
+    "source": "E120 Red 1000/E122 White 1000/E125 Green 800/E126 Green 1500/E127 Purple 800",
+    "dimmed": "E120 CRed 1000/E122 CWhite 1000/E125 CGreen 800/E126 CGreen 1500/E127 CPurple 800"
+  },
+  "22": {
+    "source": "E104 White 150/E106 White 150/E121 Blue 400",
+    "dimmed": "E104 CWhite 150/E106 CWhite 150/E121 CBlue 400"
+  },
+  "23": {
+    "source": "E103 White 150/E123 Green 500",
+    "dimmed": "E103 CWhite 150/E123 CGreen 500"
+  },
+  "24": {
+    "source": "E105 White 150/E121 Blue 400",
+    "dimmed": "E105 CWhite 150/E121 CBlue 400"
+  },
+  "25": {
+    "source": "E120 Red 1000/E122 White 1000/E125 Green 800/E126 Green 1500/E127 Purple 800",
+    "dimmed": "E120 CRed 1000/E122 CWhite 1000/E125 CGreen 800/E126 CGreen 1500/E127 CPurple 800"
+  },
+  "26": {
+    "source": "E106 White 150/E121 Blue 400",
+    "dimmed": "E106 CWhite 150/E121 CBlue 400"
+  },
+  "27": {
+    "source": "E104 White 150/E123 Green 500",
+    "dimmed": "E104 CWhite 150/E123 CGreen 500"
+  }
+}

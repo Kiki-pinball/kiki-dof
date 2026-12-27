@@ -1,0 +1,13 @@
+{
+  "id": 828,
+  "display": "FP: Astroblast",
+  "xml": "FP: Astroblast",
+  "rom": "fp_astroblast",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

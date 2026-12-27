@@ -1,0 +1,31 @@
+{
+  "id": 1716,
+  "display": "Jurassic Park Pro LE (Stern 2019)",
+  "xml": "Jurassic Park Pro LE (Stern 2019)",
+  "rom": "Jurassic_Pro",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "2": "ON",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E109",
+    "11": "E110",
+    "14": "E122",
+    "15": "E108|E124|E136",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Dark_green",
+    "29": "ON",
+    "31": "ON Dark_green",
+    "36": "E110",
+    "37": "E109",
+    "38": "E107",
+    "72": "ON Dark_green",
+    "85": "ON Dark_green AT0 AL0 AW100 AH100",
+    "96": "ON Dark_green L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250"
+  }
+}

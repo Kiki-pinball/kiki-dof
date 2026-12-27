@@ -1,0 +1,32 @@
+{
+  "id": 1561,
+  "display": "Shangri-La",
+  "xml": "Shangri-La",
+  "rom": "ShangriLa1967",
+  "aliases": [],
+  "rules": {
+    "1": "E232 Blink",
+    "8": "E201",
+    "9": "E202",
+    "11": "E208",
+    "12": "E212",
+    "13": "E210",
+    "14": "E230",
+    "17": "E203/E204",
+    "18": "E205/E206/E233",
+    "20": "E207 Red/E203 White/E204 White/E208 Red/E210 Green/E212 Green/E228 Orange",
+    "21": "E207 Red/E238 Yellow/E203 White/E204 White/E205 White/E206 White/E208 Red/E210 Green/E212 Blue/E228 Orange/E229 Orange",
+    "22": "E207 Red/E238 Yellow/E205 White/E206 White/E210 Green/E212 Blue/E229 Orange",
+    "23": "E203 White/E204 White/E208 Red/E212 Green/E228 Orange",
+    "24": "E207 Red/E203 White/E204 White/E208 Red/E210 Green/E212 Green/E228 Orange",
+    "25": "E207 Red/E238 Yellow/E203 White/E204 White/E205 White/E206 White/E208 Red/E210 Green/E212 Blue/E228 Orange/E229 Orange",
+    "26": "E207 Red/E238 Yellow/E205 White/E206 White/E210 Green/E212 Blue/E229 Orange",
+    "27": "E238 Yellow/E205 White/E206 White/E212 Blue/E229 Orange",
+    "33": "E208",
+    "35": "E212",
+    "37": "E210",
+    "69": "E234",
+    "70": "E235",
+    "71": "E236"
+  }
+}

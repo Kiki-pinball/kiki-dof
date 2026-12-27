@@ -1,0 +1,33 @@
+{
+  "id": 1123,
+  "display": "Surf Side",
+  "xml": "Surf Side",
+  "rom": "SurfSide_1967",
+  "aliases": [],
+  "rules": {
+    "1": "E232 Blink",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E201",
+    "9": "E202",
+    "10": "E119/E208/E210",
+    "17": "E203",
+    "18": "E205/E233",
+    "20": "E207 Amber/E203 Blue/E204 Blue W200/E228 Red/E229 Yellow/E220 Red FD400/E208 Cyan/E210 Yellow/E119 Yellow FD200/E216|E217 Red FD400/E238 Cyan W200",
+    "21": "E207 Amber W200/E203|E204 Cyan W100/E228 Red W300/E229 Yellow W300/E220 Red FD400/E221 Yellow FD400/E208 Yellow/E210 Blue/E119 Red FD400/E216|E217 White FD400/E238 Cyan W100",
+    "22": "E207 Amber/E203 Blue W200/E204 Blue/E228 Red/E229 Yellow/E221 Yellow FD400/E208 Cyan/E210 Yellow/E119 Yellow FD200/E216|E217 Blue FD400/E238 Cyan",
+    "23": "E207 Amber/E203 Blue/E204 Blue W200/E228 Red/E229 Yellow/E220 Red FD400/E208 Cyan/E210 Yellow/E216|E217 Blue FD400/E238 Cyan W200",
+    "24": "E207 Amber W100/E203 Cyan W50/E228 Red W200/E229 Yellow W200/E220 Red FD400/E208 Blue/E210 Cyan/E119 Yellow FD200/E216|E217 White FD400/E238 Cyan W150",
+    "25": "E207 Amber W200/E203|E204 Blue W100/E228 Red W400/E229 Yellow W400/E220 Red FD400/E221 Yellow FD400/E208 Yellow/E210 Blue/E119 Red FD400/E216|E217 Red FD400/E238 Cyan W100",
+    "26": "E207 Amber W100/E203 Cyan W150/E228 Red W200/E229 Yellow W200/E221 Yellow FD400/E208 Blue/E210 Cyan/E119 Yellow FD200/E216|E217 White FD400/E238 Cyan W50",
+    "27": "E207 Amber/E203 Blue W200/E204 Blue/E228 Red/E229 Yellow/E221 Yellow FD400/E208 Cyan/E210 Yellow/E216|E217 Blue FD400/E238 Cyan",
+    "28": "ON Silver",
+    "29": "ON",
+    "37": "E119/E208/E210",
+    "69": "E234",
+    "70": "E235",
+    "71": "E236",
+    "85": "ON Silver AT0 AL0 AW100 AH100"
+  }
+}

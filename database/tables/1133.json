@@ -1,0 +1,33 @@
+{
+  "id": 1133,
+  "display": "Cue",
+  "xml": "Cue",
+  "rom": "cue",
+  "aliases": [],
+  "rules": {
+    "1": "ON Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "S48",
+    "9": "S46",
+    "10": "W9",
+    "14": "S6",
+    "18": "S2",
+    "19": "S6 300",
+    "23": "W11 Green/W18 Green/W20 Purple/W24 Beige",
+    "24": "W13 Purple/W22 Blue",
+    "25": "W9 White/W14 Red/W16 Yellow",
+    "26": "W12 Red/W21 Red",
+    "27": "W5 Red/W10 Brown/W15 Blue/W17 Brown/W19 Red/W23 Yellow",
+    "28": "ON White",
+    "29": "ON",
+    "31": "S19 Green",
+    "34": "W9",
+    "72": "S19 Green",
+    "76": "W11 Green @flshemulo@ L1/W18 Green @flshemulo@ L2/W20 Purple @flshemulo@ L3/W24 Beige @flshemulo@ L4/W13 Purple @flshemuli@ L5/W22 Blue @flshemuli@ L6/W9 White @flshemuc@ L7/W14 Red @flshemuc@ L8/W16 Yellow @flshemuc@ L9/W12 Red @flshemuri@ L10/W21 Red @flshemuri@ L11/W5 Red @flshemuro@ L12/W10 Brown @flshemuro@ L13/W15 Blue @flshemuro@ L14/W17 Brown @flshemuro@ L15/W19 Red @flshemuro@ L16/W23 Yellow @flshemuro@ L17",
+    "82": "S6 @strblft@ 300 L0/S6 @strbrgt@ 300 L0",
+    "85": "ON White AT0 AL0 AW100 AH100",
+    "96": "S19 Green AL0 AT0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1684,
+  "display": "Riviera Pinball (Chicago Coin 1973)",
+  "xml": "Riviera Pinball (Chicago Coin 1973)",
+  "rom": "riviera",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E120",
+    "10": "E111/E106",
+    "11": "E109/E105",
+    "12": "E110/E107",
+    "14": "E122",
+    "17": "E103",
+    "18": "E104",
+    "24": "E109 red",
+    "25": "E111 yellow",
+    "26": "E110 blue",
+    "28": "ON Crimson",
+    "29": "ON",
+    "31": "ON crimson",
+    "33": "E109/E105",
+    "34": "E111/E106/E108",
+    "35": "E110/E107",
+    "69": "E131",
+    "70": "E132",
+    "71": "E133",
+    "72": "on crimson"
+  }
+}

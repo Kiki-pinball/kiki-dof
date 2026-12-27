@@ -1,0 +1,13 @@
+{
+  "id": 1416,
+  "display": "Williams Bride of Pin-Bot",
+  "xml": "Williams Bride of Pin-Bot",
+  "rom": "fx_wms_bride",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

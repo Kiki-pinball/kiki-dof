@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E129",
+    "normalized": "E129 I60"
+  },
+  "1": {
+    "source": "E140 Blink fu500 fd600",
+    "normalized": "E140 Blink"
+  },
+  "76": {
+    "source": "E104 Red @flshemulo@ L1/E156 Purple f200 @flshemulo@ L2/E112 Red @flshemuli@ L3/E119 Red @flshemuli@ L4/E150 Green f200 @flshemuli@ L5/E157 White f200 @flshemuli@ L6/E117 Red @flshemuc@ L7/E151 Green f200 @flshemuc@ L8/E118 Red @flshemuri@ L9/E152 Green f200 @flshemuri@ L10/E154 Red f200 @flshemuri@ L11/E158 White f200 @flshemuri@ L12/E106 Red @flshemuro@ L13/E155 Red f200 @flshemuro@ L14/E159 Purple f200 @flshemuro@ L15",
+    "dimmed": "E104 LRed @flshemulo@ L1/E156 LPurple f200 @flshemulo@ L2/E112 LRed @flshemuli@ L3/E119 LRed @flshemuli@ L4/E150 LGreen f200 @flshemuli@ L5/E157 LWhite f200 @flshemuli@ L6/E117 LRed @flshemuc@ L7/E151 LGreen f200 @flshemuc@ L8/E118 LRed @flshemuri@ L9/E152 LGreen f200 @flshemuri@ L10/E154 LRed f200 @flshemuri@ L11/E158 LWhite f200 @flshemuri@ L12/E106 LRed @flshemuro@ L13/E155 LRed f200 @flshemuro@ L14/E159 LPurple f200 @flshemuro@ L15"
+  },
+  "85": {
+    "source": "ON Aqua AT0 AL0 AW100 AH100",
+    "dimmed": "ON LAqua AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E144 Yellow AL0 AT0/E145 White AL0 AT0/E146 Blue AL0 AT0/E147 Red AL0 AT0/E148 Green AL0 AT0/E149 Purple AL0 AT0",
+    "dimmed": "E144 LYellow AL0 AT0/E145 LWhite AL0 AT0/E146 LBlue AL0 AT0/E147 LRed AL0 AT0/E148 LGreen AL0 AT0/E149 LPurple AL0 AT0"
+  },
+  "23": {
+    "source": "E104 Red/E156 Purple f200",
+    "dimmed": "E104 CRed/E156 CPurple f200"
+  },
+  "24": {
+    "source": "E112 Red/E119 Red/E150 Green f200/E157 White f200",
+    "dimmed": "E112 CRed/E119 CRed/E150 CGreen f200/E157 CWhite f200"
+  },
+  "25": {
+    "source": "E117 Red/E151 Green f200",
+    "dimmed": "E117 CRed/E151 CGreen f200"
+  },
+  "26": {
+    "source": "E118 Red/E152 Green f200/E154 Red f200/E158 White f200",
+    "dimmed": "E118 CRed/E152 CGreen f200/E154 CRed f200/E158 CWhite f200"
+  },
+  "27": {
+    "source": "E106 Red/E155 Red f200/E159 Purple f200",
+    "dimmed": "E106 CRed/E155 CRed f200/E159 CPurple f200"
+  }
+}

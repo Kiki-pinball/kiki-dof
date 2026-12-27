@@ -1,0 +1,13 @@
+{
+  "id": 895,
+  "display": "FP: Tribute to the 80's - Frogster",
+  "xml": "FP: Tribute to the 80's - Frogster",
+  "rom": "fp_frogster",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

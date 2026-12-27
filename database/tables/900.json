@@ -1,0 +1,13 @@
+{
+  "id": 900,
+  "display": "FP: Tron Legacy (SLAMT1LT)(Ultimate)",
+  "xml": "FP: Tron Legacy (SLAMT1LT)(Ultimate)",
+  "rom": "fp_tronleg_slam_ult",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

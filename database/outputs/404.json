@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Yellow AL0 AW34 FU200 FD150 SHPRoundAndRound L3/Brown AL35 AW30 FU200 FD150 SHPSquarePlop L3/Yellow AL65 AW35 FU200 FD150 SHPRoundAndRound L3",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W40 White f200 AL0 AT0 AW100 AH15 L1/W41 Firebrick f200 AL0 AT0 AW100 AH15 L2/W64 Brown f200 AL0 AT0 AW100 AH15 L3/E101 Cyan AL0 AT0 AW100 AH15 L4",
+    "dimmed": "W40 LWhite f200 AL0 AT0 AW100 AH15 L1/W41 LFirebrick f200 AL0 AT0 AW100 AH15 L2/W64 LBrown f200 AL0 AT0 AW100 AH15 L3/E101 LCyan AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "W63 Brown f200 AL0 AT0 AW100 AH15 L1/W72 Orange f200 AL0 AT0 AW100 AH15 L2/E102 Cyan AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W63 LBrown f200 AL0 AT0 AW100 AH15 L1/W72 LOrange f200 AL0 AT0 AW100 AH15 L2/E102 LCyan AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W40 White f200 @flshemulo@ L1/W41 Firebrick f200 @flshemulo@ L2/W64 Brown f200 @flshemulo@ L3/E101 Cyan @flshemulo@ L4/W42 Firebrick f200 @flshemuli@ L1/W54 Red f200 @flshemuli@ L2/E103 Yellow @flshemuli@ L3/E106 Pink @flshemuli@ L4/W52 Orange f200 @flshemuc@ L1/E105 Brown fd800 @flshemuc@ L2/W53 Red f200 @flshemuri@ L1/W62 Orange f200 @flshemuri@ L2/E104 Yellow @flshemuri@ L3/E107 Firebrick @flshemuri@ L4/W63 Brown f200 @flshemuro@ L1/W72 Orange f200 @flshemuro@ L2/E102 Cyan @flshemuro@ L3",
+    "dimmed": "W40 LWhite f200 @flshemulo@ L1/W41 LFirebrick f200 @flshemulo@ L2/W64 LBrown f200 @flshemulo@ L3/E101 LCyan @flshemulo@ L4/W42 LFirebrick f200 @flshemuli@ L1/W54 LRed f200 @flshemuli@ L2/E103 LYellow @flshemuli@ L3/E106 LPink @flshemuli@ L4/W52 LOrange f200 @flshemuc@ L1/E105 LBrown fd800 @flshemuc@ L2/W53 LRed f200 @flshemuri@ L1/W62 LOrange f200 @flshemuri@ L2/E104 LYellow @flshemuri@ L3/E107 LFirebrick @flshemuri@ L4/W63 LBrown f200 @flshemuro@ L1/W72 LOrange f200 @flshemuro@ L2/E102 LCyan @flshemuro@ L3"
+  },
+  "80": {
+    "source": "E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "E108 Brown F150 AL0 AW100 AT85 AH15/E108 Yellow F500 BLINK 1000  AL0 AW100 AT85 AH15/E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E108 LBrown F150 AL0 AW100 AT85 AH15/E108 LYellow F500 BLINK 1000  AL0 AW100 AT85 AH15/E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S10 Brown AL0 AT0",
+    "dimmed": "S10 LBrown AL0 AT0"
+  },
+  "116": {
+    "source": "E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "E108 Brown F150 AL0 AW100 AT85 AH15/E108 Yellow F500 BLINK 1000  AL0 AW100 AT85 AH15/E105 Brown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E108 LBrown F150 AL0 AW100 AT85 AH15/E108 LYellow F500 BLINK 1000  AL0 AW100 AT85 AH15/E105 LBrown AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "W40 White f200/W41 Firebrick f200/W64 Brown f200/E101 Cyan",
+    "dimmed": "W40 CWhite f200/W41 CFirebrick f200/W64 CBrown f200/E101 CCyan"
+  },
+  "24": {
+    "source": "W42 Firebrick f200/W54 Red f200/E106 Pink",
+    "dimmed": "W42 CFirebrick f200/W54 CRed f200/E106 CPink"
+  },
+  "25": {
+    "source": "W52 Orange f200/E103 Yellow/E105 Brown fd800",
+    "dimmed": "W52 COrange f200/E103 CYellow/E105 CBrown fd800"
+  },
+  "26": {
+    "source": "W53 Red f200/W62 Orange f200/E104 Yellow/E107 Firebrick",
+    "dimmed": "W53 CRed f200/W62 COrange f200/E104 CYellow/E107 CFirebrick"
+  },
+  "27": {
+    "source": "W63 Brown f200/W72 Orange f200/E102 Cyan",
+    "dimmed": "W63 CBrown f200/W72 COrange f200/E102 CCyan"
+  }
+}

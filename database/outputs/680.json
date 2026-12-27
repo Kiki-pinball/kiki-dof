@@ -1,0 +1,62 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPRound2 L8/Yellow AL20 AW19 FU200 FD150 SHPVLinePulse L8/Red AL40 AW19 FU200 FD150 SHPRound2 L8/Yellow AL60 AW19 FU200 FD150 SHPVLinePulse L8/Red AL80 AW19 FU200 FD150 SHPRound2 L8",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E158",
+    "normalized": "E158 I60"
+  },
+  "2": {
+    "source": "E119 Blink fu500 fd600",
+    "normalized": "E119 Blink"
+  },
+  "74": {
+    "source": "E144 Purple AL0 AT0 AW100 AH15 L0/E148 Red AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E144 LPurple AL0 AT0 AW100 AH15 L0/E148 LRed AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "E145 White AL0 AT0 AW100 AH15 L0/E149 Red AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E145 LWhite AL0 AT0 AW100 AH15 L0/E149 LRed AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "E144 Purple @flshemulo@ L0/E148 Red @flshemulo@ L1/E141 White @flshemuli@ L0/E147 Brown @flshemuli@ L1/E142 Yellow @flshemuc@ L0/E169 Red @flshemuc@ L1/E140 Red @flshemuri@ L0/E146 Yellow @flshemuri@ L1/E145 White @flshemuro@ L0/E149 Red @flshemuro@ L1",
+    "dimmed": "E144 LPurple @flshemulo@ L0/E148 LRed @flshemulo@ L1/E141 LWhite @flshemuli@ L0/E147 LBrown @flshemuli@ L1/E142 LYellow @flshemuc@ L0/E169 LRed @flshemuc@ L1/E140 LRed @flshemuri@ L0/E146 LYellow @flshemuri@ L1/E145 LWhite @flshemuro@ L0/E149 LRed @flshemuro@ L1"
+  },
+  "81": {
+    "source": "E119 Purple AT85  AH15 AFDEN40 AFMIN100 AFMAX160",
+    "dimmed": "E119 LPurple AT85  AH15 AFDEN40 AFMIN100 AFMAX160"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E201 Red AL0 AT0/E202 Purple AL0 AT0/E203 Yellow AL0 AT0/E204 Cyan AL0 AT0/E205 Green AL0 AT0/E206 Medium_aqua_marine AL0 AT0/E207 Cyan AL0 AT0/E208 Royal_blue AL0 AT0/E209 Blue AL0 AT0/E210 Violet AL0 AT0/E211 Magenta AL0 AT0",
+    "dimmed": "E201 LRed AL0 AT0/E202 LPurple AL0 AT0/E203 LYellow AL0 AT0/E204 LCyan AL0 AT0/E205 LGreen AL0 AT0/E206 LMedium_aqua_marine AL0 AT0/E207 LCyan AL0 AT0/E208 LRoyal_blue AL0 AT0/E209 LBlue AL0 AT0/E210 LViolet AL0 AT0/E211 LMagenta AL0 AT0"
+  },
+  "117": {
+    "source": "E119 Purple AT85  AH15 AFDEN40 AFMIN100 AFMAX160",
+    "dimmed": "E119 LPurple AT85  AH15 AFDEN40 AFMIN100 AFMAX160"
+  },
+  "23": {
+    "source": "E144 Purple/E148 Red",
+    "dimmed": "E144 CPurple/E148 CRed"
+  },
+  "24": {
+    "source": "E141 White/E147 Brown",
+    "dimmed": "E141 CWhite/E147 CBrown"
+  },
+  "25": {
+    "source": "E142 Yellow/E169 Red",
+    "dimmed": "E142 CYellow/E169 CRed"
+  },
+  "26": {
+    "source": "E140 Red/E146 Yellow",
+    "dimmed": "E140 CRed/E146 CYellow"
+  },
+  "27": {
+    "source": "E145 White/E149 Red",
+    "dimmed": "E145 CWhite/E149 CRed"
+  }
+}

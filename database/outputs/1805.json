@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 blink fu500 fd600",
+    "normalized": "E200 blink"
+  },
+  "85": {
+    "source": "ON Dark_red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LDark_red AT0 AL0 AW100 AH100"
+  }
+}

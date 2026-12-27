@@ -1,0 +1,58 @@
+{
+  "87": {
+    "source": "Blue AL0 AW19 FU200 FD150 SHPFillBottomTop L0/White AL20 AW19 FU200 FD150 SHPSquarePulse L0/Blue AL40 AW19 FU200 FD150 SHPFillBottomTop L0/White AL60 AW19 FU200 FD150 SHPSquarePulse L0/Blue AL80 AW19 FU200 FD150 SHPFillBottomTop L0",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S15",
+    "normalized": "S15 I60"
+  },
+  "74": {
+    "source": "W12 Red f200 AL0 AT0 AW100 AH15 L1/W29 White f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W12 LRed f200 AL0 AT0 AW100 AH15 L1/W29 LWhite f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W13 Red f200 AL0 AT0 AW100 AH15 L1/W32 Red f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W13 LRed f200 AL0 AT0 AW100 AH15 L1/W32 LRed f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W12 Red f200 @flshemulo@ L1/W29 White f200 @flshemulo@ L2/S1 Steel_blue @flshemuli@ L1/W30 White f200 @flshemuli@ L2/W44 Orange f200 @flshemuli@ L3/W45 Cyan f200 @flshemuc@ L1/S2 Steel_blue @flshemuri@ L1/W31 Red f200 @flshemuri@ L2/W13 Red f200 @flshemuro@ L1/W32 Red f200 @flshemuro@ L2",
+    "dimmed": "W12 LRed f200 @flshemulo@ L1/W29 LWhite f200 @flshemulo@ L2/S1 LSteel_blue @flshemuli@ L1/W30 LWhite f200 @flshemuli@ L2/W44 LOrange f200 @flshemuli@ L3/W45 LCyan f200 @flshemuc@ L1/S2 LSteel_blue @flshemuri@ L1/W31 LRed f200 @flshemuri@ L2/W13 LRed f200 @flshemuro@ L1/W32 LRed f200 @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W12 Red f200/W29 White f200",
+    "dimmed": "W12 CRed f200/W29 CWhite f200"
+  },
+  "24": {
+    "source": "S1 Steel_blue/W30 White f200/W44 Orange f200",
+    "dimmed": "S1 CSteel_blue/W30 CWhite f200/W44 COrange f200"
+  },
+  "25": {
+    "source": "W45 Cyan f200",
+    "dimmed": "W45 CCyan f200"
+  },
+  "26": {
+    "source": "S2 Steel_blue/W31 Red f200",
+    "dimmed": "S2 CSteel_blue/W31 CRed f200"
+  },
+  "27": {
+    "source": "W13 Red f200/W32 Red f200",
+    "dimmed": "W13 CRed f200/W32 CRed f200"
+  }
+}

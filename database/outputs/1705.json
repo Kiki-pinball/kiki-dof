@@ -1,0 +1,62 @@
+{
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "1": {
+    "source": "E109 Blink fu500 fd550",
+    "normalized": "E109 Blink"
+  },
+  "74": {
+    "source": "E111 Red AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100",
+    "dimmed": "E111 LRed AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100"
+  },
+  "81": {
+    "source": "E112 Red AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100",
+    "dimmed": "E112 LRed AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100"
+  },
+  "96": {
+    "source": "E110 Red AL0 AT0",
+    "dimmed": "E110 LRed AL0 AT0"
+  },
+  "116": {
+    "source": "E111 Red AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100",
+    "dimmed": "E111 LRed AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100"
+  },
+  "117": {
+    "source": "E112 Red AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100",
+    "dimmed": "E112 LRed AH10 AL0 AT0 FD300 AFDEN30 AFMIN100 AFMAX140 200 W100"
+  },
+  "20": {
+    "source": "E105 Red/E108 Red",
+    "dimmed": "E105 CRed/E108 CRed"
+  },
+  "21": {
+    "source": "E104 Red",
+    "dimmed": "E104 CRed"
+  },
+  "22": {
+    "source": "E107 Red/E107 Red",
+    "dimmed": "E107 CRed/E107 CRed"
+  },
+  "23": {
+    "source": "E105 Red",
+    "dimmed": "E105 CRed"
+  },
+  "24": {
+    "source": "E108 Red",
+    "dimmed": "E108 CRed"
+  },
+  "25": {
+    "source": "E104 Red",
+    "dimmed": "E104 CRed"
+  },
+  "26": {
+    "source": "E106 Red",
+    "dimmed": "E106 CRed"
+  },
+  "27": {
+    "source": "E107 Red",
+    "dimmed": "E107 CRed"
+  }
+}

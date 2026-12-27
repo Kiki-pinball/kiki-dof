@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Red AL0 AW34 FU200 FD150 SHPRoundAndRound L7/Yellow AL35 AW30 FU200 FD150 SHPPointPlop L7/Red AL65 AW35 FU200 FD150 SHPRoundAndRound L7",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "S10 Yellow AL0 AT0 AW100 AH15 L1/W18 Orange f200 AL0 AT0 AW100 AH15 L2/W25 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S10 LYellow AL0 AT0 AW100 AH15 L1/W18 LOrange f200 AL0 AT0 AW100 AH15 L2/W25 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S11 Yellow AL0 AT0 AW100 AH15 L1/W24 Orange f200 AL0 AT0 AW100 AH15 L2/W26 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S11 LYellow AL0 AT0 AW100 AH15 L1/W24 LOrange f200 AL0 AT0 AW100 AH15 L2/W26 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S10 Yellow @flshemulo@ L1/W18 Orange f200 @flshemulo@ L2/W25 White @flshemulo@ L3/S8 Cyan @flshemuli@ L1/W19 Red f200 @flshemuli@ L2/W16 Blue f200 @flshemuc@ L1/S9 Cyan @flshemuri@ L1/W17 Blue f200 @flshemuri@ L2/S11 Yellow @flshemuro@ L1/W24 Orange f200 @flshemuro@ L2/W26 White @flshemuro@ L3",
+    "dimmed": "S10 LYellow @flshemulo@ L1/W18 LOrange f200 @flshemulo@ L2/W25 LWhite @flshemulo@ L3/S8 LCyan @flshemuli@ L1/W19 LRed f200 @flshemuli@ L2/W16 LBlue f200 @flshemuc@ L1/S9 LCyan @flshemuri@ L1/W17 LBlue f200 @flshemuri@ L2/S11 LYellow @flshemuro@ L1/W24 LOrange f200 @flshemuro@ L2/W26 LWhite @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S16 Yellow AL0 AT0",
+    "dimmed": "S16 LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "S10 Yellow/W18 Orange f200/W25 White",
+    "dimmed": "S10 CYellow/W18 COrange f200/W25 CWhite"
+  },
+  "24": {
+    "source": "S8 Cyan/W19 Red f200",
+    "dimmed": "S8 CCyan/W19 CRed f200"
+  },
+  "25": {
+    "source": "W16 Blue f200",
+    "dimmed": "W16 CBlue f200"
+  },
+  "26": {
+    "source": "S9 Cyan/W17 Blue f200",
+    "dimmed": "S9 CCyan/W17 CBlue f200"
+  },
+  "27": {
+    "source": "S11 Yellow/W24 Orange f200/W26 White",
+    "dimmed": "S11 CYellow/W24 COrange f200/W26 CWhite"
+  }
+}

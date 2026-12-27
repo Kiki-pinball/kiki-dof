@@ -1,0 +1,13 @@
+{
+  "id": 1432,
+  "display": "Star Trek Kelvin Timeline",
+  "xml": "Star Trek Kelvin Timeline",
+  "rom": "fx_startrek_kelvin",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

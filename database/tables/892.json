@@ -1,0 +1,13 @@
+{
+  "id": 892,
+  "display": "FP: Transformers",
+  "xml": "FP: Transformers",
+  "rom": "fp_transformers",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

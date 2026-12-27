@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 blink fu600 fd600",
+    "normalized": "E200 blink"
+  },
+  "23": {
+    "source": "E203 orange",
+    "dimmed": "E203 Corange"
+  },
+  "24": {
+    "source": "E207 blue",
+    "dimmed": "E207 Cblue"
+  },
+  "25": {
+    "source": "E208 red/E211 green/E231 green",
+    "dimmed": "E208 Cred/E211 Cgreen/E231 Cgreen"
+  },
+  "26": {
+    "source": "E209 blue",
+    "dimmed": "E209 Cblue"
+  },
+  "27": {
+    "source": "E205 orange",
+    "dimmed": "E205 Corange"
+  }
+}

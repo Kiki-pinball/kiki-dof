@@ -1,0 +1,15 @@
+{
+  "format": "dof-profile-1",
+  "slug": "bench-lights",
+  "name": "Bench lights (example)",
+  "controllers": [
+    {
+      "id": 1,
+      "ports": {
+        "1": 1,
+        "2": 2,
+        "4": 25
+      }
+    }
+  ]
+}

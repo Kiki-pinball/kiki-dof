@@ -1,0 +1,78 @@
+{
+  "87": {
+    "source": "Dodger_blue AL0 AW19 FU200 FD150 SHPRoundPulse L0/Red AL20 AW19 FU200 FD150 SHPCirclePulse L0/Dodger_blue AL40 AW19 FU200 FD150 SHPRoundPulse L0/Red AL60 AW19 FU200 FD150 SHPCirclePulse L0/Dodger_blue AL80 AW19 FU200 FD150 SHPRoundPulse L0",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S15",
+    "normalized": "S15 I60"
+  },
+  "2": {
+    "source": "W16 Blink fu500 fd600",
+    "normalized": "W16 Blink"
+  },
+  "74": {
+    "source": "W39 Red f200 AL0 AT0 AW100 AH15 L1/(W47 = 0 and L76 = 1) Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W39 LRed f200 AL0 AT0 AW100 AH15 L1/(W47 = 0 and L76 = 1) Red AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W40 Red f200 AL0 AT0 AW100 AH15 L1/(W47 = 0 and L44 = 1) Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W40 LRed f200 AL0 AT0 AW100 AH15 L1/(W47 = 0 and L44 = 1) Red AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W39 Red f200 @flshemulo@ L1/(W47 = 0 and L76 = 1) Red @flshemulo@ L2/W17 Blue @flshemuli@ L1/W24 Green @flshemuli@ L2/W31 Yellow f200 @flshemuli@ L3/S14 Red fd800 @flshemuc@ L1/W18 Blue @flshemuri@ L1/W32 Yellow f200 @flshemuri@ L2/W40 Red f200 @flshemuro@ L1/(W47 = 0 and L44 = 1) Red @flshemuro@ L2",
+    "dimmed": "W39 LRed f200 @flshemulo@ L1/(W47 = 0 and L76 = 1) Red @flshemulo@ L2/W17 LBlue @flshemuli@ L1/W24 LGreen @flshemuli@ L2/W31 LYellow f200 @flshemuli@ L3/S14 LRed fd800 @flshemuc@ L1/W18 LBlue @flshemuri@ L1/W32 LYellow f200 @flshemuri@ L2/W40 LRed f200 @flshemuro@ L1/(W47 = 0 and L44 = 1) Red @flshemuro@ L2"
+  },
+  "80": {
+    "source": "S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "W16 Dodger_blue L0 APCRed AL0 AW100 AT85 AH15/S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W16 LDodger_blue L0 APCRed AL0 AW100 AT85 AH15/S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "83": {
+    "source": "S18 Red AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/S18 Red AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19/E205 Dodger_blue AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-18/E205 Dodger_blue AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-18",
+    "dimmed": "S18 LRed AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/S18 LRed AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19/E205 LDodger_blue AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-18/E205 LDodger_blue AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-18"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S19 Dodger_blue AL0 AT0",
+    "dimmed": "S19 LDodger_blue AL0 AT0"
+  },
+  "116": {
+    "source": "S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "W16 Dodger_blue L0 APCRed AL0 AW100 AT85 AH15/S14 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W16 LDodger_blue L0 APCRed AL0 AW100 AT85 AH15/S14 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "118": {
+    "source": "S18 Red AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/S18 Red AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19/E205 Dodger_blue AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-18/E205 Dodger_blue AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-18",
+    "dimmed": "S18 LRed AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/S18 LRed AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19/E205 LDodger_blue AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-18/E205 LDodger_blue AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-18"
+  },
+  "23": {
+    "source": "W39 Red f200/(W47 = 0 and L76 = 1) Red",
+    "dimmed": "W39 CRed f200/(W47 = 0 and L76 = 1) Red"
+  },
+  "24": {
+    "source": "W17 Blue/W24 Green/W31 Yellow f200",
+    "dimmed": "W17 CBlue/W24 CGreen/W31 CYellow f200"
+  },
+  "25": {
+    "source": "S14 Red fd800",
+    "dimmed": "S14 CRed fd800"
+  },
+  "26": {
+    "source": "W18 Blue/W32 Yellow f200",
+    "dimmed": "W18 CBlue/W32 CYellow f200"
+  },
+  "27": {
+    "source": "W40 Red f200/(W47 = 0 and L44 = 1) Red ",
+    "dimmed": "W40 CRed f200/(W47 = 0 and L44 = 1) Red"
+  }
+}

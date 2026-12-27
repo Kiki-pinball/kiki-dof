@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Yellow AL0 AW34 FU200 FD150 SHPDiamondPulse L3/Red AL35 AW30 FU200 FD150 SHPFillRightLeft L3/Yellow AL65 AW35 FU200 FD150 SHPDiamondPulse L3",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S14",
+    "normalized": "S14 I60"
+  },
+  "1": {
+    "source": "L56 m550 Blink fu500 fd600",
+    "normalized": "L56 Blink"
+  },
+  "74": {
+    "source": "W16 Yellow AL0 AT0 AW100 AH15 L0/W25 Tomato f200 AL0 AT0 AW100 AH15 L1/W26 Tomato f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W16 LYellow AL0 AT0 AW100 AH15 L0/W25 LTomato f200 AL0 AT0 AW100 AH15 L1/W26 LTomato f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W15 Yellow AL0 AT0 AW100 AH15 L0/W19 Tomato f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W15 LYellow AL0 AT0 AW100 AH15 L0/W19 LTomato f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W16 Yellow @flshemulo@ L0/W25 Tomato f200 @flshemulo@ L1/W26 Tomato f200 @flshemulo@ L2/S18 Red @flshemuli@ L0/W10 Yellow f200 @flshemuli@ L1/W24 Tomato f200 @flshemuli@ L2/S17 Red @flshemuri@ L0/W27 Yellow f200 @flshemuri@ L1/W28 Tomato f200 @flshemuri@ L2/W15 Yellow @flshemuro@ L0/W19 Tomato f200 @flshemuro@ L1",
+    "dimmed": "W16 LYellow @flshemulo@ L0/W25 LTomato f200 @flshemulo@ L1/W26 LTomato f200 @flshemulo@ L2/S18 LRed @flshemuli@ L0/W10 LYellow f200 @flshemuli@ L1/W24 LTomato f200 @flshemuli@ L2/S17 LRed @flshemuri@ L0/W27 LYellow f200 @flshemuri@ L1/W28 LTomato f200 @flshemuri@ L2/W15 LYellow @flshemuro@ L0/W19 LTomato f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W16 Yellow/W25 Tomato f200/W26 Tomato f200",
+    "dimmed": "W16 CYellow/W25 CTomato f200/W26 CTomato f200"
+  },
+  "24": {
+    "source": "S18 Red/W10 Yellow f200/W24 Tomato f200",
+    "dimmed": "S18 CRed/W10 CYellow f200/W24 CTomato f200"
+  },
+  "26": {
+    "source": "S17 Red/W27 Yellow f200/W28 Tomato f200",
+    "dimmed": "S17 CRed/W27 CYellow f200/W28 CTomato f200"
+  },
+  "27": {
+    "source": "W15 Yellow/W19 Tomato f200",
+    "dimmed": "W15 CYellow/W19 CTomato f200"
+  }
+}

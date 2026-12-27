@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E124",
+    "normalized": "E124 I60"
+  },
+  "85": {
+    "source": "ON Silver AT0 AL0 AW100 AH100",
+    "dimmed": "ON LSilver AT0 AL0 AW100 AH100"
+  },
+  "20": {
+    "source": "E103 Green/E104 Green W100/E127 White W100/E105|E107 Green/E106 Yellow/E109 Cyan FD400/E128 Pink/E126 Cyan W200",
+    "dimmed": "E103 CGreen/E104 CGreen W100/E127 CWhite W100/E105|E107 CGreen/E106 CYellow/E109 CCyan FD400/E128 CPink/E126 CCyan W200"
+  },
+  "21": {
+    "source": "E103|E104 Green W50/E127 White/E105|E106|E107 Red/E109 Cyan FD400/E128 Pink W100/E126 Cyan W100",
+    "dimmed": "E103|E104 CGreen W50/E127 CWhite/E105|E106|E107 CRed/E109 CCyan FD400/E128 CPink W100/E126 CCyan W100"
+  },
+  "22": {
+    "source": "E103 Green W100/E104 Green/E127 White W100/E105|E107 Green/E106 Yellow/E109 Cyan FD400/E128 Pink W200/E126 Cyan",
+    "dimmed": "E103 CGreen W100/E104 CGreen/E127 CWhite W100/E105|E107 CGreen/E106 CYellow/E109 CCyan FD400/E128 CPink W200/E126 CCyan"
+  },
+  "23": {
+    "source": "E103 Green/E104 Green W200/E127 White W100/E105|E106|E107 Red/E109 Cyan FD400/E126 Cyan W200",
+    "dimmed": "E103 CGreen/E104 CGreen W200/E127 CWhite W100/E105|E106|E107 CRed/E109 CCyan FD400/E126 CCyan W200"
+  },
+  "24": {
+    "source": "E103 Green W50/E104 Green W150/E127 White W50/E105|E107 Green/E106 Yellow/E109 Cyan FD400/E128 Pink/E126 Cyan W150",
+    "dimmed": "E103 CGreen W50/E104 CGreen W150/E127 CWhite W50/E105|E107 CGreen/E106 CYellow/E109 CCyan FD400/E128 CPink/E126 CCyan W150"
+  },
+  "25": {
+    "source": "E103|E104 Green W100/E127 White/E105|E106|E107 Red/E109 Cyan FD400/E128 Pink W100/E126 Cyan W100",
+    "dimmed": "E103|E104 CGreen W100/E127 CWhite/E105|E106|E107 CRed/E109 CCyan FD400/E128 CPink W100/E126 CCyan W100"
+  },
+  "26": {
+    "source": "E103 Green W150/E104 Green W50/E127 White W50/E105|E107 Green/E106 Yellow/E109 Cyan FD400/E128 Pink W200/E126 Cyan W50",
+    "dimmed": "E103 CGreen W150/E104 CGreen W50/E127 CWhite W50/E105|E107 CGreen/E106 CYellow/E109 CCyan FD400/E128 CPink W200/E126 CCyan W50"
+  },
+  "27": {
+    "source": "E103 Green W200/E104 Green/E127 White W100/E105|E106|E107 Red/E109 Cyan FD400/E126 Cyan",
+    "dimmed": "E103 CGreen W200/E104 CGreen/E127 CWhite W100/E105|E106|E107 CRed/E109 CCyan FD400/E126 CCyan"
+  }
+}

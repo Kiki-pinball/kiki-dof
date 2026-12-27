@@ -1,0 +1,10 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "on blink fu500 fd600",
+    "normalized": "on blink"
+  }
+}

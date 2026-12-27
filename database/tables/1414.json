@@ -1,0 +1,13 @@
+{
+  "id": 1414,
+  "display": "Peanuts Snoopy",
+  "xml": "Peanuts Snoopy",
+  "rom": "fx_peanuts",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

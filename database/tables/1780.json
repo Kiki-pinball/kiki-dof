@@ -1,0 +1,31 @@
+{
+  "id": 1780,
+  "display": "Dragon EM (Gottlieb 1978)",
+  "xml": "Dragon EM (Gottlieb 1978)",
+  "rom": "DragonEM",
+  "aliases": [],
+  "rules": {
+    "1": "E200 Blink fu500 fd650",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E107",
+    "11": "E105",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Lime",
+    "29": "ON",
+    "31": "On Lime",
+    "36": "E105",
+    "37": "E107",
+    "69": "E131",
+    "70": "E132",
+    "71": "E133",
+    "72": "On Lime",
+    "96": "ON Lime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON Red AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2/",
+    "112": "E200 Lime Blink fu500 fd600 AT0 AL0"
+  }
+}

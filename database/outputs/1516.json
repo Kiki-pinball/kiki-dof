@@ -1,0 +1,26 @@
+{
+  "20": {
+    "source": "L62 Blue",
+    "dimmed": "L62 CBlue"
+  },
+  "21": {
+    "source": "L63 Red",
+    "dimmed": "L63 CRed"
+  },
+  "22": {
+    "source": "L61 Yellow",
+    "dimmed": "L61 CYellow"
+  },
+  "24": {
+    "source": "L62 Blue",
+    "dimmed": "L62 CBlue"
+  },
+  "25": {
+    "source": "L63 Red",
+    "dimmed": "L63 CRed"
+  },
+  "26": {
+    "source": "L61 Yellow",
+    "dimmed": "L61 CYellow"
+  }
+}

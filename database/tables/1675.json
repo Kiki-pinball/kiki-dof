@@ -1,0 +1,23 @@
+{
+  "id": 1675,
+  "display": "Burner (Original 2026)",
+  "xml": "Burner (Original 2026)",
+  "rom": "burner",
+  "aliases": [],
+  "rules": {
+    "1": "E125 Blink fu500 fd600",
+    "2": "ON",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E141/E123/E147",
+    "14": "E122",
+    "17": "E103",
+    "18": "E104",
+    "25": "E121 yellow/E126 Violet /E127 red",
+    "28": "ON Firebrick",
+    "29": "ON",
+    "31": "ON Dark_blue",
+    "33": "E111",
+    "72": "ON Dark_blue"
+  }
+}

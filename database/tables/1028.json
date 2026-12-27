@@ -1,0 +1,13 @@
+{
+  "id": 1028,
+  "display": "FP: Flash Gordon (Ultimate Pro)",
+  "xml": "FP: Flash Gordon (Ultimate Pro)",
+  "rom": "fp_flash_gordon_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

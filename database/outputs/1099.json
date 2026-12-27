@@ -1,0 +1,50 @@
+{
+  "83": {
+    "source": "E203 Green @flshemulo@/E204 Green @flshemuro@/E205 Cyan @flshemuli@/E207 Cyan @flshemuri@/E206 Red @flshemuc@/ ",
+    "dimmed": "E203 LGreen @flshemulo@/E204 LGreen @flshemuro@/E205 LCyan @flshemuli@/E207 LCyan @flshemuri@/E206 LRed @flshemuc@/"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "On Silver AL0 AT0",
+    "dimmed": "On LSilver AL0 AT0"
+  },
+  "118": {
+    "source": "E203 Green @flshemulo@/E204 Green @flshemuro@/E205 Cyan @flshemuli@/E207 Cyan @flshemuri@/E206 Red @flshemuc@/ ",
+    "dimmed": "E203 LGreen @flshemulo@/E204 LGreen @flshemuro@/E205 LCyan @flshemuli@/E207 LCyan @flshemuri@/E206 LRed @flshemuc@/"
+  },
+  "20": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD200/E204 Green FD800",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD200/E204 CGreen FD800"
+  },
+  "21": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD400/E204 Green FD400",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD400/E204 CGreen FD400"
+  },
+  "22": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD800/E204 Green FD200",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD800/E204 CGreen FD200"
+  },
+  "23": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD200/E204 Green FD800",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD200/E204 CGreen FD800"
+  },
+  "24": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD400/E204 Green FD700",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD400/E204 CGreen FD700"
+  },
+  "25": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD600/E204 Green FD600",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD600/E204 CGreen FD600"
+  },
+  "26": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD700/E204 Green FD400",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD700/E204 CGreen FD400"
+  },
+  "27": {
+    "source": "E205|E207 Cyan FD500/E206 Red FD500/E203 Green FD800/E204 Green FD200",
+    "dimmed": "E205|E207 CCyan FD500/E206 CRed FD500/E203 CGreen FD800/E204 CGreen FD200"
+  }
+}

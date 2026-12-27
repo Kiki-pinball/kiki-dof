@@ -1,0 +1,14 @@
+{
+  "1": {
+    "source": "ON m550 Blink fu500 fd550",
+    "normalized": "ON Blink"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Medium_violet_red",
+    "dimmed": "ON LMedium_violet_red"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1525,
+  "display": "War Of The Worlds (Jeff Wayne's Musical Version)",
+  "xml": "War Of The Worlds (Jeff Wayne's Musical Version)",
+  "rom": "waroftheworlds",
+  "aliases": [],
+  "rules": {
+    "4": "On",
+    "5": "On",
+    "6": "On",
+    "8": "E101",
+    "9": "E102/E123",
+    "15": "E111|E112|E113|E114 I20 700",
+    "17": "E103",
+    "18": "E104/E134",
+    "19": "E128",
+    "29": "On",
+    "33": "E132",
+    "34": "E131/E135/E124/E126/E125",
+    "35": "E133",
+    "36": "E105/E108/E111/E113/E141/E127",
+    "37": "E106/E109",
+    "38": "E107/E110/E112/E114"
+  }
+}

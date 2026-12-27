@@ -1,0 +1,30 @@
+{
+  "76": {
+    "source": "W44 Red f200 @flshemulo@ L3/W74 Red f200 @flshemulo@ L4/W24 Red f200 @flshemuli@ L5/W14 Yellow f200 @flshemuri@ L7/W33 Dim_gray f200 @flshemuri@ L8/W11 Dim_gray f200 @flshemuro@ L9/W34 Yellow f200 @flshemuro@ L10/W72 Red f200 @flshemuro@ L11",
+    "dimmed": "W44 LRed f200 @flshemulo@ L3/W74 LRed f200 @flshemulo@ L4/W24 LRed f200 @flshemuli@ L5/W14 LYellow f200 @flshemuri@ L7/W33 LDim_gray f200 @flshemuri@ L8/W11 LDim_gray f200 @flshemuro@ L9/W34 LYellow f200 @flshemuro@ L10/W72 LRed f200 @flshemuro@ L11"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 Red AL0 AT0",
+    "dimmed": "S18 LRed AL0 AT0"
+  },
+  "23": {
+    "source": "W13 Red f200/W44 Red f200/W74 Red f200",
+    "dimmed": "W13 CRed f200/W44 CRed f200/W74 CRed f200"
+  },
+  "24": {
+    "source": "W24 Red f200",
+    "dimmed": "W24 CRed f200"
+  },
+  "26": {
+    "source": "W14 Yellow f200/W33 Dim_gray f200",
+    "dimmed": "W14 CYellow f200/W33 CDim_gray f200"
+  },
+  "27": {
+    "source": "W11 Dim_gray f200/W23 White f200/W34 Yellow f200/W72 Red f200",
+    "dimmed": "W11 CDim_gray f200/W23 CWhite f200/W34 CYellow f200/W72 CRed f200"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 849,
+  "display": "FP: Independence Day",
+  "xml": "FP: Independence Day",
+  "rom": "fp_id4",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

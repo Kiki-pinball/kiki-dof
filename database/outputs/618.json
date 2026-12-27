@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Yellow L7 AT0 APCRed/White L8 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "S1 Blue AL0 AT0 AW100 AH15 L1/W13 Yellow AL0 AT0 AW100 AH15 L2/W35 Pink f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S1 LBlue AL0 AT0 AW100 AH15 L1/W13 LYellow AL0 AT0 AW100 AH15 L2/W35 LPink f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S10 Blue AL0 AT0 AW100 AH15 L1/W5 Yellow AL0 AT0 AW100 AH15 L2/W12 Yellow AL0 AT0 AW100 AH15 L3/W34 Pink f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S10 LBlue AL0 AT0 AW100 AH15 L1/W5 LYellow AL0 AT0 AW100 AH15 L2/W12 LYellow AL0 AT0 AW100 AH15 L3/W34 LPink f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "76": {
+    "source": "S1 Blue @flshemulo@ L1/W13 Yellow @flshemulo@ L2/W35 Pink f200 @flshemulo@ L3/W37 Orange f200 @flshemuli@ L1/S2 Red @flshemuc@ L1/W36 Orange f200 @flshemuri@ L1/S10 Blue @flshemuro@ L1/W5 Yellow @flshemuro@ L2/W12 Yellow @flshemuro@ L3/W34 Pink f200 @flshemuro@ L4",
+    "dimmed": "S1 LBlue @flshemulo@ L1/W13 LYellow @flshemulo@ L2/W35 LPink f200 @flshemulo@ L3/W37 LOrange f200 @flshemuli@ L1/S2 LRed @flshemuc@ L1/W36 LOrange f200 @flshemuri@ L1/S10 LBlue @flshemuro@ L1/W5 LYellow @flshemuro@ L2/W12 LYellow @flshemuro@ L3/W34 LPink f200 @flshemuro@ L4"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "S1 Blue/W13 Yellow/W35 Pink f200",
+    "dimmed": "S1 CBlue/W13 CYellow/W35 CPink f200"
+  },
+  "24": {
+    "source": "W37 Orange f200",
+    "dimmed": "W37 COrange f200"
+  },
+  "25": {
+    "source": "S2 Red",
+    "dimmed": "S2 CRed"
+  },
+  "26": {
+    "source": "W36 Orange f200",
+    "dimmed": "W36 COrange f200"
+  },
+  "27": {
+    "source": "S10 Blue/W5 Yellow/W12 Yellow/W34 Pink f200",
+    "dimmed": "S10 CBlue/W5 CYellow/W12 CYellow/W34 CPink f200"
+  }
+}

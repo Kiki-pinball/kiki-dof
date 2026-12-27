@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Red L5 AT0/Yellow L6 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250/White L7 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "E114 White AL0 AT0 AW100 AH15 L0/W33 Yellow f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E114 LWhite AL0 AT0 AW100 AH15 L0/W33 LYellow f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "W34 Yellow f200 AL0 AT0 AW100 AH15 L0/W35 Orange f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W34 LYellow f200 AL0 AT0 AW100 AH15 L0/W35 LOrange f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "E114 White @flshemulo@ L0/W33 Yellow f200 @flshemulo@ L1/W23 Red @flshemuli@ L0/W25 Orange f200 @flshemuli@ L1/E109 Red f200 @flshemuli@ L2/E111 Red @flshemuc@ L0/W24 Red/W27 Orange f200 @flshemuri@ L0/E112 Red @flshemuri@ L1/E110 Red f200 @flshemuri@ L2/W34 Yellow f200 @flshemuro@ L0/W35 Orange f200 @flshemuro@ L1",
+    "dimmed": "E114 LWhite @flshemulo@ L0/W33 LYellow f200 @flshemulo@ L1/W23 LRed @flshemuli@ L0/W25 LOrange f200 @flshemuli@ L1/E109 LRed f200 @flshemuli@ L2/E111 LRed @flshemuc@ L0/W24 LRed/W27 LOrange f200 @flshemuri@ L0/E112 LRed @flshemuri@ L1/E110 LRed f200 @flshemuri@ L2/W34 LYellow f200 @flshemuro@ L0/W35 LOrange f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "E114 White/W33 Yellow f200",
+    "dimmed": "E114 CWhite/W33 CYellow f200"
+  },
+  "24": {
+    "source": "W23 Red/W25 Orange f200/E109 Red f200",
+    "dimmed": "W23 CRed/W25 COrange f200/E109 CRed f200"
+  },
+  "25": {
+    "source": "E111 Red",
+    "dimmed": "E111 CRed"
+  },
+  "26": {
+    "source": "W24 Red/W27 Orange f200/E112 Red/E110 Red f200",
+    "dimmed": "W24 CRed/W27 COrange f200/E112 CRed/E110 CRed f200"
+  },
+  "27": {
+    "source": "W34 Yellow f200/W35 Orange f200",
+    "dimmed": "W34 CYellow f200/W35 COrange f200"
+  }
+}

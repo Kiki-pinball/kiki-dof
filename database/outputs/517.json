@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Red AL0 AW34 FU200 FD150 SHPVLinePulse L3/White AL35 AW30 FU200 FD150 SHPRoundAndRound L3/Red AL65 AW35 FU200 FD150 SHPVLinePulse L3",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E104",
+    "normalized": "E104 I60"
+  },
+  "74": {
+    "source": "E114 Red f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E114 LRed f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "E115 Red f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E115 LRed f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "E114 Red f200 @flshemulo@ L1/E112 Yellow f200 @flshemuli@ L1/E116 Green f200 @flshemuli@ L2/E107 Green fd800 @flshemuc@ L1/E111 Blue f200 @flshemuc@ L2/E113 Yellow f200 @flshemuri@ L1/E117 Green f200 @flshemuri@ L2/E115 Red f200 @flshemuro@ L1",
+    "dimmed": "E114 LRed f200 @flshemulo@ L1/E112 LYellow f200 @flshemuli@ L1/E116 LGreen f200 @flshemuli@ L2/E107 LGreen fd800 @flshemuc@ L1/E111 LBlue f200 @flshemuc@ L2/E113 LYellow f200 @flshemuri@ L1/E117 LGreen f200 @flshemuri@ L2/E115 LRed f200 @flshemuro@ L1"
+  },
+  "80": {
+    "source": "E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON White AL0 AT0",
+    "dimmed": "ON LWhite AL0 AT0"
+  },
+  "116": {
+    "source": "E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "E107 Green AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "E107 LGreen AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "E114 Red f200",
+    "dimmed": "E114 CRed f200"
+  },
+  "24": {
+    "source": "E112 Yellow f200/E116 Green f200",
+    "dimmed": "E112 CYellow f200/E116 CGreen f200"
+  },
+  "25": {
+    "source": "E107 Green fd800/E111 Blue f200",
+    "dimmed": "E107 CGreen fd800/E111 CBlue f200"
+  },
+  "26": {
+    "source": "E113 Yellow f200/E117 Green f200",
+    "dimmed": "E113 CYellow f200/E117 CGreen f200"
+  },
+  "27": {
+    "source": "E115 Red f200",
+    "dimmed": "E115 CRed f200"
+  }
+}

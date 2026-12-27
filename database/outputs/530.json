@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Magenta L3 AT0/White L4 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "W41 Magenta f200 AL0 AT0 AW100 AH15 L1/W53 Magenta f200 AL0 AT0 AW100 AH15 L2/W55 Turquoise f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W41 LMagenta f200 AL0 AT0 AW100 AH15 L1/W53 LMagenta f200 AL0 AT0 AW100 AH15 L2/W55 LTurquoise f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W11 Turquoise f200 AL0 AT0 AW100 AH15 L1/W23 Magenta f200 AL0 AT0 AW100 AH15 L2/W31 Magenta f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W11 LTurquoise f200 AL0 AT0 AW100 AH15 L1/W23 LMagenta f200 AL0 AT0 AW100 AH15 L2/W31 LMagenta f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W41 Magenta f200 @flshemulo@ L1/W53 Magenta f200 @flshemulo@ L2/W55 Turquoise f200 @flshemulo@ L3/S2 White @flshemuli@ L1/W14 Magenta f200 @flshemuli@ L2/W43 Magenta f200 @flshemuli@ L3/W51 Turquoise f200 @flshemuli@ L4/S3 White @flshemuc@ L1/S4 White @flshemuri@ L1/W13 Tomato f200 @flshemuri@ L2/W21 Turquoise f200 @flshemuri@ L3/W33 Magenta f200 @flshemuri@ L4/W11 Turquoise f200 @flshemuro@ L1/W23 Magenta f200 @flshemuro@ L2/W31 Magenta f200 @flshemuro@ L3",
+    "dimmed": "W41 LMagenta f200 @flshemulo@ L1/W53 LMagenta f200 @flshemulo@ L2/W55 LTurquoise f200 @flshemulo@ L3/S2 LWhite @flshemuli@ L1/W14 LMagenta f200 @flshemuli@ L2/W43 LMagenta f200 @flshemuli@ L3/W51 LTurquoise f200 @flshemuli@ L4/S3 LWhite @flshemuc@ L1/S4 LWhite @flshemuri@ L1/W13 LTomato f200 @flshemuri@ L2/W21 LTurquoise f200 @flshemuri@ L3/W33 LMagenta f200 @flshemuri@ L4/W11 LTurquoise f200 @flshemuro@ L1/W23 LMagenta f200 @flshemuro@ L2/W31 LMagenta f200 @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Magenta AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMagenta AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 White AL0 AT0",
+    "dimmed": "S18 LWhite AL0 AT0"
+  },
+  "23": {
+    "source": "W41 Magenta f200/W53 Magenta f200/W55 Turquoise f200",
+    "dimmed": "W41 CMagenta f200/W53 CMagenta f200/W55 CTurquoise f200"
+  },
+  "24": {
+    "source": "S2 White/W14 Magenta f200/W43 Magenta f200/W51 Turquoise f200",
+    "dimmed": "S2 CWhite/W14 CMagenta f200/W43 CMagenta f200/W51 CTurquoise f200"
+  },
+  "25": {
+    "source": "S3 White",
+    "dimmed": "S3 CWhite"
+  },
+  "26": {
+    "source": "S4 White/W13 Tomato f200/W21 Turquoise f200/W33 Magenta f200",
+    "dimmed": "S4 CWhite/W13 CTomato f200/W21 CTurquoise f200/W33 CMagenta f200"
+  },
+  "27": {
+    "source": "W11 Turquoise f200/W23 Magenta f200/W31 Magenta f200",
+    "dimmed": "W11 CTurquoise f200/W23 CMagenta f200/W31 CMagenta f200"
+  }
+}

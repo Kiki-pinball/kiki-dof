@@ -1,0 +1,22 @@
+{
+  "id": 1504,
+  "display": "Universe (Gottlieb 1959)",
+  "xml": "Universe (Gottlieb 1959)",
+  "rom": "universe",
+  "aliases": [],
+  "rules": {
+    "1": "E200 Blink fu500 fd600",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "25": "E229 Red/E230 Green",
+    "28": "ON Royal_blue",
+    "29": "ON",
+    "31": "E201 Indigo",
+    "69": "E131",
+    "71": "E132"
+  }
+}

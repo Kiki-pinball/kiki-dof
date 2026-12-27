@@ -1,0 +1,13 @@
+{
+  "id": 883,
+  "display": "FP: Superman (SLAMT1LT)(Ultimate)",
+  "xml": "FP: Superman (SLAMT1LT)(Ultimate)",
+  "rom": "fp_supman_slam_ult",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

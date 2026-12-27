@@ -1,0 +1,13 @@
+{
+  "id": 750,
+  "display": "Nobs (BorgDog) 2016",
+  "xml": "Nobs (BorgDog) 2016",
+  "rom": "Nobs",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

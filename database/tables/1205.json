@@ -1,0 +1,13 @@
+{
+  "id": 1205,
+  "display": "BatmanTAS",
+  "xml": "BatmanTAS",
+  "rom": "batmantas",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

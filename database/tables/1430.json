@@ -1,0 +1,13 @@
+{
+  "id": 1430,
+  "display": "Verne's Mysterious Island",
+  "xml": "Verne's Mysterious Island",
+  "rom": "fx_mysteriousisland",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

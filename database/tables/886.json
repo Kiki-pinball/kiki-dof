@@ -1,0 +1,13 @@
+{
+  "id": 886,
+  "display": "FP: The Fifth Element",
+  "xml": "FP: The Fifth Element",
+  "rom": "fp_5thelement",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

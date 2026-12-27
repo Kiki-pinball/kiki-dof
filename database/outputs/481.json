@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Magenta L6 AT0 AH20 F50 BLINK BPW10 ASDR/Royal_blue L7 AT0 AH20 F50 BLINK BPW10 ASDR W500/Magenta L6 AT80 AH20 F50 BLINK BPW10 ASDL/Royal_blue L7 AT80 AH20 F50 BLINK BPW10 ASDL W500",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "W34 Red f200 AL0 AT0 AW100 AH15 L1/W75 Cyan f200 AL0 AT0 AW100 AH15 L2/E101 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W34 LRed f200 AL0 AT0 AW100 AH15 L1/W75 LCyan f200 AL0 AT0 AW100 AH15 L2/E101 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W21 Cyan f200 AL0 AT0 AW100 AH15 L1/E103 White AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W21 LCyan f200 AL0 AT0 AW100 AH15 L1/E103 LWhite AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W34 Red f200 @flshemulo@ L2/W75 Cyan f200 @flshemulo@ L3/E104 Gold @flshemulo@ L4/W24 Red f200 @flshemuli@ L5/W25 Medium_aqua_marine f200 @flshemuli@ L6/W32 White 60 @flshemuli@ L7/W32 Red w60 60 @flshemuli@ L8/W55 Yellow f200 @flshemuli@ L9/E101 White @flshemuli@ L10/W14 Red f200 @flshemuc@ L11/W35 Medium_aqua_marine f200 @flshemuc@ L12/E102 White @flshemuc@ L13/W45 Medium_aqua_marine f200 @flshemuri@ L14/W65 Cyan f200 @flshemuri@ L15/E103 White @flshemuri@ L16/W21 Cyan f200 @flshemuro@ L17/E105 Gold @flshemuro@ L18",
+    "dimmed": "W34 LRed f200 @flshemulo@ L2/W75 LCyan f200 @flshemulo@ L3/E104 LGold @flshemulo@ L4/W24 LRed f200 @flshemuli@ L5/W25 LMedium_aqua_marine f200 @flshemuli@ L6/W32 LWhite 60 @flshemuli@ L7/W32 LRed w60 60 @flshemuli@ L8/W55 LYellow f200 @flshemuli@ L9/E101 LWhite @flshemuli@ L10/W14 LRed f200 @flshemuc@ L11/W35 LMedium_aqua_marine f200 @flshemuc@ L12/E102 LWhite @flshemuc@ L13/W45 LMedium_aqua_marine f200 @flshemuri@ L14/W65 LCyan f200 @flshemuri@ L15/E103 LWhite @flshemuri@ L16/W21 LCyan f200 @flshemuro@ L17/E105 LGold @flshemuro@ L18"
+  },
+  "85": {
+    "source": "ON Royal_blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRoyal_blue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 Magenta AL0 AT0",
+    "dimmed": "S18 LMagenta AL0 AT0"
+  },
+  "23": {
+    "source": "W34 Red f200/W75 Cyan f200/E104 Gold",
+    "dimmed": "W34 CRed f200/W75 CCyan f200/E104 CGold"
+  },
+  "24": {
+    "source": "W24 Red f200/W25 Medium_aqua_marine f200/W32 White 60/W32 Red w60 60/W55 Yellow f200/E101 White",
+    "dimmed": "W24 CRed f200/W25 CMedium_aqua_marine f200/W32 CWhite 60/W32 CRed w60 60/W55 CYellow f200/E101 CWhite"
+  },
+  "25": {
+    "source": "W14 Red f200/W35 Medium_aqua_marine f200/E102 White",
+    "dimmed": "W14 CRed f200/W35 CMedium_aqua_marine f200/E102 CWhite"
+  },
+  "26": {
+    "source": "W45 Medium_aqua_marine f200/W65 Cyan f200/E103 White",
+    "dimmed": "W45 CMedium_aqua_marine f200/W65 CCyan f200/E103 CWhite"
+  },
+  "27": {
+    "source": "W21 Cyan f200/E105 Gold",
+    "dimmed": "W21 CCyan f200/E105 CGold"
+  }
+}

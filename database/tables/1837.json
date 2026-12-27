@@ -1,0 +1,21 @@
+{
+  "id": 1837,
+  "display": "Senna (Culik Pinball 2020)",
+  "xml": "Senna (Culik Pinball 2020)",
+  "rom": "senna",
+  "aliases": [],
+  "rules": {
+    "1": "on blink fu500 fd600",
+    "2": "on",
+    "4": "on",
+    "8": "E101",
+    "9": "E102/E104",
+    "14": "E122",
+    "28": "on yellow",
+    "29": "on",
+    "31": "on red",
+    "34": "E107",
+    "37": "E105",
+    "72": "on red"
+  }
+}

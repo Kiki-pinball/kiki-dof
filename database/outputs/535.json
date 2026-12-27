@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Red L3 AT0 AH20 F50 BLINK BPW10 ASDR/Blue L4 AT0 AH20 F50 BLINK BPW10 ASDR W500/Red L3 AT80 AH20 F50 BLINK BPW10 ASDL/Blue L4 AT80 AH20 F50 BLINK BPW10 ASDL W500",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "S15 Turquoise AL0 AT0 AW100 AH15 L1/W3 Red f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S15 LTurquoise AL0 AT0 AW100 AH15 L1/W3 LRed f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S14 Turquoise AL0 AT0 AW100 AH15 L1/W15 White AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S14 LTurquoise AL0 AT0 AW100 AH15 L1/W15 LWhite AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "S15 Turquoise @flshemulo@ L1/W3 Red f200 @flshemulo@ L2/S11 Red @flshemuli@ L1/E101 Turquoise f200 @flshemuli@ L2/E103 Red f200 @flshemuli@ L3/S13 Red @flshemuc@ L1/W2 Turquoise f200 @flshemuc@ L2/S12 Red @flshemuri@ L1/E102 Turquoise f200 @flshemuri@ L2/E104 Red f200 @flshemuri@ L3/S14 Turquoise @flshemuro@ L1/W15 White @flshemuro@ L2",
+    "dimmed": "S15 LTurquoise @flshemulo@ L1/W3 LRed f200 @flshemulo@ L2/S11 LRed @flshemuli@ L1/E101 LTurquoise f200 @flshemuli@ L2/E103 LRed f200 @flshemuli@ L3/S13 LRed @flshemuc@ L1/W2 LTurquoise f200 @flshemuc@ L2/S12 LRed @flshemuri@ L1/E102 LTurquoise f200 @flshemuri@ L2/E104 LRed f200 @flshemuri@ L3/S14 LTurquoise @flshemuro@ L1/W15 LWhite @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "S15 Turquoise/W3 Red f200",
+    "dimmed": "S15 CTurquoise/W3 CRed f200"
+  },
+  "24": {
+    "source": "S11 Red/E101 Turquoise f200/E103 Red f200",
+    "dimmed": "S11 CRed/E101 CTurquoise f200/E103 CRed f200"
+  },
+  "25": {
+    "source": "S13 Red/W2 Turquoise f200",
+    "dimmed": "S13 CRed/W2 CTurquoise f200"
+  },
+  "26": {
+    "source": "S12 Red/E102 Turquoise f200/E104 Red f200",
+    "dimmed": "S12 CRed/E102 CTurquoise f200/E104 CRed f200"
+  },
+  "27": {
+    "source": "S14 Turquoise/W15 White",
+    "dimmed": "S14 CTurquoise/W15 CWhite"
+  }
+}

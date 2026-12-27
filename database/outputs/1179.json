@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E125",
+    "normalized": "E125 I60"
+  },
+  "1": {
+    "source": "E126 Blink fu500 fd650",
+    "normalized": "E126 Blink"
+  },
+  "76": {
+    "source": "E124 Blue w200 f200 @flshemulo@ L1/E112 Red f200 @flshemulo@ L2/E111 Amber f200 @flshemulo@ L3/E124 Red w100 f200 @flshemuli@ L4/E108 Orange f200 @flshemuli@ L5/E113 Amber f200 @flshemuli@ L6/E103 Red @flshemuli@ L7/E121 Red f300 @flshemuc@ L8/E124 Orange f200 @flshemuc@ L9/E109 Red f200 @flshemuc@ L10/E104 Cyan @flshemuc@ L11/E124 Red w100 f200 @flshemuri@ L12/E110 Orange f200 @flshemuri@ L13/E116 Amber f200 @flshemuri@ L14/E105 Red @flshemuri@ L15/E124 Blue w200 f200 @flshemuro@ L16/E115 Red f200 @flshemuro@ L17/E114 Amber f200 @flshemuro@ L18",
+    "dimmed": "E124 LBlue w200 f200 @flshemulo@ L1/E112 LRed f200 @flshemulo@ L2/E111 LAmber f200 @flshemulo@ L3/E124 LRed w100 f200 @flshemuli@ L4/E108 LOrange f200 @flshemuli@ L5/E113 LAmber f200 @flshemuli@ L6/E103 LRed @flshemuli@ L7/E121 LRed f300 @flshemuc@ L8/E124 LOrange f200 @flshemuc@ L9/E109 LRed f200 @flshemuc@ L10/E104 LCyan @flshemuc@ L11/E124 LRed w100 f200 @flshemuri@ L12/E110 LOrange f200 @flshemuri@ L13/E116 LAmber f200 @flshemuri@ L14/E105 LRed @flshemuri@ L15/E124 LBlue w200 f200 @flshemuro@ L16/E115 LRed f200 @flshemuro@ L17/E114 LAmber f200 @flshemuro@ L18"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Cyan AL0 AT0",
+    "dimmed": "ON LCyan AL0 AT0"
+  },
+  "23": {
+    "source": "E124 Blue w200 f200/E112 Red f200/E111 Amber f200",
+    "dimmed": "E124 CBlue w200 f200/E112 CRed f200/E111 CAmber f200"
+  },
+  "24": {
+    "source": "E124 Red w100 f200/E108 Orange f200/E113 Amber f200/E103 Red/E119 Orange",
+    "dimmed": "E124 CRed w100 f200/E108 COrange f200/E113 CAmber f200/E103 CRed/E119 COrange"
+  },
+  "25": {
+    "source": "E121 Red f300/E124 Orange f200/E109 Red f200/E104 Cyan",
+    "dimmed": "E121 CRed f300/E124 COrange f200/E109 CRed f200/E104 CCyan"
+  },
+  "26": {
+    "source": "E124 Red w100 f200/E110 Orange f200/E116 Amber f200/E105 Red/E120 Orange",
+    "dimmed": "E124 CRed w100 f200/E110 COrange f200/E116 CAmber f200/E105 CRed/E120 COrange"
+  },
+  "27": {
+    "source": "E124 Blue w200 f200/E115 Red f200/E114 Amber f200",
+    "dimmed": "E124 CBlue w200 f200/E115 CRed f200/E114 CAmber f200"
+  }
+}

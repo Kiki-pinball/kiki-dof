@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Orange L0 AT0 AH20 F50 BLINK BPW10 ASDR/Magenta L1 AT0 AH20 F50 BLINK BPW10 ASDR W500/Orange L0 AT80 AH20 F50 BLINK BPW10 ASDL/Magenta L1 AT80 AH20 F50 BLINK BPW10 ASDL W500",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S7",
+    "normalized": "S7 I60"
+  },
+  "74": {
+    "source": "S1 Red AL0 AT0 AW100 AH15 L1/W13 White f200 AL0 AT0 AW100 AH15 L2/W34 White f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S1 LRed AL0 AT0 AW100 AH15 L1/W13 LWhite f200 AL0 AT0 AW100 AH15 L2/W34 LWhite f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S3 Red AL0 AT0 AW100 AH15 L1/W12 Orange f200 AL0 AT0 AW100 AH15 L2/W14 Red f200 AL0 AT0 AW100 AH15 L3/W15 White f200 AL0 AT0 AW100 AH15 L4/W35 White f200 AL0 AT0 AW100 AH15 L5",
+    "dimmed": "S3 LRed AL0 AT0 AW100 AH15 L1/W12 LOrange f200 AL0 AT0 AW100 AH15 L2/W14 LRed f200 AL0 AT0 AW100 AH15 L3/W15 LWhite f200 AL0 AT0 AW100 AH15 L4/W35 LWhite f200 AL0 AT0 AW100 AH15 L5"
+  },
+  "76": {
+    "source": "S1 Red @flshemulo@ L1/W13 White f200 @flshemulo@ L2/W34 White f200 @flshemulo@ L3/S4 Yellow @flshemuli@ L1/W16 White f200 @flshemuli@ L2/W27 Yellow f200 @flshemuli@ L3/W28 Orange f200 @flshemuli@ L4/W8 Orange f200 @flshemuc@ L1/S5 Yellow @flshemuri@ L1/W9 Orange f200 @flshemuri@ L2/W17 White f200 @flshemuri@ L3/S3 Red @flshemuro@ L1/W12 Orange f200 @flshemuro@ L2/W14 Red f200 @flshemuro@ L3/W15 White f200 @flshemuro@ L4/W35 White f200 @flshemuro@ L5",
+    "dimmed": "S1 LRed @flshemulo@ L1/W13 LWhite f200 @flshemulo@ L2/W34 LWhite f200 @flshemulo@ L3/S4 LYellow @flshemuli@ L1/W16 LWhite f200 @flshemuli@ L2/W27 LYellow f200 @flshemuli@ L3/W28 LOrange f200 @flshemuli@ L4/W8 LOrange f200 @flshemuc@ L1/S5 LYellow @flshemuri@ L1/W9 LOrange f200 @flshemuri@ L2/W17 LWhite f200 @flshemuri@ L3/S3 LRed @flshemuro@ L1/W12 LOrange f200 @flshemuro@ L2/W14 LRed f200 @flshemuro@ L3/W15 LWhite f200 @flshemuro@ L4/W35 LWhite f200 @flshemuro@ L5"
+  },
+  "85": {
+    "source": "ON Magenta AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMagenta AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S30 Orange AL0 AT0",
+    "dimmed": "S30 LOrange AL0 AT0"
+  },
+  "23": {
+    "source": "S1 Red/W13 White f200/W34 White f200",
+    "dimmed": "S1 CRed/W13 CWhite f200/W34 CWhite f200"
+  },
+  "24": {
+    "source": "S4 Yellow/W16 White f200/W27 Yellow f200/W28 Orange f200",
+    "dimmed": "S4 CYellow/W16 CWhite f200/W27 CYellow f200/W28 COrange f200"
+  },
+  "25": {
+    "source": "W8 Orange f200",
+    "dimmed": "W8 COrange f200"
+  },
+  "26": {
+    "source": "S5 Yellow/W9 Orange f200/W17 White f200",
+    "dimmed": "S5 CYellow/W9 COrange f200/W17 CWhite f200"
+  },
+  "27": {
+    "source": "S3 Red/W12 Orange f200/W14 Red f200/W15 White f200/W35 White f200",
+    "dimmed": "S3 CRed/W12 COrange f200/W14 CRed f200/W15 CWhite f200/W35 CWhite f200"
+  }
+}

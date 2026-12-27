@@ -1,0 +1,38 @@
+{
+  "1": {
+    "source": "E199 Blink fu500 fd600",
+    "normalized": "E199 Blink"
+  },
+  "20": {
+    "source": "E105 Blue/E122 Red/E152 White/E153 White/E150 White/E151 White/E130 Green?E131Red",
+    "dimmed": "E105 CBlue/E122 CRed/E152 CWhite/E153 CWhite/E150 CWhite/E151 CWhite/E130 CGreen?E131Red"
+  },
+  "21": {
+    "source": "E154 White",
+    "dimmed": "E154 CWhite"
+  },
+  "22": {
+    "source": "E106 Blue/E123 Green/E155 White/E156 White/E157 White/E158 White/E132 Red/E133 Green",
+    "dimmed": "E106 CBlue/E123 CGreen/E155 CWhite/E156 CWhite/E157 CWhite/E158 CWhite/E132 CRed/E133 CGreen"
+  },
+  "23": {
+    "source": "E150 White/E151 White/E130 Green",
+    "dimmed": "E150 CWhite/E151 CWhite/E130 CGreen"
+  },
+  "24": {
+    "source": "E105 Blue/E122 Red/E152 White/E153 White/E131 Red",
+    "dimmed": "E105 CBlue/E122 CRed/E152 CWhite/E153 CWhite/E131 CRed"
+  },
+  "25": {
+    "source": "E154 White",
+    "dimmed": "E154 CWhite"
+  },
+  "26": {
+    "source": "E106 Blue/E123 Green/E155 White/E156 White/E132 Red",
+    "dimmed": "E106 CBlue/E123 CGreen/E155 CWhite/E156 CWhite/E132 CRed"
+  },
+  "27": {
+    "source": "E157 White/E158 White/E133 Green",
+    "dimmed": "E157 CWhite/E158 CWhite/E133 CGreen"
+  }
+}

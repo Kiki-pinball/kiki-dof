@@ -1,0 +1,58 @@
+{
+  "87": {
+    "source": "Light_sea_green L9 AT0 AH20 F50 BLINK BPW10 ASDL/Orange L10 AT0 AH20 F50 BLINK BPW10 ASDL W500/Light_sea_green L9 AT80 AH20 F50 BLINK BPW10 ASDR/Orange L10 AT80 AH20 F50 BLINK BPW10 ASDR W500",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "1": {
+    "source": "ON Blink fu500 fd600",
+    "normalized": "ON Blink"
+  },
+  "74": {
+    "source": "W4 White AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W4 LWhite AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W4 White @flshemulo@ L1/W9 Orange @flshemulo@ L2/S8 Tomato fd800 @flshemuc@ L3/W10 Orange @flshemuro@ L4",
+    "dimmed": "W4 LWhite @flshemulo@ L1/W9 LOrange @flshemulo@ L2/S8 LTomato fd800 @flshemuc@ L3/W10 LOrange @flshemuro@ L4"
+  },
+  "80": {
+    "source": "S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Light_sea_green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LLight_sea_green AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S19 Orange AL0 AT0",
+    "dimmed": "S19 LOrange AL0 AT0"
+  },
+  "116": {
+    "source": "S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "S8 Tomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S8 LTomato AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "W4 White/W9 Orange",
+    "dimmed": "W4 CWhite/W9 COrange"
+  },
+  "25": {
+    "source": "S8 Tomato fd800",
+    "dimmed": "S8 CTomato fd800"
+  },
+  "27": {
+    "source": "W10 Orange",
+    "dimmed": "W10 COrange"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Cyan AL0 AW34 FU200 FD150 SHPArrowLeft L4/Yellow AL35 AW30 FU200 FD150 SHPPointPlop L4/Cyan AL65 AW35 FU200 FD150 SHPArrowLeft L4",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W64 Red f200 AL0 AT0 AW100 AH15 L1/E106 Cyan AL0 AT0 AW100 AH15 L2/E110 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W64 LRed f200 AL0 AT0 AW100 AH15 L1/E106 LCyan AL0 AT0 AW100 AH15 L2/E110 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W65 Red f200 AL0 AT0 AW100 AH15 L1/E107 Cyan AL0 AT0 AW100 AH15 L2/E111 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W65 LRed f200 AL0 AT0 AW100 AH15 L1/E107 LCyan AL0 AT0 AW100 AH15 L2/E111 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W64 Red f200 @flshemulo@ L1/E106 Cyan @flshemulo@ L2/E110 White @flshemulo@ L3/E109 Green @flshemuli@ L1/S9 Cyan fd800 @flshemuc@ L1/E112 Brown @flshemuc@ L2/E108 Green @flshemuri@ L1/W65 Red f200 @flshemuro@ L1/E107 Cyan @flshemuro@ L2/E111 White @flshemuro@ L3",
+    "dimmed": "W64 LRed f200 @flshemulo@ L1/E106 LCyan @flshemulo@ L2/E110 LWhite @flshemulo@ L3/E109 LGreen @flshemuli@ L1/S9 LCyan fd800 @flshemuc@ L1/E112 LBrown @flshemuc@ L2/E108 LGreen @flshemuri@ L1/W65 LRed f200 @flshemuro@ L1/E107 LCyan @flshemuro@ L2/E111 LWhite @flshemuro@ L3"
+  },
+  "80": {
+    "source": "S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S10 Cyan AL0 AT0",
+    "dimmed": "S10 LCyan AL0 AT0"
+  },
+  "116": {
+    "source": "S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "S9 Cyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "S9 LCyan AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "W64 Red f200/E106 Cyan/E110 White",
+    "dimmed": "W64 CRed f200/E106 CCyan/E110 CWhite"
+  },
+  "24": {
+    "source": "E109 Green",
+    "dimmed": "E109 CGreen"
+  },
+  "25": {
+    "source": "S9 Cyan fd800/E112 Brown",
+    "dimmed": "S9 CCyan fd800/E112 CBrown"
+  },
+  "26": {
+    "source": "E108 Green",
+    "dimmed": "E108 CGreen"
+  },
+  "27": {
+    "source": "W65 Red f200/E107 Cyan/E111 White",
+    "dimmed": "W65 CRed f200/E107 CCyan/E111 CWhite"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "1": {
+    "source": "Blink fu500 fd600",
+    "normalized": "Blink"
+  },
+  "2": {
+    "source": "Blink fu500 fd550",
+    "normalized": "Blink"
+  },
+  "85": {
+    "source": "ON Amber AT0 AL0 AW100 AH100",
+    "dimmed": "ON LAmber AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON Coral AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCoral AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Coral AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCoral AT0 AL0 AW100 AH100"
+  }
+}

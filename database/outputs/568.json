@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Pink AL0 AW34 FU200 FD150 SHPDiamondPulse L6/Yellow AL35 AW30 FU200 FD150 SHPArrowRight L6/Pink AL65 AW35 FU200 FD150 SHPDiamondPulse L6",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "W11 Red f200 AL0 AT0 AW100 AH15 L1/W32 Yellow AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W11 LRed f200 AL0 AT0 AW100 AH15 L1/W32 LYellow AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W12 Yellow AL0 AT0 AW100 AH15 L1/W41 Yellow f200 AL0 AT0 AW100 AH15 L2/W61 Red AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W12 LYellow AL0 AT0 AW100 AH15 L1/W41 LYellow f200 AL0 AT0 AW100 AH15 L2/W61 LRed AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W11 Red f200 @flshemulo@ L1/W32 Yellow @flshemulo@ L2/W21 Yellow f200 @flshemuli@ L1/W71 Red @flshemuli@ L2/W51 Yellow f200 @flshemuc@ L1/W63 Cyan @flshemuc@ L2/W31 Yellow f200 @flshemuri@ L1/W73 Cyan @flshemuri@ L2/W12 Yellow @flshemuro@ L1/W41 Yellow f200 @flshemuro@ L2/W61 Red @flshemuro@ L3",
+    "dimmed": "W11 LRed f200 @flshemulo@ L1/W32 LYellow @flshemulo@ L2/W21 LYellow f200 @flshemuli@ L1/W71 LRed @flshemuli@ L2/W51 LYellow f200 @flshemuc@ L1/W63 LCyan @flshemuc@ L2/W31 LYellow f200 @flshemuri@ L1/W73 LCyan @flshemuri@ L2/W12 LYellow @flshemuro@ L1/W41 LYellow f200 @flshemuro@ L2/W61 LRed @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 Pink AL0 AT0",
+    "dimmed": "S18 LPink AL0 AT0"
+  },
+  "23": {
+    "source": "W11 Red f200/W32 Yellow",
+    "dimmed": "W11 CRed f200/W32 CYellow"
+  },
+  "24": {
+    "source": "W21 Yellow f200/W71 Red",
+    "dimmed": "W21 CYellow f200/W71 CRed"
+  },
+  "25": {
+    "source": "W51 Yellow f200/W63 Cyan",
+    "dimmed": "W51 CYellow f200/W63 CCyan"
+  },
+  "26": {
+    "source": "W31 Yellow f200/W73 Cyan",
+    "dimmed": "W31 CYellow f200/W73 CCyan"
+  },
+  "27": {
+    "source": "W12 Yellow/W41 Yellow f200/W61 Red",
+    "dimmed": "W12 CYellow/W41 CYellow f200/W61 CRed"
+  }
+}

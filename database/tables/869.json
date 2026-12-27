@@ -1,0 +1,13 @@
+{
+  "id": 869,
+  "display": "FP: Robocop (Ultimate)",
+  "xml": "FP: Robocop (Ultimate)",
+  "rom": "fp_robocop_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

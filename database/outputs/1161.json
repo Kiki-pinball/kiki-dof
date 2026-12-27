@@ -1,0 +1,26 @@
+{
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Green AL0 AT0",
+    "dimmed": "ON LGreen AL0 AT0"
+  },
+  "23": {
+    "source": "S6 Green/W34 Orange f200/W35 Orange f200",
+    "dimmed": "S6 CGreen/W34 COrange f200/W35 COrange f200"
+  },
+  "24": {
+    "source": "S5 Green/S13 Green",
+    "dimmed": "S5 CGreen/S13 CGreen"
+  },
+  "25": {
+    "source": "S8 Green",
+    "dimmed": "S8 CGreen"
+  },
+  "26": {
+    "source": "S7 Green/W36 Orange f200/W37 Red",
+    "dimmed": "S7 CGreen/W36 COrange f200/W37 CRed"
+  }
+}

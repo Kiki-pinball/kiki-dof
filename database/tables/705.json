@@ -1,0 +1,19 @@
+{
+  "id": 705,
+  "display": "Jigsaw",
+  "xml": "Jigsaw",
+  "rom": "Jigsaw",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "2": "ON",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "28": "ON Silver",
+    "29": "ON",
+    "31": "ON Red",
+    "72": "ON Red",
+    "96": "ON Red AL0 AT0"
+  }
+}

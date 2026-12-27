@@ -1,0 +1,13 @@
+{
+  "id": 1440,
+  "display": "System Shock",
+  "xml": "System Shock",
+  "rom": "fx_systemshock",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E150 Blink fu500 fd600",
+    "normalized": "E150 Blink"
+  },
+  "76": {
+    "source": "E205 Blue @flshemulo@ L1/E208 Orchid w300 f200 @flshemulo@ L2/E209 Cyan f200 @flshemulo@ L3/E215 Orange_red f200 @flshemulo@ L4/E219 Blue f200 @flshemulo@ L5/E221 Orange_red f200 @flshemulo@ L6/E227 Orchid w300 f200 @flshemulo@ L7/E228 Purple w600 f200 @flshemulo@ L8/E203 Red @flshemuli@ L9/E208 Orchid w150 f200 @flshemuli@ L10/E211 Cyan @flshemuli@ L11/E213 Yellow @flshemuli@ L12/E216 Orange_red f200 @flshemuli@ L13/E223 Spring_green f200 @flshemuli@ L14/E224 Spring_green f200 @flshemuli@ L15/E227 Orchid w150 f200 @flshemuli@ L16/E228 Deep_pink w450 f200 @flshemuli@ L17/E207 Orchid @flshemuc@ L18/E227 Orchid f200 @flshemuc@ L19/E228 Magenta w300 f200 @flshemuc@ L20/E231 Magenta f400 @flshemuc@ L21/E204 Red @flshemuri@ L22/E208 Orchid w150 @flshemuri@ L23/E212 Cyan @flshemuri@ L24/E214 Yellow @flshemuri@ L25/E217 Orange_red f200 @flshemuri@ L26/E225 Spring_green f200 @flshemuri@ L27/E226 Spring_green f200 @flshemuri@ L28/E227 Orchid w150 f200 @flshemuri@ L29/E228 Dark_violet w150 f200 @flshemuri@ L30/E206 Blue @flshemuro@ L31/E208 Orchid w300 f200 @flshemuro@ L32/E210 Cyan f200 @flshemuro@ L33/E218 Orange_red f200 @flshemuro@ L34/E220 Blue f200 @flshemuro@ L35/E222 Orange_red f200 @flshemuro@ L36/E227 Orchid w300 f200 @flshemuro@ L37/E228 Orchid f200 @flshemuro@ L38/E229 Orchid f200 @flshemuro@ L39",
+    "dimmed": "E205 LBlue @flshemulo@ L1/E208 LOrchid w300 f200 @flshemulo@ L2/E209 LCyan f200 @flshemulo@ L3/E215 LOrange_red f200 @flshemulo@ L4/E219 LBlue f200 @flshemulo@ L5/E221 LOrange_red f200 @flshemulo@ L6/E227 LOrchid w300 f200 @flshemulo@ L7/E228 LPurple w600 f200 @flshemulo@ L8/E203 LRed @flshemuli@ L9/E208 LOrchid w150 f200 @flshemuli@ L10/E211 LCyan @flshemuli@ L11/E213 LYellow @flshemuli@ L12/E216 LOrange_red f200 @flshemuli@ L13/E223 LSpring_green f200 @flshemuli@ L14/E224 LSpring_green f200 @flshemuli@ L15/E227 LOrchid w150 f200 @flshemuli@ L16/E228 LDeep_pink w450 f200 @flshemuli@ L17/E207 LOrchid @flshemuc@ L18/E227 LOrchid f200 @flshemuc@ L19/E228 LMagenta w300 f200 @flshemuc@ L20/E231 LMagenta f400 @flshemuc@ L21/E204 LRed @flshemuri@ L22/E208 LOrchid w150 @flshemuri@ L23/E212 LCyan @flshemuri@ L24/E214 LYellow @flshemuri@ L25/E217 LOrange_red f200 @flshemuri@ L26/E225 LSpring_green f200 @flshemuri@ L27/E226 LSpring_green f200 @flshemuri@ L28/E227 LOrchid w150 f200 @flshemuri@ L29/E228 LDark_violet w150 f200 @flshemuri@ L30/E206 LBlue @flshemuro@ L31/E208 LOrchid w300 f200 @flshemuro@ L32/E210 LCyan f200 @flshemuro@ L33/E218 LOrange_red f200 @flshemuro@ L34/E220 LBlue f200 @flshemuro@ L35/E222 LOrange_red f200 @flshemuro@ L36/E227 LOrchid w300 f200 @flshemuro@ L37/E228 LOrchid f200 @flshemuro@ L38/E229 LOrchid f200 @flshemuro@ L39"
+  },
+  "86": {
+    "source": "ON Orchid AT0 AL0 AW100 AH100",
+    "dimmed": "ON LOrchid AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E201 Orchid AL0 AT0 AW100 AH100/E202 White AL0 AT0 AW100 AH100",
+    "dimmed": "E201 LOrchid AL0 AT0 AW100 AH100/E202 LWhite AL0 AT0 AW100 AH100"
+  },
+  "20": {
+    "source": "E203 Red/E205 Blue/E208 Orchid w150 f200/E209 Cyan f200/E211 Cyan/E213 Yellow/E215 Orange_red f200/E216 Orange_red f200/E219 Blue f200/E221 Orange_red f200/E223 Spring_green f200/E224 Spring_green f200/E227 Orchid w150 f200/E228 Purple w600 f200",
+    "dimmed": "E203 CRed/E205 CBlue/E208 COrchid w150 f200/E209 CCyan f200/E211 CCyan/E213 CYellow/E215 COrange_red f200/E216 COrange_red f200/E219 CBlue f200/E221 COrange_red f200/E223 CSpring_green f200/E224 CSpring_green f200/E227 COrchid w150 f200/E228 CPurple w600 f200"
+  },
+  "21": {
+    "source": "E207 Orchid/E227 Orchid f200/E228 Magenta w300 f200/E231 Magenta f400",
+    "dimmed": "E207 COrchid/E227 COrchid f200/E228 CMagenta w300 f200/E231 CMagenta f400"
+  },
+  "22": {
+    "source": "E204 Red/E206 Blue/E208 Orchid w150 f200/E210 Cyan f200/E212 Cyan/E214 Yellow/E217 Orange_red f200/E218 Orange_red f200/E220 Blue f200/E222 Orange_red f200/E225 Spring_green f200/E226 Spring_green f200/E227 Orchid w150 f200/E228 Orchid f200/E229 Orchid f200",
+    "dimmed": "E204 CRed/E206 CBlue/E208 COrchid w150 f200/E210 CCyan f200/E212 CCyan/E214 CYellow/E217 COrange_red f200/E218 COrange_red f200/E220 CBlue f200/E222 COrange_red f200/E225 CSpring_green f200/E226 CSpring_green f200/E227 COrchid w150 f200/E228 COrchid f200/E229 COrchid f200"
+  },
+  "23": {
+    "source": "E205 Blue/E208 Orchid w300 f200/E209 Cyan f200/E215 Orange_red f200/E219 Blue f200/E221 Orange_red f200/E227 Orchid w300 f200/E228 Purple w600 f200",
+    "dimmed": "E205 CBlue/E208 COrchid w300 f200/E209 CCyan f200/E215 COrange_red f200/E219 CBlue f200/E221 COrange_red f200/E227 COrchid w300 f200/E228 CPurple w600 f200"
+  },
+  "24": {
+    "source": "E203 Red/E208 Orchid w150 f200/E211 Cyan/E213 Yellow/E216 Orange_red f200/E223 Spring_green f200/E224 Spring_green f200/E227 Orchid w150 f200/E228 Deep_pink w450 f200",
+    "dimmed": "E203 CRed/E208 COrchid w150 f200/E211 CCyan/E213 CYellow/E216 COrange_red f200/E223 CSpring_green f200/E224 CSpring_green f200/E227 COrchid w150 f200/E228 CDeep_pink w450 f200"
+  },
+  "25": {
+    "source": "E207 Orchid/E227 Orchid f200/E228 Magenta w300 f200/E231 Magenta f400",
+    "dimmed": "E207 COrchid/E227 COrchid f200/E228 CMagenta w300 f200/E231 CMagenta f400"
+  },
+  "26": {
+    "source": "E204 Red/E208 Orchid w150/E212 Cyan/E214 Yellow/E217 Orange_red f200/E225 Spring_green f200/E226 Spring_green f200/E227 Orchid w150 f200/E228 Dark_violet w150 f200",
+    "dimmed": "E204 CRed/E208 COrchid w150/E212 CCyan/E214 CYellow/E217 COrange_red f200/E225 CSpring_green f200/E226 CSpring_green f200/E227 COrchid w150 f200/E228 CDark_violet w150 f200"
+  },
+  "27": {
+    "source": "E206 Blue/E208 Orchid w300 f200/E210 Cyan f200/E218 Orange_red f200/E220 Blue f200/E222 Orange_red f200/E227 Orchid w300 f200/E228 Orchid f200/E229 Orchid f200",
+    "dimmed": "E206 CBlue/E208 COrchid w300 f200/E210 CCyan f200/E218 COrange_red f200/E220 CBlue f200/E222 COrange_red f200/E227 COrchid w300 f200/E228 COrchid f200/E229 COrchid f200"
+  }
+}

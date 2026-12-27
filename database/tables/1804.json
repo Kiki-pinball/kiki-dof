@@ -1,0 +1,28 @@
+{
+  "id": 1804,
+  "display": "Valencia (Williams)",
+  "xml": "Valencia (Williams)",
+  "rom": "Valencia",
+  "aliases": [],
+  "rules": {
+    "1": "E200 blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "11": "E105",
+    "12": "E107",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Dark_red",
+    "29": "ON",
+    "36": "E105",
+    "38": "E107",
+    "69": "E301",
+    "70": "E302",
+    "71": "E303",
+    "85": "ON Dark_red AT0 AL0 AW100 AH100"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "87": {
+    "source": "Aqua L0 AT0/Yellow L1 AT0 AL0 AW50 BLINK F500 ASDL/Yellow L1 AT0 AL50 AW50 BLINK F500 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "1": {
+    "source": "L59 m550 Blink fu500 fd600",
+    "normalized": "L59 Blink"
+  },
+  "74": {
+    "source": "S1 Forest_green AL0 AT0 AW100 AH15 L1/W5 Yellow AL0 AT0 AW100 AH15 L2/W18 Green f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S1 LForest_green AL0 AT0 AW100 AH15 L1/W5 LYellow AL0 AT0 AW100 AH15 L2/W18 LGreen f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S2 Forest_green AL0 AT0 AW100 AH15 L1/W4 Yellow AL0 AT0 AW100 AH15 L2/W17 Green f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S2 LForest_green AL0 AT0 AW100 AH15 L1/W4 LYellow AL0 AT0 AW100 AH15 L2/W17 LGreen f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S1 Forest_green @flshemulo@ L1/W5 Yellow @flshemulo@ L2/W18 Green f200 @flshemulo@ L3/W3 Yellow f200 @flshemuli@ L1/W40 Blue @flshemuli@ L2/W20 Yellow f200 @flshemuli@ L3/W38 Blue @flshemuc@ L1/W2 Yellow f200 @flshemuri@ L1/W39 Blue @flshemuri@ L2/W19 Yellow f200 @flshemuri@ L3/S2 Forest_green @flshemuro@ L1/W4 Yellow @flshemuro@ L2/W17 Green f200 @flshemuro@ L3",
+    "dimmed": "S1 LForest_green @flshemulo@ L1/W5 LYellow @flshemulo@ L2/W18 LGreen f200 @flshemulo@ L3/W3 LYellow f200 @flshemuli@ L1/W40 LBlue @flshemuli@ L2/W20 LYellow f200 @flshemuli@ L3/W38 LBlue @flshemuc@ L1/W2 LYellow f200 @flshemuri@ L1/W39 LBlue @flshemuri@ L2/W19 LYellow f200 @flshemuri@ L3/S2 LForest_green @flshemuro@ L1/W4 LYellow @flshemuro@ L2/W17 LGreen f200 @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S19 Aqua AL0 AT0",
+    "dimmed": "S19 LAqua AL0 AT0"
+  },
+  "23": {
+    "source": "S1 Forest_green/W5 Yellow/W18 Green f200",
+    "dimmed": "S1 CForest_green/W5 CYellow/W18 CGreen f200"
+  },
+  "24": {
+    "source": "W3 Yellow f200/W40 Blue/W20 Yellow f200",
+    "dimmed": "W3 CYellow f200/W40 CBlue/W20 CYellow f200"
+  },
+  "25": {
+    "source": "W38 Blue",
+    "dimmed": "W38 CBlue"
+  },
+  "26": {
+    "source": "W2 Yellow f200/W39 Blue/W19 Yellow f200",
+    "dimmed": "W2 CYellow f200/W39 CBlue/W19 CYellow f200"
+  },
+  "27": {
+    "source": "S2 Forest_green/W4 Yellow/W17 Green f200",
+    "dimmed": "S2 CForest_green/W4 CYellow/W17 CGreen f200"
+  }
+}

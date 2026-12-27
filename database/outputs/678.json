@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Purple AL0 AW34 FU200 FD150 SHPSquarePlop L0/Cyan AL35 AW30 FU200 FD150 SHPArrowRight L0/Purple AL65 AW35 FU200 FD150 SHPSquarePlop L0",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E151",
+    "normalized": "E151 I60"
+  },
+  "74": {
+    "source": "E105 White AL0 AT0 AW100 AH15 L0/E135 Green AL0 AT0 AW100 AH15 L1/E19 Purple/E124 Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E105 LWhite AL0 AT0 AW100 AH15 L0/E135 LGreen AL0 AT0 AW100 AH15 L1/E19 LPurple/E124 LRed AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "E126 Red AL0 AT0 AW100 AH15 L0/E20 Purple AL0 AT0 AW100 AH15 L1/E25 Purple/E122 Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E126 LRed AL0 AT0 AW100 AH15 L0/E20 LPurple AL0 AT0 AW100 AH15 L1/E25 LPurple/E122 LRed AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "E105 White @flshemulo@ L0/E135 Green @flshemulo@ L1/E19 Purple @flshemulo@ L2/E124 Red @flshemulo@ L3/E106 White @flshemuli@ L0/E18 Orange @flshemuli@ L1/E28 Red @flshemuli@ L2/E136 Green @flshemuc@ L0/E24 White @flshemuri@ L0/E26 Yellow @flshemuri@ L1/E27 Red @flshemuri@ L2/E126 Red @flshemuro@ L0/E20 Purple @flshemuro@ L1/E25 Red @flshemuro@ L2",
+    "dimmed": "E105 LWhite @flshemulo@ L0/E135 LGreen @flshemulo@ L1/E19 LPurple @flshemulo@ L2/E124 LRed @flshemulo@ L3/E106 LWhite @flshemuli@ L0/E18 LOrange @flshemuli@ L1/E28 LRed @flshemuli@ L2/E136 LGreen @flshemuc@ L0/E24 LWhite @flshemuri@ L0/E26 LYellow @flshemuri@ L1/E27 LRed @flshemuri@ L2/E126 LRed @flshemuro@ L0/E20 LPurple @flshemuro@ L1/E25 LRed @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Cyan AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCyan AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Purple AL0 AT0/(E19 = 1 and E20 = 1) Blue 500 10 AL0 AT0",
+    "dimmed": "ON LPurple AL0 AT0/(E19 = 1 and E20 = 1) Blue 500 10 AL0 AT0"
+  },
+  "23": {
+    "source": "E105 White f200/E135 Green/E19 Purple/E124 Red",
+    "dimmed": "E105 CWhite f200/E135 CGreen/E19 CPurple/E124 CRed"
+  },
+  "24": {
+    "source": "E106 White f200/E18 Orange/E28 Red",
+    "dimmed": "E106 CWhite f200/E18 COrange/E28 CRed"
+  },
+  "25": {
+    "source": "E136 Green",
+    "dimmed": "E136 CGreen"
+  },
+  "26": {
+    "source": "E24 White/E26 Yellow/E27 Red",
+    "dimmed": "E24 CWhite/E26 CYellow/E27 CRed"
+  },
+  "27": {
+    "source": "E126 Red/E20 Purple/E25 Red",
+    "dimmed": "E126 CRed/E20 CPurple/E25 CRed"
+  }
+}

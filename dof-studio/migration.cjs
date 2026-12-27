@@ -1,0 +1,55 @@
+// Local DOM test only. No real browser, I/O to a cabinet or network.
+const {JSDOM}=require('jsdom');
+const {strict:A}=require('assert');
+const fs=require('node:fs'),path=require('node:path');
+const get=name=>fs.readFileSync(path.resolve(__dirname,'..',name));
+const html=get('dist/index.html').toString();
+const dom=new JSDOM(html,{url:'https://offline.invalid/',runScripts:'outside-only'});
+const w=dom.window,doc=w.document,one=s=>doc.querySelector(s);
+let downloaded;
+Object.assign(w,{Response,Blob,TextEncoder,TextDecoder,DecompressionStream,structuredClone,scrollTo(){}});
+w.URL.createObjectURL=b=>{downloaded=b;return 'blob:local'};
+w.URL.revokeObjectURL=()=>{};
+w.HTMLAnchorElement.prototype.click=()=>{};
+w.HTMLElement.prototype.scrollIntoView=()=>{};
+w.HTMLDialogElement.prototype.showModal=function(){this.open=true};
+w.HTMLDialogElement.prototype.close=function(){this.open=false};
+const wait=async fn=>{for(let i=0;i<100;i++){if(fn())return;await new Promise(r=>setTimeout(r,30))}throw Error('Timed out '+fn+' '+one('#toast').textContent)};
+const click=(k,n)=>{let q='[data-a="'+k+'"]'+(n!=null?'[data-v="'+n+'"]':'');let b=one(q);A(b&&!b.disabled,'Unavailable '+q);b.click()};
+const input=(s,v,type='input')=>{let e=one(s);e.value=v;e.dispatchEvent(new w.Event(type,{bubbles:true}))};
+const project=()=>JSON.parse(w.localStorage.getItem('kiki-dof.project.1'));
+async function load(files){
+ Object.defineProperty(one('#files'),'files',{configurable:true,value:files.map(([name,b])=>({name,size:b.length,arrayBuffer:async()=>Uint8Array.from(b).buffer}))});
+ one('#files').dispatchEvent(new w.Event('change',{bubbles:true}));
+ await wait(()=>one('dialog').open&&one('[data-a="accept"]'));
+ click('accept');
+}
+(async()=>{
+ await w.eval(doc.scripts[1].textContent);
+ click('nav','ports');
+ A(one('[data-a="assign"]'),one('main').textContent.slice(0,300));
+ click('cab');click('new');click('accept');click('add');
+ click('assign',1);click('choose',25);A.equal(project().devices[0].assignments[1],25);
+ A.equal(one('tbody tr:nth-child(2) .muted'),null);
+ click('assign',4);click('choose',14);
+ click('page',1);click('assign',32);A(one('[data-a="choose"][data-v="25"]').disabled);click('close');
+ click('nav','tables');input('#q','acd_168');click('table',208);input('#rule','39','change');input('#expression','E128');click('applyRule');
+ A.equal(project().overrides[208][39],'E128');
+ click('nav','combos');click('combo');input('#cname','Buttons');one('#toy1').click();one('#toy2').click();click('applyCombo');
+ A.equal(project().combos[1001].name,'Buttons');
+ click('nav','templates');click('template');click('applyTemplate');A.equal(project().templates.length,1);
+ click('nav','variables');one('#no_feedback').click();input('#shaker_max','25','change');
+ A.equal(project().variables.shaker_max,25);
+ click('nav','export');A.match(one('#preview').textContent,/acd_168/);A.match(one('#preview').textContent,/S24 I60/);click('build');await wait(()=>downloaded);
+ const importer=require('./import-core.js')(require('../database/catalog.json'));
+ let parsed=await importer.read([{name:'studio.zip',bytes:new Uint8Array(await downloaded.arrayBuffer())}]);
+ A.deepEqual(parsed.devices[0].assignments.map(a=>[a.port,a.toyId]),[[1,25],[4,14]]);
+ A(parsed.devices[0].ini.noFeedbackFile);
+ const generated=downloaded;
+ click('save');const file=await downloaded.text(),prev=project();
+ await load([['backup.zip',Buffer.from(await generated.arrayBuffer())]]);
+ A.equal(project().devices[0].assignments[1],25);
+ await load([['project.json',Buffer.from(file)]]);A.deepEqual(project(),prev);
+ console.log('PASS • DOM wiring, RGB bounds, cabinet variables, table edits, combinations, templates, ZIP round trip, import and project restore.');
+ dom.window.close();
+})().catch(e=>{console.error(e.stack);dom.window.close();process.exitCode=1});

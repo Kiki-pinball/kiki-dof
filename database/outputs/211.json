@@ -1,0 +1,78 @@
+{
+  "87": {
+    "source": "Blue AL0 AW34 FU200 FD150 SHPCross2 L6/Red AL35 AW30 FU200 FD150 SHPFillLeftRight L6/Blue AL65 AW35 FU200 FD150 SHPCross2 L6",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S24",
+    "normalized": "S24 I60"
+  },
+  "1": {
+    "source": "L1 m550 Blink fu500 fd550",
+    "normalized": "L1 Blink"
+  },
+  "2": {
+    "source": "W23 Blink fu500 fd550",
+    "normalized": "W23 Blink"
+  },
+  "74": {
+    "source": "S9 Orange AL0 AT0 AW100 AH15 L1/S17 Blue f100 AL0 AT0 AW100 AH15 L2/S28 White f100 AL0 AT0 AW100 AH15 L3/W14 Blue f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S9 LOrange AL0 AT0 AW100 AH15 L1/S17 LBlue f100 AL0 AT0 AW100 AH15 L2/S28 LWhite f100 AL0 AT0 AW100 AH15 L3/W14 LBlue f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "S18 Yellow f100 AL0 AT0 AW100 AH15 L1/S29 White f100 AL0 AT0 AW100 AH15 L2/W49 Blue f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S18 LYellow f100 AL0 AT0 AW100 AH15 L1/S29 LWhite f100 AL0 AT0 AW100 AH15 L2/W49 LBlue f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S9 Orange @flshemulo@ L6/S17 Blue @flshemulo@ L7/S28 White @flshemulo@ L8/W14 Blue f200 @flshemulo@ L9/S11 Orange @flshemuli@ L10/S13 Blue @flshemuli@ L11/S17 Blue @flshemuli@ L12/S19 Red @flshemuli@ L13/S21 Yellow @flshemuli@ L14/S27 Red @flshemuli@ L15/S10 Orange @flshemuc@ L16/S22 Red @flshemuc@ L17/S31 Red @flshemuc@ L18/S14 Blue @flshemuri@ L19/S18 Yellow @flshemuri@ L20/S20 Blue @flshemuri@ L21/S18 Yellow @flshemuro@ L22/S29 White @flshemuro@ L23/W49 Blue f200 @flshemuro@ L24",
+    "dimmed": "S9 LOrange @flshemulo@ L6/S17 LBlue @flshemulo@ L7/S28 LWhite @flshemulo@ L8/W14 LBlue f200 @flshemulo@ L9/S11 LOrange @flshemuli@ L10/S13 LBlue @flshemuli@ L11/S17 LBlue @flshemuli@ L12/S19 LRed @flshemuli@ L13/S21 LYellow @flshemuli@ L14/S27 LRed @flshemuli@ L15/S10 LOrange @flshemuc@ L16/S22 LRed @flshemuc@ L17/S31 LRed @flshemuc@ L18/S14 LBlue @flshemuri@ L19/S18 LYellow @flshemuri@ L20/S20 LBlue @flshemuri@ L21/S18 LYellow @flshemuro@ L22/S29 LWhite @flshemuro@ L23/W49 LBlue f200 @flshemuro@ L24"
+  },
+  "81": {
+    "source": "W23 Blue L0 APCRed AL0 AW100 AT85 AH15",
+    "dimmed": "W23 LBlue L0 APCRed AL0 AW100 AT85 AH15"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON Medium_violet_red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMedium_violet_red AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Medium_violet_red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMedium_violet_red AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0/S17 Deep_sky_blue AL0 AT0/S18 Yellow AL0 AT0/S21 White AL0 AT0/S22 Red AL0 AT0/S25 White AL0 AT0/S27 Red AL0 AT0/S28 White AL0 AT0/S29 White AL0 AT0/S31 Red AL0 AT0/W26 Dark_orange AL0 AT0/W27 Dark_orange AL0 AT0/W47 White AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0/S17 LDeep_sky_blue AL0 AT0/S18 LYellow AL0 AT0/S21 LWhite AL0 AT0/S22 LRed AL0 AT0/S25 LWhite AL0 AT0/S27 LRed AL0 AT0/S28 LWhite AL0 AT0/S29 LWhite AL0 AT0/S31 LRed AL0 AT0/W26 LDark_orange AL0 AT0/W27 LDark_orange AL0 AT0/W47 LWhite AL0 AT0"
+  },
+  "108": {
+    "source": "W23 Blue AT0 AL0 AW100 AH100 Blink fu500 fd550",
+    "dimmed": "W23 LBlue AT0 AL0 AW100 AH100 Blink fu500 fd550"
+  },
+  "117": {
+    "source": "W23 Blue L0 APCRed AL0 AW100 AT85 AH15",
+    "dimmed": "W23 LBlue L0 APCRed AL0 AW100 AT85 AH15"
+  },
+  "23": {
+    "source": "S9 Orange/S17 Blue/S28 White/W14 Blue f200",
+    "dimmed": "S9 COrange/S17 CBlue/S28 CWhite/W14 CBlue f200"
+  },
+  "24": {
+    "source": "S11 Orange/S13 Blue/S17 Blue/S19 Red/S21 Yellow/S27 Red",
+    "dimmed": "S11 COrange/S13 CBlue/S17 CBlue/S19 CRed/S21 CYellow/S27 CRed"
+  },
+  "25": {
+    "source": "S10 Orange/S22 Red/S31 Red",
+    "dimmed": "S10 COrange/S22 CRed/S31 CRed"
+  },
+  "26": {
+    "source": "S14 Blue/S18 Yellow/S20 Blue",
+    "dimmed": "S14 CBlue/S18 CYellow/S20 CBlue"
+  },
+  "27": {
+    "source": "S18 Yellow/S29 White/W49 Blue f200",
+    "dimmed": "S18 CYellow/S29 CWhite/W49 CBlue f200"
+  }
+}

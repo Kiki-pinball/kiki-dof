@@ -1,0 +1,13 @@
+{
+  "id": 1425,
+  "display": "Williams World Cup Soccer",
+  "xml": "Williams World Cup Soccer",
+  "rom": "fx_wms_worldcup",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

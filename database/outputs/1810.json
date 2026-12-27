@@ -1,0 +1,39 @@
+{
+  "96": {
+    "source": "ON Lime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON Red AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2/",
+    "normalized": "ON Lime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON Red AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2",
+    "dimmed": "ON LLime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON LRed AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2"
+  },
+  "14": {
+    "source": "E128",
+    "normalized": "E128 I60"
+  },
+  "1": {
+    "source": "ON Blink fu500 fd650",
+    "normalized": "ON Blink"
+  },
+  "2": {
+    "source": "ON Blink fu500 fd650",
+    "normalized": "ON Blink"
+  },
+  "23": {
+    "source": "E103 Green / E111 Red",
+    "dimmed": "E103 CGreen/E111 CRed"
+  },
+  "24": {
+    "source": "E106 Powder_blue",
+    "dimmed": "E106 CPowder_blue"
+  },
+  "25": {
+    "source": "E107  Yellow / E110 Red / E114 Yellow",
+    "dimmed": "E107 C Yellow/E110 CRed/E114 CYellow"
+  },
+  "26": {
+    "source": "E105 Powder_blue",
+    "dimmed": "E105 CPowder_blue"
+  },
+  "27": {
+    "source": "E104 Green / E112 Red / E113 Red",
+    "dimmed": "E104 CGreen/E112 CRed/E113 CRed"
+  }
+}

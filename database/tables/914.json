@@ -1,0 +1,40 @@
+{
+  "id": 914,
+  "display": "Hollywood Heat",
+  "xml": "Hollywood Heat",
+  "rom": "hlywoodh",
+  "aliases": [
+    "beachbms"
+  ],
+  "rules": {
+    "1": "ON",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "S48",
+    "9": "S46",
+    "10": "W43|W53|W63 @t@/W44|W54|W64 @t@/E206",
+    "11": "S1/S2/S4/S5/W40|W50|W60 @dt@",
+    "12": "S6/S7/W41|W51|W61 @dt@/E204",
+    "14": "S8",
+    "17": "E201",
+    "18": "W76 60 Invert/E202",
+    "19": "S1 300/S2 300/S8 300",
+    "23": "W42 Cyan f200",
+    "24": "E201 Yellow/W52 Cyan f200",
+    "25": "W30 Cyan/W62 Cyan f200",
+    "26": "E202 Yellow",
+    "27": "E204 Orange",
+    "29": "ON",
+    "31": "S10 Pink",
+    "34": "W43|W53|W63 @t@",
+    "35": "S6/S7/W41|W51|W61 @dt@/E204",
+    "36": "S1/S2/S4/S5/W40|W50|W60 @dt@",
+    "38": "W44|W54|W64 @t@/E206",
+    "72": "S10 Pink",
+    "73": "ON Cyan",
+    "76": "W42 Cyan f200 @flshemulo@ L3/E201 Yellow @flshemuli@ L4/W52 Cyan f200 @flshemuli@ L5/W30 Cyan @flshemuc@ L6/W62 Cyan f200 @flshemuc@ L7/E202 Yellow @flshemuri@ L8/E204 Orange @flshemuro@ L9",
+    "82": "S1 @strblft@ 300 L0/S1 @strbrgt@ 300 L0/S2 @strblft@ 300 L1/S2 @strbrgt@ 300 L1/S8 @strblft@ 300 L2/S8 @strbrgt@ 300 L2",
+    "96": "S10 Pink AL0 AT0"
+  }
+}

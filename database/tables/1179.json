@@ -1,0 +1,31 @@
+{
+  "id": 1179,
+  "display": "Phase II",
+  "xml": "Phase II",
+  "rom": "PhaseII_1975",
+  "aliases": [],
+  "rules": {
+    "1": "E126 Blink fu500 fd650",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102/E122",
+    "14": "E125",
+    "23": "E124 Blue w200 f200/E112 Red f200/E111 Amber f200",
+    "24": "E124 Red w100 f200/E108 Orange f200/E113 Amber f200/E103 Red/E119 Orange",
+    "25": "E121 Red f300/E124 Orange f200/E109 Red f200/E104 Cyan",
+    "26": "E124 Red w100 f200/E110 Orange f200/E116 Amber f200/E105 Red/E120 Orange",
+    "27": "E124 Blue w200 f200/E115 Red f200/E114 Amber f200",
+    "28": "ON Red",
+    "29": "ON",
+    "31": "ON Cyan",
+    "69": "E129",
+    "70": "E130",
+    "71": "E131",
+    "72": "ON Cyan",
+    "76": "E124 Blue w200 f200 @flshemulo@ L1/E112 Red f200 @flshemulo@ L2/E111 Amber f200 @flshemulo@ L3/E124 Red w100 f200 @flshemuli@ L4/E108 Orange f200 @flshemuli@ L5/E113 Amber f200 @flshemuli@ L6/E103 Red @flshemuli@ L7/E121 Red f300 @flshemuc@ L8/E124 Orange f200 @flshemuc@ L9/E109 Red f200 @flshemuc@ L10/E104 Cyan @flshemuc@ L11/E124 Red w100 f200 @flshemuri@ L12/E110 Orange f200 @flshemuri@ L13/E116 Amber f200 @flshemuri@ L14/E105 Red @flshemuri@ L15/E124 Blue w200 f200 @flshemuro@ L16/E115 Red f200 @flshemuro@ L17/E114 Amber f200 @flshemuro@ L18",
+    "85": "ON Red AT0 AL0 AW100 AH100",
+    "96": "ON Cyan AL0 AT0"
+  }
+}

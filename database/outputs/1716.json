@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "85": {
+    "source": "ON Dark_green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LDark_green AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Dark_green L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250",
+    "dimmed": "ON LDark_green L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250"
+  }
+}

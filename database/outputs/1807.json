@@ -1,0 +1,10 @@
+{
+  "14": {
+    "source": "S2",
+    "normalized": "S2 I60"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  }
+}

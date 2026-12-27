@@ -1,0 +1,42 @@
+{
+  "87": {
+    "source": "Red AL0 AW34 FU200 FD150 SHPLeftRight L7/Yellow AL35 AW30 FU200 FD150 SHPSquare2 L7/Red AL65 AW35 FU200 FD150 SHPLeftRight L7",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "S9 Red AL0 AT0 AW100 AH15 L1",
+    "dimmed": "S9 LRed AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "S9 Red AL0 AT0 AW100 AH15 L1",
+    "dimmed": "S9 LRed AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "S9 Red @flshemulo@ L1/S10 Red @flshemuli@ L1/S10 Red @flshemuri@ L1/S9 Red @flshemuro@ L1",
+    "dimmed": "S9 LRed @flshemulo@ L1/S10 LRed @flshemuli@ L1/S10 LRed @flshemuri@ L1/S9 LRed @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "S9 Red",
+    "dimmed": "S9 CRed"
+  },
+  "24": {
+    "source": "S10 Red",
+    "dimmed": "S10 CRed"
+  },
+  "26": {
+    "source": "S10 Red",
+    "dimmed": "S10 CRed"
+  },
+  "27": {
+    "source": "S9 Red",
+    "dimmed": "S9 CRed"
+  }
+}

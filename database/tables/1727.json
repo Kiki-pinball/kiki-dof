@@ -1,0 +1,23 @@
+{
+  "id": 1727,
+  "display": "Slugfest (Williams 1991)",
+  "xml": "Slugfest (Williams 1991)",
+  "rom": "sf_l1",
+  "aliases": [],
+  "rules": {
+    "1": "L85 m550 Blink fu500 fd550",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E102 60",
+    "9": "E103 60",
+    "28": "L82 Green",
+    "29": "ON",
+    "32": "W61|W62|W63 800 I48/W61|W62|W63 800 W1500 I48/W61|W62|W63 3000 W3000 I48/(W44=1 and L35>0 and L35>L15 and L35>L25) 800 I48/(W44=1 and L35>0 and L35>L15 and L35>L25) 800 W1500 I48/(W44=1 and L35>0 and L35>L15 and L35>L25) 3000 W3000 I48",
+    "36": "W61 60",
+    "37": "W62 60",
+    "38": "W63 60",
+    "73": "L81 #0000CCFF",
+    "90": "L83 #CC0000FF"
+  }
+}

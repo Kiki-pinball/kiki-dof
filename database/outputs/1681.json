@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "S7",
+    "normalized": "S7 I60"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "w17|w18|w19|w20|w21|w22 green",
+    "dimmed": "w17|w18|w19|w20|w21|w22 Cgreen"
+  },
+  "24": {
+    "source": "w10 red",
+    "dimmed": "w10 Cred"
+  },
+  "25": {
+    "source": "w12 red",
+    "dimmed": "w12 Cred"
+  },
+  "26": {
+    "source": "w11 red",
+    "dimmed": "w11 Cred"
+  },
+  "27": {
+    "source": "w13|w14|w15|w16 orange",
+    "dimmed": "w13|w14|w15|w16 Corange"
+  }
+}

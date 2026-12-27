@@ -1,0 +1,13 @@
+{
+  "id": 1421,
+  "display": "Kong",
+  "xml": "Kong",
+  "rom": "fx_kong",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

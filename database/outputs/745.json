@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E138",
+    "normalized": "E138 I60"
+  },
+  "1": {
+    "source": "E137 Blink fu500 fd600",
+    "normalized": "E137 Blink"
+  },
+  "76": {
+    "source": "E119 yellow f200 @flshemulo@ L1/E124 green f200 @flshemulo@ L2/E104 purple @flshemulo@ L3/E136 yellow w400 f200 @flshemulo@ L4/E125 purple f200 @flshemuli@ L5/E136 red w200 f200 @flshemuli@ L6/E121 white f200 @flshemuc@ L7/E134 white fd800 @flshemuc@ L8/E122 purple f200 @flshemuc@ L9/E136 white f200 @flshemuc@ L10/E108 white @flshemuri@ L11/E120 green f200 @flshemuri@ L12/E127 green f200 @flshemuri@ L13/E136 red w200 f200 @flshemuri@ L14/E106 purple @flshemuro@ L15/E123 green f200 @flshemuro@ L16/E126 purple f200 @flshemuro@ L17/E136 yellow w400 f200 @flshemuro@ L18",
+    "dimmed": "E119 Lyellow f200 @flshemulo@ L1/E124 Lgreen f200 @flshemulo@ L2/E104 Lpurple @flshemulo@ L3/E136 Lyellow w400 f200 @flshemulo@ L4/E125 Lpurple f200 @flshemuli@ L5/E136 Lred w200 f200 @flshemuli@ L6/E121 Lwhite f200 @flshemuc@ L7/E134 Lwhite fd800 @flshemuc@ L8/E122 Lpurple f200 @flshemuc@ L9/E136 Lwhite f200 @flshemuc@ L10/E108 Lwhite @flshemuri@ L11/E120 Lgreen f200 @flshemuri@ L12/E127 Lgreen f200 @flshemuri@ L13/E136 Lred w200 f200 @flshemuri@ L14/E106 Lpurple @flshemuro@ L15/E123 Lgreen f200 @flshemuro@ L16/E126 Lpurple f200 @flshemuro@ L17/E136 Lyellow w400 f200 @flshemuro@ L18"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "E119 yellow f200/E124 green f200/E104 purple/E136 yellow w400 f200",
+    "dimmed": "E119 Cyellow f200/E124 Cgreen f200/E104 Cpurple/E136 Cyellow w400 f200"
+  },
+  "24": {
+    "source": "E125 purple f200/E136 red w200 f200",
+    "dimmed": "E125 Cpurple f200/E136 Cred w200 f200"
+  },
+  "25": {
+    "source": "E121 white f200/E134 white fd800/E122 purple f200/E136 white f200",
+    "dimmed": "E121 Cwhite f200/E134 Cwhite fd800/E122 Cpurple f200/E136 Cwhite f200"
+  },
+  "26": {
+    "source": "E108 white/E120 green f200/E127 green f200/E136 red w200 f200",
+    "dimmed": "E108 Cwhite/E120 Cgreen f200/E127 Cgreen f200/E136 Cred w200 f200"
+  },
+  "27": {
+    "source": "E106 purple/E123 green f200/E126 purple f200/E136 yellow w400 f200",
+    "dimmed": "E106 Cpurple/E123 Cgreen f200/E126 Cpurple f200/E136 Cyellow w400 f200"
+  }
+}

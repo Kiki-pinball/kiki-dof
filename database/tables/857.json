@@ -1,0 +1,13 @@
+{
+  "id": 857,
+  "display": "FP: Lunch Takeout",
+  "xml": "FP: Lunch Takeout",
+  "rom": "fp_lunto",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

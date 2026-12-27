@@ -1,0 +1,50 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "E125 Blink f500 fd550",
+    "normalized": "E125 Blink"
+  },
+  "74": {
+    "source": "E103|E104|E120|E123 Red AT0 AL0 AW100 AH100 FD100 blink 500/ E114|E110|E113 Yellow AT0 AL0 AW100 AH100  blink 500/ E108|E107|E116|E109|E111 White AL0 AT0 AW100 AH100 blink 500",
+    "dimmed": "E103|E104|E120|E123 LRed AT0 AL0 AW100 AH100 FD100 blink 500/E114|E110|E113 LYellow AT0 AL0 AW100 AH100  blink 500/E108|E107|E116|E109|E111 LWhite AL0 AT0 AW100 AH100 blink 500"
+  },
+  "76": {
+    "source": "E105 Red @flshemulo@ L4/E112 White @flshemulo@ L5/E131 White 1000 20 @flshemulo@ L6/E132 White 1500 30 @flshemulo@ L7/E128 Yellow 1000 20 @flshemuli@ L8/E133 White 1500 30 @flshemuli@ L9/E138 Red @flshemuli@ L10/E124 Red @flshemuc@ L11/E130 Red 1500 30 @flshemuc@ L12/E134 Yellow 1500 30 @flshemuc@ L13/E139 Red @flshemuc@ L14/E136 Red 500 10 @flshemuri@ L15/E136 Red 1500 30 @flshemuri@ L16/E140 Red @flshemuri@ L17/E106 Blue @flshemuro@ L18/E131 White 1000 20 @flshemuro@ L19/E135 Blue 1500 30 @flshemuro@ L20",
+    "dimmed": "E105 LRed @flshemulo@ L4/E112 LWhite @flshemulo@ L5/E131 LWhite 1000 20 @flshemulo@ L6/E132 LWhite 1500 30 @flshemulo@ L7/E128 LYellow 1000 20 @flshemuli@ L8/E133 LWhite 1500 30 @flshemuli@ L9/E138 LRed @flshemuli@ L10/E124 LRed @flshemuc@ L11/E130 LRed 1500 30 @flshemuc@ L12/E134 LYellow 1500 30 @flshemuc@ L13/E139 LRed @flshemuc@ L14/E136 LRed 500 10 @flshemuri@ L15/E136 LRed 1500 30 @flshemuri@ L16/E140 LRed @flshemuri@ L17/E106 LBlue @flshemuro@ L18/E131 LWhite 1000 20 @flshemuro@ L19/E135 LBlue 1500 30 @flshemuro@ L20"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E118 Red AL0 AT0",
+    "dimmed": "E118 LRed AL0 AT0"
+  },
+  "107": {
+    "source": "E200 Red AT0 AL0 AW100 AH100 blink 500/E201 Red AT0 AL0 AW100 AH100 blink 500",
+    "dimmed": "E200 LRed AT0 AL0 AW100 AH100 blink 500/E201 LRed AT0 AL0 AW100 AH100 blink 500"
+  },
+  "23": {
+    "source": "E105 Red/E112 White/E131 White 1000 20/E132 White 1500 30",
+    "dimmed": "E105 CRed/E112 CWhite/E131 CWhite 1000 20/E132 CWhite 1500 30"
+  },
+  "24": {
+    "source": "E128 Yellow 1000 20/E133 White 1500 30/E138 Red",
+    "dimmed": "E128 CYellow 1000 20/E133 CWhite 1500 30/E138 CRed"
+  },
+  "25": {
+    "source": "E124 Red/E130 Red 1500 30/E134 Yellow 1500 30/E139 Red",
+    "dimmed": "E124 CRed/E130 CRed 1500 30/E134 CYellow 1500 30/E139 CRed"
+  },
+  "26": {
+    "source": "E136 Red 500 10/E136 Red 1500 30/E140 Red",
+    "dimmed": "E136 CRed 500 10/E136 CRed 1500 30/E140 CRed"
+  },
+  "27": {
+    "source": "E106 Blue/E131 White 1000 20/E135 Blue 1500 30",
+    "dimmed": "E106 CBlue/E131 CWhite 1000 20/E135 CBlue 1500 30"
+  }
+}

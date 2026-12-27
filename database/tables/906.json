@@ -1,0 +1,13 @@
+{
+  "id": 906,
+  "display": "FP: World Cup Soccer",
+  "xml": "FP: World Cup Soccer",
+  "rom": "fp_wcs",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Brown AL0 AW19 FU200 FD150 SHPDiamondBoxPulse L11/Light_steel_blue AL20 AW19 FU200 FD150 SHPRoundAndRound L11/Brown AL40 AW19 FU200 FD150 SHPDiamondBoxPulse L11/Light_steel_blue AL60 AW19 FU200 FD150 SHPRoundAndRound L11/Brown AL80 AW19 FU200 FD150 SHPDiamondBoxPulse L11",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "W39 Yellow AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W39 LYellow AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "W40 Yellow AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W40 LYellow AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W39 Yellow @flshemulo@ L1/W17 Red @flshemuli@ L1/W5 White @flshemuri@ L1/W25 Red @flshemuri@ L2/W40 Yellow @flshemuro@ L1",
+    "dimmed": "W39 LYellow @flshemulo@ L1/W17 LRed @flshemuli@ L1/W5 LWhite @flshemuri@ L1/W25 LRed @flshemuri@ L2/W40 LYellow @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Brown AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBrown AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Light_steel_blue AL0 AT0",
+    "dimmed": "ON LLight_steel_blue AL0 AT0"
+  },
+  "23": {
+    "source": "W39 Yellow",
+    "dimmed": "W39 CYellow"
+  },
+  "24": {
+    "source": "W17 Red",
+    "dimmed": "W17 CRed"
+  },
+  "26": {
+    "source": "W5 White/W25 Red",
+    "dimmed": "W5 CWhite/W25 CRed"
+  },
+  "27": {
+    "source": "W40 Yellow",
+    "dimmed": "W40 CYellow"
+  }
+}

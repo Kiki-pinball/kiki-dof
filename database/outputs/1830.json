@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E108",
+    "normalized": "E108 I60"
+  },
+  "76": {
+    "source": " @flshemulo@ L1/ @flshemuli@ L2/ @flshemuc@ L3/ @flshemuri@ L4/ @flshemuro@ L5",
+    "dimmed": "@flshemulo@ LL1/@flshemuli@ LL2/@flshemuc@ LL3/@flshemuri@ LL4/@flshemuro@ LL5"
+  },
+  "82": {
+    "source": "E109 L0/E109 L0",
+    "dimmed": "E109 SL0/E109 SL0"
+  }
+}

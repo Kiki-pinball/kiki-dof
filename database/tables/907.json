@@ -1,0 +1,13 @@
+{
+  "id": 907,
+  "display": "FP: X-Files",
+  "xml": "FP: X-Files",
+  "rom": "fp_xfiles",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

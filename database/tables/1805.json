@@ -1,0 +1,27 @@
+{
+  "id": 1805,
+  "display": "Hollywood (Chicago Coin 1976)",
+  "xml": "Hollywood (Chicago Coin 1976)",
+  "rom": "Hollywood",
+  "aliases": [],
+  "rules": {
+    "1": "E200 blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102/E112",
+    "11": "E105",
+    "12": "E107",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Dark_red",
+    "29": "ON",
+    "33": "E107",
+    "36": "E105",
+    "69": "E131",
+    "70": "E132",
+    "85": "ON Dark_red AT0 AL0 AW100 AH100"
+  }
+}

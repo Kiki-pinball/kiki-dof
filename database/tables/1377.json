@@ -1,0 +1,13 @@
+{
+  "id": 1377,
+  "display": "Killers Hall of Fame",
+  "xml": "Killers Hall of Fame",
+  "rom": "killershof",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1438,
+  "display": "Gloomhaven",
+  "xml": "Gloomhaven",
+  "rom": "fx_gloomhaven",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

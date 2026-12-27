@@ -1,0 +1,13 @@
+{
+  "id": 1429,
+  "display": "Williams Star Trek The Next Generation",
+  "xml": "Williams Star Trek The Next Generation",
+  "rom": "fx_wms_nextgen",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

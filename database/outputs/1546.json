@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "E140 blink fu600 fd500",
+    "normalized": "E140 blink"
+  },
+  "20": {
+    "source": "E103 Lime f150/E120 Red/E108 Cyan f250/E105 White w200 f200/E107 Red w200 f200/E110 Teal w200 f200/E109 Yellow f200/E106 Blue f200",
+    "dimmed": "E103 CLime f150/E120 CRed/E108 CCyan f250/E105 CWhite w200 f200/E107 CRed w200 f200/E110 CTeal w200 f200/E109 CYellow f200/E106 CBlue f200"
+  },
+  "21": {
+    "source": "E103 Lime f150/E104 Lime f150/ E120 Red w50/E108 Yellow w200 f250/E105 White f200/E107 Red f200/E110 Teal f200/E109 Yellow w200 f200/E106 Blue f200",
+    "dimmed": "E103 CLime f150/E104 CLime f150/E120 CRed w50/E108 CYellow w200 f250/E105 CWhite f200/E107 CRed f200/E110 CTeal f200/E109 CYellow w200 f200/E106 CBlue f200"
+  },
+  "22": {
+    "source": "E104 Lime f150 /E120 Red w100/E108 Green w400 f250/E105 White w200 f200/E107 Red w200 f200/E110 Teal w200 f200/E109 Yellow f200/E106 Blue f200",
+    "dimmed": "E104 CLime f150/E120 CRed w100/E108 CGreen w400 f250/E105 CWhite w200 f200/E107 CRed w200 f200/E110 CTeal w200 f200/E109 CYellow f200/E106 CBlue f200"
+  },
+  "23": {
+    "source": "E103 Cyan f150/E120 Red/E108 Cyan f250/E105 White w400 f200/E107 Red w400 f200/E110 Teal w400 f200/E109 Yellow f200",
+    "dimmed": "E103 CCyan f150/E120 CRed/E108 CCyan f250/E105 CWhite w400 f200/E107 CRed w400 f200/E110 CTeal w400 f200/E109 CYellow f200"
+  },
+  "24": {
+    "source": "E103 Lime  f150/E120 Red w50/E108 Red w100 f250/E105 White w200 f200/E107 Red w200 f200/E110 Teal w200 f200/E109 Yellow w200 f200/E106 Blue f200",
+    "dimmed": "E103 CLime  f150/E120 CRed w50/E108 CRed w100 f250/E105 CWhite w200 f200/E107 CRed w200 f200/E110 CTeal w200 f200/E109 CYellow w200 f200/E106 CBlue f200"
+  },
+  "25": {
+    "source": "E120 Red w100/E108 Yellow w200 f250/E105 White f200/E107 Red f200/E110 Teal f200/E109 Yellow w400 f200/E106 Blue f200",
+    "dimmed": "E120 CRed w100/E108 CYellow w200 f250/E105 CWhite f200/E107 CRed f200/E110 CTeal f200/E109 CYellow w400 f200/E106 CBlue f200"
+  },
+  "26": {
+    "source": "E104 Lime f150 /E120 Red w150/E108 Green w300 f250/E105 White w200 f200/E107 Red w200 f200/E110 Teal w200 f200/E109 Yellow w200 f200/E106 Blue f200",
+    "dimmed": "E104 CLime f150/E120 CRed w150/E108 CGreen w300 f250/E105 CWhite w200 f200/E107 CRed w200 f200/E110 CTeal w200 f200/E109 CYellow w200 f200/E106 CBlue f200"
+  },
+  "27": {
+    "source": "E104 Cyan f150 /E120 Red w200/E108 Lime w400 f250/E105 White w400 f200/E107 Red w400 f200/E110 Teal w400 f200/E109 Yellow f200",
+    "dimmed": "E104 CCyan f150/E120 CRed w200/E108 CLime w400 f250/E105 CWhite w400 f200/E107 CRed w400 f200/E110 CTeal w400 f200/E109 CYellow f200"
+  }
+}

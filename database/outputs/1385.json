@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E428",
+    "normalized": "E428 I60"
+  },
+  "1": {
+    "source": "E427 Blink fu500 fd600",
+    "normalized": "E427 Blink"
+  },
+  "20": {
+    "source": "E405 Blue/ E406 White/E410 RedE411Blue",
+    "dimmed": "E405 CBlue/E406 CWhite/E410 CRedE411Blue"
+  },
+  "21": {
+    "source": "E407 Red/E412 Green/ E413 Pink",
+    "dimmed": "E407 CRed/E412 CGreen/E413 CPink"
+  },
+  "22": {
+    "source": "E408 White/ E409 Blue/E414 White/E415 Orange",
+    "dimmed": "E408 CWhite/E409 CBlue/E414 CWhite/E415 COrange"
+  },
+  "23": {
+    "source": "E405 Blue/ E410 Red/E411 Blue",
+    "dimmed": "E405 CBlue/E410 CRed/E411 CBlue"
+  },
+  "24": {
+    "source": "E406 White/E412 Green",
+    "dimmed": "E406 CWhite/E412 CGreen"
+  },
+  "25": {
+    "source": "E407 Red",
+    "dimmed": "E407 CRed"
+  },
+  "26": {
+    "source": "E408 White/E413 Pink",
+    "dimmed": "E408 CWhite/E413 CPink"
+  },
+  "27": {
+    "source": "E409 Blue/E414 White/E415 Orange",
+    "dimmed": "E409 CBlue/E414 CWhite/E415 COrange"
+  }
+}

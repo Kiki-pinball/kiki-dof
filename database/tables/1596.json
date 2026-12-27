@@ -1,0 +1,23 @@
+{
+  "id": 1596,
+  "display": "Galaxia (LTD 1975)",
+  "xml": "Galaxia (LTD 1975)",
+  "rom": "ltdgalaxia",
+  "aliases": [],
+  "rules": {
+    "1": "E123 blink fu600 fd500",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E120",
+    "14": "E122",
+    "25": "E124 red fu600 fd500",
+    "28": "ON Dodger_blue",
+    "29": "ON",
+    "31": "ON Firebrick",
+    "34": "E109",
+    "35": "E110",
+    "69": "E131",
+    "70": "E132",
+    "72": "ON Firebrick"
+  }
+}

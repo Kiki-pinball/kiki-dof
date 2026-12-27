@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "E110",
+    "normalized": "E110 I60"
+  },
+  "23": {
+    "source": "E103 Dark_orange/E204 Red Blink 400 f200/E205 Green f400",
+    "dimmed": "E103 CDark_orange/E204 CRed Blink 400 f200/E205 CGreen f400"
+  },
+  "24": {
+    "source": "E105 Deep_pink/E201 Red/E210 Gold/E207 Green f400",
+    "dimmed": "E105 CDeep_pink/E201 CRed/E210 CGold/E207 CGreen f400"
+  },
+  "25": {
+    "source": "E211 Red/E250 Green f200/E208 Green f400",
+    "dimmed": "E211 CRed/E250 CGreen f200/E208 CGreen f400"
+  },
+  "26": {
+    "source": "E106 Deep_pink/E212 Red/E210 Gold/E209 Green f400",
+    "dimmed": "E106 CDeep_pink/E212 CRed/E210 CGold/E209 CGreen f400"
+  },
+  "27": {
+    "source": "E104 Dark_orange/E204 Red Blink 400 f200/E206 Green f400",
+    "dimmed": "E104 CDark_orange/E204 CRed Blink 400 f200/E206 CGreen f400"
+  }
+}

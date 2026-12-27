@@ -1,0 +1,13 @@
+{
+  "id": 878,
+  "display": "FP: Star Wars - Battle for Hoth",
+  "xml": "FP: Star Wars - Battle for Hoth",
+  "rom": "fp_swbfh",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E138",
+    "normalized": "E138 I60"
+  },
+  "1": {
+    "source": "E137 Blink fu500 fd600",
+    "normalized": "E137 Blink"
+  },
+  "85": {
+    "source": "ON Orange AT0 AL0 AW100 AH100",
+    "dimmed": "ON LOrange AT0 AL0 AW100 AH100"
+  }
+}

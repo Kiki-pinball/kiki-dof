@@ -1,0 +1,21 @@
+{
+  "id": 1164,
+  "display": "Nudgy",
+  "xml": "Nudgy",
+  "rom": "nudgy_1947",
+  "aliases": [],
+  "rules": {
+    "1": "E127 Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "10": "E104",
+    "14": "E128",
+    "28": "On Silver",
+    "29": "ON",
+    "31": "ON Orange",
+    "34": "E104",
+    "69": "E141",
+    "72": "ON Orange"
+  }
+}

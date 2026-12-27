@@ -1,0 +1,29 @@
+{
+  "id": 1496,
+  "display": "Jalisco",
+  "xml": "Jalisco",
+  "rom": "jalisco",
+  "aliases": [],
+  "rules": {
+    "1": "E200 Blink f500 fd550",
+    "8": "E101",
+    "9": "E102",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "19": "E230",
+    "33": "E109|E111",
+    "34": "E108|E112",
+    "36": "E105",
+    "37": "E106|E110",
+    "38": "E107",
+    "69": "E301",
+    "70": "E302",
+    "80": "E103 Orange_red 50 AH100 ADU AS300/E110 White 60 AW100 AH100 ADD AS300/E108 Yellow 40 AT40 AL0 AH10 AW100 AS400 ADU L25/E108 Yellow 40 AT50 AL0 AH10 AW100 AS400 ADD L25/",
+    "81": "E104 Orange_red 50 AH100 ADU AS300/E110 White 60 AW100 AH100 ADD AS300/E109 Yellow 40 AT40 AL0 AH10 AW100 AS400 ADU L25/E109 Yellow 40 AT50 AL0 AH10 AW100 AS400 ADD L25/",
+    "83": "E207|E209 Gold @flshemuli@ L1/E208|E210 Midnight_blue @flshemuc@ L1/E209|E211|E231 Orange_red @flshemuri@ L1/E124 Orange AL0 AW19 FU200 FD150 SHPFillTopBottom L1/E124 Midnight_blue AL20 AW19 FU200 FD150 SHPArrowRight L1/E124 Orange AL40 AW19 FU200 FD150 SHPFillTopBottom L1/E124 Midnight_blue AL60 AW19 FU200 FD150 SHPArrowRight L1/E124 Orange AL80 AW19 FU200 FD150 SHPFillTopBottom L1/E203 Midnight_blue @flshemulo@ L1/E204 Midnight_blue @flshemuro@ L1/E110 White AL42 AW16 AT0 AH100 SHPCircle3 L2/E110 White 40 AT0 AL0 AH100 AW50 AS800 ADL L25/E110 White 40 AT0 AL50 AH100 AW50 AS800 ADR L25/",
+    "85": "ON Gold AT0 AL0 AW100 AH100 L0",
+    "86": "ON Gold AT0 AL0 AW100 AH100 L0",
+    "96": "ON Gold AL0 AT0"
+  }
+}

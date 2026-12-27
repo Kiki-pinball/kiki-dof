@@ -1,0 +1,70 @@
+{
+  "87": {
+    "source": "Salmon AL0 AW19 FU200 FD150 SHPFillTopBottom L7/Medium_sea_green AL20 AW19 FU200 FD150 SHPArrowLeft L7/Salmon AL40 AW19 FU200 FD150 SHPFillTopBottom L7/Medium_sea_green AL60 AW19 FU200 FD150 SHPArrowLeft L7/Salmon AL80 AW19 FU200 FD150 SHPFillTopBottom L7",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S15",
+    "normalized": "S15 I60"
+  },
+  "2": {
+    "source": "W1 Blink fu500 fd600",
+    "normalized": "W1 Blink"
+  },
+  "74": {
+    "source": "S3 Yellow AL0 AT0 AW100 AH15 L1/S5 Green AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S3 LYellow AL0 AT0 AW100 AH15 L1/S5 LGreen AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S4 Green AL0 AT0 AW100 AH15 L1/W13 Red f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S4 LGreen AL0 AT0 AW100 AH15 L1/W13 LRed f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "S3 Yellow @flshemulo@ L1/S5 Green @flshemulo@ L2/S1 Red @flshemuli@ L1/S1 Red @flshemuc@ L1/S2 Red @flshemuc@ L2/W8 Firebrick 60 fd800 @flshemuc@ L3/S2 Red @flshemuri@ L1/S4 Green @flshemuro@ L1/W13 Red f200 @flshemuro@ L2",
+    "dimmed": "S3 LYellow @flshemulo@ L1/S5 LGreen @flshemulo@ L2/S1 LRed @flshemuli@ L1/S1 LRed @flshemuc@ L1/S2 LRed @flshemuc@ L2/W8 LFirebrick 60 fd800 @flshemuc@ L3/S2 LRed @flshemuri@ L1/S4 LGreen @flshemuro@ L1/W13 LRed f200 @flshemuro@ L2"
+  },
+  "80": {
+    "source": "W8 Firebrick AT80 AH20 AL0 AW100 700 5/W8 Firebrick AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W8 LFirebrick AT80 AH20 AL0 AW100 700 5/W8 LFirebrick AT80 AH20 AL0 AW100 700 5"
+  },
+  "81": {
+    "source": "W1 Medium_sea_green L0 APCSalmon AL0 AW100 AT85 AH15/W8 Firebrick AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W1 LMedium_sea_green L0 APCSalmon AL0 AW100 AT85 AH15/W8 LFirebrick AT80 AH20 AL0 AW100 700 5"
+  },
+  "85": {
+    "source": "ON Salmon AT0 AL0 AW100 AH100",
+    "dimmed": "ON LSalmon AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S20 Medium_sea_green AL0 AT0 Invert",
+    "dimmed": "S20 LMedium_sea_green AL0 AT0 Invert"
+  },
+  "116": {
+    "source": "W8 Firebrick AT80 AH20 AL0 AW100 700 5/W8 Firebrick AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W8 LFirebrick AT80 AH20 AL0 AW100 700 5/W8 LFirebrick AT80 AH20 AL0 AW100 700 5"
+  },
+  "117": {
+    "source": "W1 Medium_sea_green L0 APCSalmon AL0 AW100 AT85 AH15/W8 Firebrick AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W1 LMedium_sea_green L0 APCSalmon AL0 AW100 AT85 AH15/W8 LFirebrick AT80 AH20 AL0 AW100 700 5"
+  },
+  "23": {
+    "source": "S3 Yellow/S5 Green/L77 Green/L91 Red",
+    "dimmed": "S3 CYellow/S5 CGreen/L77 CGreen/L91 CRed"
+  },
+  "24": {
+    "source": "S1 Red/L28 Brown",
+    "dimmed": "S1 CRed/L28 CBrown"
+  },
+  "25": {
+    "source": "S1 Red/S2 Red/W8 Firebrick 60 fd800/L12 Brown",
+    "dimmed": "S1 CRed/S2 CRed/W8 CFirebrick 60 fd800/L12 CBrown"
+  },
+  "26": {
+    "source": "S2 Red/L44 Brown/L61 Red",
+    "dimmed": "S2 CRed/L44 CBrown/L61 CRed"
+  },
+  "27": {
+    "source": "S4 Green/W13 Red f200/L29 White/L76 Brown",
+    "dimmed": "S4 CGreen/W13 CRed f200/L29 CWhite/L76 CBrown"
+  }
+}

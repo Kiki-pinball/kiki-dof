@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "24": {
+    "source": "E110 cyan",
+    "dimmed": "E110 Ccyan"
+  },
+  "26": {
+    "source": "E109 red",
+    "dimmed": "E109 Cred"
+  }
+}

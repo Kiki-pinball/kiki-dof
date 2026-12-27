@@ -1,0 +1,13 @@
+{
+  "id": 880,
+  "display": "FP: Star Wars - Empire Edition",
+  "xml": "FP: Star Wars - Empire Edition",
+  "rom": "fp_swemp",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

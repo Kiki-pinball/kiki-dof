@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Orange AL0 AW19 FU200 FD150 SHPFillBottomTop L11/Steel_blue AL20 AW19 FU200 FD150 SHPArrowRight L11/Orange AL40 AW19 FU200 FD150 SHPFillBottomTop L11/Steel_blue AL60 AW19 FU200 FD150 SHPArrowRight L11/Orange AL80 AW19 FU200 FD150 SHPFillBottomTop L11",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "W4 Yellow f200 AL0 AT0 AW100 AH15 L1/W13 Red AL0 AT0 AW100 AH15 L2/W23 Purple AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W4 LYellow f200 AL0 AT0 AW100 AH15 L1/W13 LRed AL0 AT0 AW100 AH15 L2/W23 LPurple AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W33 Green AL0 AT0 AW100 AH15 L1/W34 Yellow f200 AL0 AT0 AW100 AH15 L2/W42 Green f200 AL0 AT0 AW100 AH15 L3/W64 Orange f200 AL0 AT0 AW100 AH15 L4",
+    "dimmed": "W33 LGreen AL0 AT0 AW100 AH15 L1/W34 LYellow f200 AL0 AT0 AW100 AH15 L2/W42 LGreen f200 AL0 AT0 AW100 AH15 L3/W64 LOrange f200 AL0 AT0 AW100 AH15 L4"
+  },
+  "76": {
+    "source": "W4 Yellow f200 @flshemulo@ L1/W13 Red @flshemulo@ L2/W23 Purple @flshemulo@ L3/W14 Yellow f200 @flshemuli@ L1/W22 Green f200 @flshemuc@ L1/W44 Orange f200 @flshemuc@ L2/W73 White @flshemuc@ L3/W24 Yellow f200 @flshemuri@ L1/W32 Green f200 @flshemuri@ L2/W54 Orange f200 @flshemuri@ L3/W33 Green @flshemuro@ L1/W34 Yellow f200 @flshemuro@ L2/W42 Green f200 @flshemuro@ L3/W64 Orange f200 @flshemuro@ L4",
+    "dimmed": "W4 LYellow f200 @flshemulo@ L1/W13 LRed @flshemulo@ L2/W23 LPurple @flshemulo@ L3/W14 LYellow f200 @flshemuli@ L1/W22 LGreen f200 @flshemuc@ L1/W44 LOrange f200 @flshemuc@ L2/W73 LWhite @flshemuc@ L3/W24 LYellow f200 @flshemuri@ L1/W32 LGreen f200 @flshemuri@ L2/W54 LOrange f200 @flshemuri@ L3/W33 LGreen @flshemuro@ L1/W34 LYellow f200 @flshemuro@ L2/W42 LGreen f200 @flshemuro@ L3/W64 LOrange f200 @flshemuro@ L4"
+  },
+  "85": {
+    "source": "ON Orange AT0 AL0 AW100 AH100",
+    "dimmed": "ON LOrange AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 Steel_blue AL0 AT0",
+    "dimmed": "S18 LSteel_blue AL0 AT0"
+  },
+  "23": {
+    "source": "W4 Yellow f200/W13 Red/W23 Purple",
+    "dimmed": "W4 CYellow f200/W13 CRed/W23 CPurple"
+  },
+  "24": {
+    "source": "W14 Yellow f200",
+    "dimmed": "W14 CYellow f200"
+  },
+  "25": {
+    "source": "W22 Green f200/W44 Orange f200/W73 White",
+    "dimmed": "W22 CGreen f200/W44 COrange f200/W73 CWhite"
+  },
+  "26": {
+    "source": "W24 Yellow f200/W32 Green f200/W54 Orange f200",
+    "dimmed": "W24 CYellow f200/W32 CGreen f200/W54 COrange f200"
+  },
+  "27": {
+    "source": "W33 Green/W34 Yellow f200/W42 Green f200/W64 Orange f200",
+    "dimmed": "W33 CGreen/W34 CYellow f200/W42 CGreen f200/W64 COrange f200"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 860,
+  "display": "FP: Metal Slug",
+  "xml": "FP: Metal Slug",
+  "rom": "fp_metalslug",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

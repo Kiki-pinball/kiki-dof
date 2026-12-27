@@ -1,0 +1,17 @@
+{
+  "id": 1439,
+  "display": "A Charlie Brown Christmas",
+  "xml": "A Charlie Brown Christmas",
+  "rom": "fx_charliebrown",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON",
+    "69": "E116",
+    "70": "E115",
+    "71": "E114",
+    "77": "E111"
+  }
+}

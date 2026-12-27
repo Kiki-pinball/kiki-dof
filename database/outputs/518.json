@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPVLinePulse L8/Blue AL20 AW19 FU200 FD150 SHPFillLeftRight L8/Red AL40 AW19 FU200 FD150 SHPVLinePulse L8/Blue AL60 AW19 FU200 FD150 SHPFillLeftRight L8/Red AL80 AW19 FU200 FD150 SHPVLinePulse L8",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S5",
+    "normalized": "S5 I60"
+  },
+  "74": {
+    "source": "S14 Magenta AL0 AT0 AW100 AH15 L1/W4 Red f200 AL0 AT0 AW100 AH15 L2/W14 Blue AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S14 LMagenta AL0 AT0 AW100 AH15 L1/W4 LRed f200 AL0 AT0 AW100 AH15 L2/W14 LBlue AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S15 Magenta AL0 AT0 AW100 AH15 L1/W12 Red f200 AL0 AT0 AW100 AH15 L2/W15 Blue AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S15 LMagenta AL0 AT0 AW100 AH15 L1/W12 LRed f200 AL0 AT0 AW100 AH15 L2/W15 LBlue AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S14 Magenta @flshemulo@ L1/W4 Red f200 @flshemulo@ L2/W14 Blue @flshemulo@ L3/S13 Yellow @flshemuli@ L1/W5 Yellow f200 @flshemuli@ L2/S11 Yellow @flshemuri@ L1/W13 Yellow f200 @flshemuri@ L2/S15 Magenta @flshemuro@ L1/W12 Red f200 @flshemuro@ L2/W15 Blue @flshemuro@ L3",
+    "dimmed": "S14 LMagenta @flshemulo@ L1/W4 LRed f200 @flshemulo@ L2/W14 LBlue @flshemulo@ L3/S13 LYellow @flshemuli@ L1/W5 LYellow f200 @flshemuli@ L2/S11 LYellow @flshemuri@ L1/W13 LYellow f200 @flshemuri@ L2/S15 LMagenta @flshemuro@ L1/W12 LRed f200 @flshemuro@ L2/W15 LBlue @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "S14 Magenta/W4 Red f200/W14 Blue",
+    "dimmed": "S14 CMagenta/W4 CRed f200/W14 CBlue"
+  },
+  "24": {
+    "source": "S13 Yellow/W5 Yellow f200",
+    "dimmed": "S13 CYellow/W5 CYellow f200"
+  },
+  "26": {
+    "source": "S11 Yellow/W13 Yellow f200",
+    "dimmed": "S11 CYellow/W13 CYellow f200"
+  },
+  "27": {
+    "source": "S15 Magenta/W12 Red f200/W15 Blue",
+    "dimmed": "S15 CMagenta/W12 CRed f200/W15 CBlue"
+  }
+}

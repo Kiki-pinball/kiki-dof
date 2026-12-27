@@ -1,0 +1,62 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd600",
+    "normalized": "E200 Blink"
+  },
+  "74": {
+    "source": "E204 Navy AT0 AL20 AW10 AH100",
+    "dimmed": "E204 LNavy AT0 AL20 AW10 AH100"
+  },
+  "75": {
+    "source": "E206 Navy AT0 AL20 AW10 AH100",
+    "dimmed": "E206 LNavy AT0 AL20 AW10 AH100"
+  },
+  "76": {
+    "source": "E203 Navy @flshemulo@ L1/E209 Green @flshemulo@ L2/E214 Dark_orange @flshemulo@ L3/E220 Navy f400 @flshemulo@ L4/E240 Dark_orange w600 f200 @flshemulo@ L5/E250 Dark_orange w300 f200 @flshemulo@ L6/E207 Green @flshemuli@ L7/E213 Firebrick w150 f200 @flshemuli@ L8/E215 Dark_orange @flshemuli@ L9/E219 Dark_orange @flshemuli@ L10/E222 Navy f200 @flshemuli@ L11/E224 Red f200 @flshemuli@ L12/E227 Dark_orange w150 f200 @flshemuli@ L13/E240 Firebrick w450 f200 @flshemuli@ L14/E250 Dark_orange w150 f200 @flshemuli@ L15/E210 Dark_orange @flshemuc@ L16/E212 Firebrick @flshemuc@ L17/E225 Red f200 @flshemuc@ L18/E227 Navy f200 @flshemuc@ L19/E240 Dark_red w300 f200 @flshemuc@ L20/E250 Navy f200 @flshemuc@ L21/E208 Green @flshemuri@ L22/E213 Firebrick w150 f200 @flshemuri@ L23/E217 Dark_orange @flshemuri@ L24/E219 Dark_orange @flshemuri@ L25/E223 Navy f200 @flshemuri@ L26/E226 Red f200 @flshemuri@ L27/E227 Dark_orange w150 f200 @flshemuri@ L28/E240 Navy w150 f200 @flshemuri@ L29/E250 Dark_orange w150 f200 @flshemuri@ L30/E205 Navy @flshemuro@ L31/E211 Green @flshemuro@ L32/E216 Dark_orange @flshemuro@ L33/E218 Dark_orange f200 @flshemuro@ L34/E221 Navy f400 @flshemuro@ L35/E240 Blue f200 @flshemuro@ L36/E250 Dark_orange w300 f200 @flshemuro@ L37/E228 Firebrick f200 @flshemuro@ L38",
+    "dimmed": "E203 LNavy @flshemulo@ L1/E209 LGreen @flshemulo@ L2/E214 LDark_orange @flshemulo@ L3/E220 LNavy f400 @flshemulo@ L4/E240 LDark_orange w600 f200 @flshemulo@ L5/E250 LDark_orange w300 f200 @flshemulo@ L6/E207 LGreen @flshemuli@ L7/E213 LFirebrick w150 f200 @flshemuli@ L8/E215 LDark_orange @flshemuli@ L9/E219 LDark_orange @flshemuli@ L10/E222 LNavy f200 @flshemuli@ L11/E224 LRed f200 @flshemuli@ L12/E227 LDark_orange w150 f200 @flshemuli@ L13/E240 LFirebrick w450 f200 @flshemuli@ L14/E250 LDark_orange w150 f200 @flshemuli@ L15/E210 LDark_orange @flshemuc@ L16/E212 LFirebrick @flshemuc@ L17/E225 LRed f200 @flshemuc@ L18/E227 LNavy f200 @flshemuc@ L19/E240 LDark_red w300 f200 @flshemuc@ L20/E250 LNavy f200 @flshemuc@ L21/E208 LGreen @flshemuri@ L22/E213 LFirebrick w150 f200 @flshemuri@ L23/E217 LDark_orange @flshemuri@ L24/E219 LDark_orange @flshemuri@ L25/E223 LNavy f200 @flshemuri@ L26/E226 LRed f200 @flshemuri@ L27/E227 LDark_orange w150 f200 @flshemuri@ L28/E240 LNavy w150 f200 @flshemuri@ L29/E250 LDark_orange w150 f200 @flshemuri@ L30/E205 LNavy @flshemuro@ L31/E211 LGreen @flshemuro@ L32/E216 LDark_orange @flshemuro@ L33/E218 LDark_orange f200 @flshemuro@ L34/E221 LNavy f400 @flshemuro@ L35/E240 LBlue f200 @flshemuro@ L36/E250 LDark_orange w300 f200 @flshemuro@ L37/E228 LFirebrick f200 @flshemuro@ L38"
+  },
+  "85": {
+    "source": "ON Firebrick AT0 AL0 AW100 AH100",
+    "dimmed": "ON LFirebrick AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E201 Firebrick AL0 AT0 AW100 AH100/E202 White AL0 AT0 AW100 AH100",
+    "dimmed": "E201 LFirebrick AL0 AT0 AW100 AH100/E202 LWhite AL0 AT0 AW100 AH100"
+  },
+  "20": {
+    "source": "E203 Navy/E207 Green/E209 Green/E213 Firebrick w150 f200/E214 Dark_orange/E219 Dark_orange/E220 Navy f400/E222 Navy f200/E224 Red f200/E227 Dark_orange w150 f200/E240 Dark_red w300 f200/E250 Dark_orange w150 f200",
+    "dimmed": "E203 CNavy/E207 CGreen/E209 CGreen/E213 CFirebrick w150 f200/E214 CDark_orange/E219 CDark_orange/E220 CNavy f400/E222 CNavy f200/E224 CRed f200/E227 CDark_orange w150 f200/E240 CDark_red w300 f200/E250 CDark_orange w150 f200"
+  },
+  "21": {
+    "source": "E210 Dark_orange/E212 Firebrick/E215 Dark_orange/E217 Dark_orange/E225 Red f200/E227 Navy f200/E240 Navy w150 f200/E250 Navy f200",
+    "dimmed": "E210 CDark_orange/E212 CFirebrick/E215 CDark_orange/E217 CDark_orange/E225 CRed f200/E227 CNavy f200/E240 CNavy w150 f200/E250 CNavy f200"
+  },
+  "22": {
+    "source": "E205 Navy/E208 Green/E211 Green/E213 Firebrick w150 f200/E216 Dark_orange/E219 Dark_orange/E221 Navy f400/E223 Navy f200/E226 Red f200/E227 Dark_orange w150 f200/E240 Blue f200/E250 Dark_orange w150 f200/E228 Firebrick f200",
+    "dimmed": "E205 CNavy/E208 CGreen/E211 CGreen/E213 CFirebrick w150 f200/E216 CDark_orange/E219 CDark_orange/E221 CNavy f400/E223 CNavy f200/E226 CRed f200/E227 CDark_orange w150 f200/E240 CBlue f200/E250 CDark_orange w150 f200/E228 CFirebrick f200"
+  },
+  "23": {
+    "source": "E203 Navy/E209 Green/E214 Dark_orange/E220 Navy f400/E240 Dark_orange w600 f200/E250 Dark_orange w300 f200",
+    "dimmed": "E203 CNavy/E209 CGreen/E214 CDark_orange/E220 CNavy f400/E240 CDark_orange w600 f200/E250 CDark_orange w300 f200"
+  },
+  "24": {
+    "source": "E207 Green/E213 Firebrick w150 f200/E215 Dark_orange/E219 Dark_orange/E222 Navy f200/E224 Red f200/E227 Dark_orange w150 f200/E240 Firebrick w450 f200/E250 Dark_orange w150 f200",
+    "dimmed": "E207 CGreen/E213 CFirebrick w150 f200/E215 CDark_orange/E219 CDark_orange/E222 CNavy f200/E224 CRed f200/E227 CDark_orange w150 f200/E240 CFirebrick w450 f200/E250 CDark_orange w150 f200"
+  },
+  "25": {
+    "source": "E210 Dark_orange/E212 Firebrick/E225 Red f200/E227 Navy f200/E240 Dark_red w300 f200/E250 Navy f200",
+    "dimmed": "E210 CDark_orange/E212 CFirebrick/E225 CRed f200/E227 CNavy f200/E240 CDark_red w300 f200/E250 CNavy f200"
+  },
+  "26": {
+    "source": "E208 Green/E213 Firebrick w150 f200/E217 Dark_orange/E219 Dark_orange/E223 Navy f200/E226 Red f200/E227 Dark_orange w150 f200/E240 Navy w150 f200/E250 Dark_orange w150 f200",
+    "dimmed": "E208 CGreen/E213 CFirebrick w150 f200/E217 CDark_orange/E219 CDark_orange/E223 CNavy f200/E226 CRed f200/E227 CDark_orange w150 f200/E240 CNavy w150 f200/E250 CDark_orange w150 f200"
+  },
+  "27": {
+    "source": "E205 Navy/E211 Green/E216 Dark_orange/E218 Dark_orange f200/E221 Navy f400/E240 Blue f200/E250 Dark_orange w300 f200/E228 Firebrick f200",
+    "dimmed": "E205 CNavy/E211 CGreen/E216 CDark_orange/E218 CDark_orange f200/E221 CNavy f400/E240 CBlue f200/E250 CDark_orange w300 f200/E228 CFirebrick f200"
+  }
+}

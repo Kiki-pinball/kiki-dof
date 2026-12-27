@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Yellow AL0 AW19 FU200 FD150 SHPArrowRight L10/Magenta AL20 AW19 FU200 FD150 SHPLeftRight L10/Yellow AL40 AW19 FU200 FD150 SHPArrowRight L10/Magenta AL60 AW19 FU200 FD150 SHPLeftRight L10/Yellow AL80 AW19 FU200 FD150 SHPArrowRight L10",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E106",
+    "normalized": "E106 I60"
+  },
+  "74": {
+    "source": "E103 Yellow AT0 AH12 L0/E108 Magenta AT0 AH12 L1",
+    "dimmed": "E103 LYellow AT0 AH12 L0/E108 LMagenta AT0 AH12 L1"
+  },
+  "75": {
+    "source": "E105 Magenta AT0 AH12 L0/E110 Magenta AT0 AH12 L1",
+    "dimmed": "E105 LMagenta AT0 AH12 L0/E110 LMagenta AT0 AH12 L1"
+  },
+  "76": {
+    "source": "E103 Yellow @flshemulo@ L1/E108 Magenta @flshemulo@ L2/E103 Magenta @flshemuli@ L1/E104 Magenta @flshemuli@ L2/E104 Yellow @flshemuc@ L1/E109 Magenta @flshemuc@ L2/E105 Yellow @flshemuri@ L1/E104 Magenta @flshemuri@ L2/E105 Magenta @flshemuro@ L1/E110 Magenta @flshemuro@ L2",
+    "dimmed": "E103 LYellow @flshemulo@ L1/E108 LMagenta @flshemulo@ L2/E103 LMagenta @flshemuli@ L1/E104 LMagenta @flshemuli@ L2/E104 LYellow @flshemuc@ L1/E109 LMagenta @flshemuc@ L2/E105 LYellow @flshemuri@ L1/E104 LMagenta @flshemuri@ L2/E105 LMagenta @flshemuro@ L1/E110 LMagenta @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "E103 Yellow/E108 Magenta",
+    "dimmed": "E103 CYellow/E108 CMagenta"
+  },
+  "24": {
+    "source": "E103 Magenta/E104 Magenta",
+    "dimmed": "E103 CMagenta/E104 CMagenta"
+  },
+  "25": {
+    "source": "E104 Yellow/E109 Magenta",
+    "dimmed": "E104 CYellow/E109 CMagenta"
+  },
+  "26": {
+    "source": "E105 Yellow/E104 Magenta",
+    "dimmed": "E105 CYellow/E104 CMagenta"
+  },
+  "27": {
+    "source": "E105 Magenta/E110 Magenta",
+    "dimmed": "E105 CMagenta/E110 CMagenta"
+  }
+}

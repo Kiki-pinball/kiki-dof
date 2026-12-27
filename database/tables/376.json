@@ -1,0 +1,13 @@
+{
+  "id": 376,
+  "display": "Abracadabra_UP",
+  "xml": "Abracadabra_UP",
+  "rom": "abracadabraup",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

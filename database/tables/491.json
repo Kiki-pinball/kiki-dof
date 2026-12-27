@@ -1,0 +1,33 @@
+{
+  "id": 491,
+  "display": "PinballX",
+  "xml": "PinballX",
+  "rom": "PinballX",
+  "aliases": [],
+  "rules": {
+    "1": "ON Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "$PBXWheelRight/$PBXWheelPageRight/$PBXMenuUp",
+    "9": "$PBXWheelLeft/$PBXWheelPageLeft/$PBXMenuDown",
+    "23": "$PBXWheelLeft White 80 W0 L2/$PBXWheelRight White 80 W320 L3/$PBXWheelPageRight|$PBXWheelPageLeft White 400 5 L4",
+    "24": "$PBXWheelLeft White 80 W80 L2/$PBXWheelRight White 80 W240 L3/$PBXWheelPageRight|$PBXWheelPageLeft White 400 5 L4",
+    "25": "$PBXWheelLeft White 80 W160 L2/$PBXWheelRight White 80 W160 L3/$PBXWheelPageRight|$PBXWheelPageLeft White 400 5 L4",
+    "26": "$PBXWheelLeft White 80 W240 L2/$PBXWheelRight White 80 W80 L3/$PBXWheelPageRight|$PBXWheelPageLeft White 400 5 L4",
+    "27": "$PBXWheelLeft White 80 W320 L2/$PBXWheelRight White 80 W0 L3/$PBXWheelPageRight|$PBXWheelPageLeft White 400 5 L4",
+    "28": "@allrgb@",
+    "29": "ON",
+    "31": "@allrgb@",
+    "72": "@allrgb@",
+    "74": "$PBXMenuUp Yellow 50 AH70 ADU AS400/$PBXMenuDown Yellow 50 AH70 ADD AS400",
+    "75": "$PBXMenuUp Yellow 50 AH70 ADU AS400/$PBXMenuDown Yellow 50 AH70 ADD AS400",
+    "76": "$PBXWheelLeft White 80 AL0 AW100 ADL AS500/$PBXWheelRight White 80 AL0 AW100 ADR AS500/$PBXWheelPageRight|$PBXWheelPageLeft White 500 AL0 AW100 AFDEN30 AFMIN80 AFMAX120",
+    "85": "@allrgb@",
+    "87": "@allrgb@",
+    "91": "@allrgb@",
+    "92": "@allrgb@",
+    "106": "ON White Blink fu500 fd600",
+    "112": "ON RED Blink fu500 fd600"
+  }
+}

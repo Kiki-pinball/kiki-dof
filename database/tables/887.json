@@ -1,0 +1,13 @@
+{
+  "id": 887,
+  "display": "FP: The Goonies",
+  "xml": "FP: The Goonies",
+  "rom": "fp_goonies",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

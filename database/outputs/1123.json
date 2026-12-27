@@ -1,0 +1,38 @@
+{
+  "85": {
+    "source": "ON Silver AT0 AL0 AW100 AH100",
+    "dimmed": "ON LSilver AT0 AL0 AW100 AH100"
+  },
+  "20": {
+    "source": "E207 Amber/E203 Blue/E204 Blue W200/E228 Red/E229 Yellow/E220 Red FD400/E208 Cyan/E210 Yellow/E119 Yellow FD200/E216|E217 Red FD400/E238 Cyan W200",
+    "dimmed": "E207 CAmber/E203 CBlue/E204 CBlue W200/E228 CRed/E229 CYellow/E220 CRed FD400/E208 CCyan/E210 CYellow/E119 CYellow FD200/E216|E217 CRed FD400/E238 CCyan W200"
+  },
+  "21": {
+    "source": "E207 Amber W200/E203|E204 Cyan W100/E228 Red W300/E229 Yellow W300/E220 Red FD400/E221 Yellow FD400/E208 Yellow/E210 Blue/E119 Red FD400/E216|E217 White FD400/E238 Cyan W100",
+    "dimmed": "E207 CAmber W200/E203|E204 CCyan W100/E228 CRed W300/E229 CYellow W300/E220 CRed FD400/E221 CYellow FD400/E208 CYellow/E210 CBlue/E119 CRed FD400/E216|E217 CWhite FD400/E238 CCyan W100"
+  },
+  "22": {
+    "source": "E207 Amber/E203 Blue W200/E204 Blue/E228 Red/E229 Yellow/E221 Yellow FD400/E208 Cyan/E210 Yellow/E119 Yellow FD200/E216|E217 Blue FD400/E238 Cyan",
+    "dimmed": "E207 CAmber/E203 CBlue W200/E204 CBlue/E228 CRed/E229 CYellow/E221 CYellow FD400/E208 CCyan/E210 CYellow/E119 CYellow FD200/E216|E217 CBlue FD400/E238 CCyan"
+  },
+  "23": {
+    "source": "E207 Amber/E203 Blue/E204 Blue W200/E228 Red/E229 Yellow/E220 Red FD400/E208 Cyan/E210 Yellow/E216|E217 Blue FD400/E238 Cyan W200",
+    "dimmed": "E207 CAmber/E203 CBlue/E204 CBlue W200/E228 CRed/E229 CYellow/E220 CRed FD400/E208 CCyan/E210 CYellow/E216|E217 CBlue FD400/E238 CCyan W200"
+  },
+  "24": {
+    "source": "E207 Amber W100/E203 Cyan W50/E228 Red W200/E229 Yellow W200/E220 Red FD400/E208 Blue/E210 Cyan/E119 Yellow FD200/E216|E217 White FD400/E238 Cyan W150",
+    "dimmed": "E207 CAmber W100/E203 CCyan W50/E228 CRed W200/E229 CYellow W200/E220 CRed FD400/E208 CBlue/E210 CCyan/E119 CYellow FD200/E216|E217 CWhite FD400/E238 CCyan W150"
+  },
+  "25": {
+    "source": "E207 Amber W200/E203|E204 Blue W100/E228 Red W400/E229 Yellow W400/E220 Red FD400/E221 Yellow FD400/E208 Yellow/E210 Blue/E119 Red FD400/E216|E217 Red FD400/E238 Cyan W100",
+    "dimmed": "E207 CAmber W200/E203|E204 CBlue W100/E228 CRed W400/E229 CYellow W400/E220 CRed FD400/E221 CYellow FD400/E208 CYellow/E210 CBlue/E119 CRed FD400/E216|E217 CRed FD400/E238 CCyan W100"
+  },
+  "26": {
+    "source": "E207 Amber W100/E203 Cyan W150/E228 Red W200/E229 Yellow W200/E221 Yellow FD400/E208 Blue/E210 Cyan/E119 Yellow FD200/E216|E217 White FD400/E238 Cyan W50",
+    "dimmed": "E207 CAmber W100/E203 CCyan W150/E228 CRed W200/E229 CYellow W200/E221 CYellow FD400/E208 CBlue/E210 CCyan/E119 CYellow FD200/E216|E217 CWhite FD400/E238 CCyan W50"
+  },
+  "27": {
+    "source": "E207 Amber/E203 Blue W200/E204 Blue/E228 Red/E229 Yellow/E221 Yellow FD400/E208 Cyan/E210 Yellow/E216|E217 Blue FD400/E238 Cyan",
+    "dimmed": "E207 CAmber/E203 CBlue W200/E204 CBlue/E228 CRed/E229 CYellow/E221 CYellow FD400/E208 CCyan/E210 CYellow/E216|E217 CBlue FD400/E238 CCyan"
+  }
+}

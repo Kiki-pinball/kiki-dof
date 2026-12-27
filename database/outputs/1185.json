@@ -1,0 +1,34 @@
+{
+  "80": {
+    "source": "E103 Navy MAX200 AH100 ADU AS400 Blink 50",
+    "dimmed": "E103 LNavy MAX200 AH100 ADU AS400 Blink 50"
+  },
+  "81": {
+    "source": "E105 Navy MAX200 AH100 ADU AS400 Blink 50",
+    "dimmed": "E105 LNavy MAX200 AH100 ADU AS400 Blink 50"
+  },
+  "83": {
+    "source": "E107|E112|E118 Light_blue AH100 AL20 AT0 AW20 SHPRoundAndRound/E108|E111 Blue AH100 AL40 AT0 AW20 SHPRoundAndRound/E109|E113|E120 Khaki AH100 AL60 AT0 AW20 SHPRoundAndRound",
+    "dimmed": "E107|E112|E118 LLight_blue AH100 AL20 AT0 AW20 SHPRoundAndRound/E108|E111 LBlue AH100 AL40 AT0 AW20 SHPRoundAndRound/E109|E113|E120 LKhaki AH100 AL60 AT0 AW20 SHPRoundAndRound"
+  },
+  "85": {
+    "source": "On RED AT0 AL0 AW100 AH100",
+    "dimmed": "On LRED AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "On Medium_orchid AL0 AT0",
+    "dimmed": "On LMedium_orchid AL0 AT0"
+  },
+  "116": {
+    "source": "E103 Navy MAX200 AH100 ADU AS400 Blink 50",
+    "dimmed": "E103 LNavy MAX200 AH100 ADU AS400 Blink 50"
+  },
+  "117": {
+    "source": "E105 Navy MAX200 AH100 ADU AS400 Blink 50",
+    "dimmed": "E105 LNavy MAX200 AH100 ADU AS400 Blink 50"
+  },
+  "118": {
+    "source": "E107|E112|E118 Light_blue AH100 AL20 AT0 AW20 SHPRoundAndRound/E108|E111 Blue AH100 AL40 AT0 AW20 SHPRoundAndRound/E109|E113|E120 Khaki AH100 AL60 AT0 AW20 SHPRoundAndRound",
+    "dimmed": "E107|E112|E118 LLight_blue AH100 AL20 AT0 AW20 SHPRoundAndRound/E108|E111 LBlue AH100 AL40 AT0 AW20 SHPRoundAndRound/E109|E113|E120 LKhaki AH100 AL60 AT0 AW20 SHPRoundAndRound"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1823,
+  "display": "Majorettes (Gottlieb 1964)",
+  "xml": "Majorettes (Gottlieb 1964)",
+  "rom": "majorettes",
+  "aliases": [],
+  "rules": {
+    "1": "ON blink fu500 fd600",
+    "2": "on",
+    "4": "on",
+    "8": "E101",
+    "9": "E102/E120",
+    "10": "E117",
+    "13": "E116",
+    "14": "E122",
+    "23": "E109 red/E108 red",
+    "24": "E107 red/E106 red",
+    "25": "E105 red/E111 yellow",
+    "26": "E112 yellow/E113 yellow",
+    "27": "E114 yellow/E115 yellow",
+    "28": "on Indigo",
+    "29": "on",
+    "31": "on red",
+    "33": "E106/E107/E108/E109",
+    "34": "E117",
+    "35": "E112/E113/E114/E115",
+    "37": "E116/E105/E111",
+    "69": "E131",
+    "70": "E132",
+    "71": "E133",
+    "72": "on red"
+  }
+}

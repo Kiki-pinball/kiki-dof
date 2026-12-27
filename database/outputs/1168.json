@@ -1,0 +1,38 @@
+{
+  "14": {
+    "source": "E142",
+    "normalized": "E142 I60"
+  },
+  "1": {
+    "source": "E144 Blink fu500 fd600",
+    "normalized": "E144 Blink"
+  },
+  "76": {
+    "source": "E149 Dark_olive_green w400 f200 @flshemulo@ L1/E136 Dark_olive_green f200 @flshemulo@ L2/E137 Dark_olive_green f200 @flshemulo@ L3/E140 Dark_olive_green f300 @flshemulo@ L4/E149 Chocolate w200 f200 @flshemuli@ L5/E113 Red @flshemuli@ L6/E114 Blue @flshemuli@ L7/E107 Dark_olive_green f200 @flshemuc@ L8/E149 Dark_red f200 @flshemuc@ L9/E111 Red @flshemuc@ L10/E141 Dark_olive_green f200 @flshemuc@ L11/E142 Dark_olive_green f200 @flshemuc@ L12/E149 Chocolate w200 f200 @flshemuri@ L13/E109 Red @flshemuri@ L14/E115 Blue @flshemuri@ L15/E149 Dark_olive_green w400 f200 16/E138 Dark_olive_green f200 @flshemuro@ L17/E139 Dark_olive_green f200 @flshemuro@ L18/E143 Dark_olive_green f300 @flshemuro@ L19",
+    "dimmed": "E149 LDark_olive_green w400 f200 @flshemulo@ L1/E136 LDark_olive_green f200 @flshemulo@ L2/E137 LDark_olive_green f200 @flshemulo@ L3/E140 LDark_olive_green f300 @flshemulo@ L4/E149 LChocolate w200 f200 @flshemuli@ L5/E113 LRed @flshemuli@ L6/E114 LBlue @flshemuli@ L7/E107 LDark_olive_green f200 @flshemuc@ L8/E149 LDark_red f200 @flshemuc@ L9/E111 LRed @flshemuc@ L10/E141 LDark_olive_green f200 @flshemuc@ L11/E142 LDark_olive_green f200 @flshemuc@ L12/E149 LChocolate w200 f200 @flshemuri@ L13/E109 LRed @flshemuri@ L14/E115 LBlue @flshemuri@ L15/E149 LDark_olive_green w400 f200 16/E138 LDark_olive_green f200 @flshemuro@ L17/E139 LDark_olive_green f200 @flshemuro@ L18/E143 LDark_olive_green f300 @flshemuro@ L19"
+  },
+  "96": {
+    "source": "ON Green AL0 AT0",
+    "dimmed": "ON LGreen AL0 AT0"
+  },
+  "23": {
+    "source": "E149 Dark_olive_green w400 f200/E136 Dark_olive_green f200/E137 Dark_olive_green f200/E140 Dark_olive_green f300",
+    "dimmed": "E149 CDark_olive_green w400 f200/E136 CDark_olive_green f200/E137 CDark_olive_green f200/E140 CDark_olive_green f300"
+  },
+  "24": {
+    "source": "E149 Chocolate w200 f200/E113 Red/E114 Blue",
+    "dimmed": "E149 CChocolate w200 f200/E113 CRed/E114 CBlue"
+  },
+  "25": {
+    "source": "E107 Dark_olive_green f200/E149 Dark_red f200/E111 Red/E141 Dark_olive_green f200/E142 Dark_olive_green f200",
+    "dimmed": "E107 CDark_olive_green f200/E149 CDark_red f200/E111 CRed/E141 CDark_olive_green f200/E142 CDark_olive_green f200"
+  },
+  "26": {
+    "source": "E149 Chocolate w200 f200/E109 Red/E115 Blue",
+    "dimmed": "E149 CChocolate w200 f200/E109 CRed/E115 CBlue"
+  },
+  "27": {
+    "source": "E149 Dark_olive_green w400 f200/E138 Dark_olive_green f200/E139 Dark_olive_green f200/E143 Dark_olive_green f300",
+    "dimmed": "E149 CDark_olive_green w400 f200/E138 CDark_olive_green f200/E139 CDark_olive_green f200/E143 CDark_olive_green f300"
+  }
+}

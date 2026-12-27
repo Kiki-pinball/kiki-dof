@@ -1,0 +1,54 @@
+{
+  "14": {
+    "source": "E130",
+    "normalized": "E130 I60"
+  },
+  "1": {
+    "source": "E125 Blink fu500 fd600",
+    "normalized": "E125 Blink"
+  },
+  "76": {
+    "source": "E260 Cyan w400 f200 @flshemulo@ L1/E211 Cyan f200 @flshemulo@ L2/E231 Green f200 @flshemulo@ L3/E220 Cyan f200 @flshemulo@ L4/E221 White f200 @flshemulo@ L5/E203 Cyan @flshemulo@ L6/E260 White w200 f200 @flshemuli@ L7/E212 Cyan f200 @flshemuli@ L8/E232 Green f200 @flshemuli@ L9/E241 White f200 @flshemuli@ L10/E205 Red @flshemuli@ L11/E219 Cyan f200 @flshemuli@ L12/E215 Khaki f200 @flshemuli@ L13/E260 Red f200 @flshemuc@ L14/E256 White fd800 @flshemuc@ L15/E236 Yellow f200 @flshemuc@ L16/E260 White w200 f200 @flshemuri@ L17/E213 Cyan f200 @flshemuri@ L18/E242 White f200 @flshemuri@ L19/E207 Red @flshemuri@ L20/E218 Cyan f200 @flshemuri@ L21/E216 Khaki f200 @flshemuri@ L22/E260 Cyan w400 f200 @flshemuro@ L23/E214 Cyan f200 @flshemuro@ L24/E233 Green f200 @flshemuro@ L25/E217 Cyan f200 @flshemuro@ L26/E222 White f200 @flshemuro@ L27/E204 Cyan @flshemuro@ L28",
+    "dimmed": "E260 LCyan w400 f200 @flshemulo@ L1/E211 LCyan f200 @flshemulo@ L2/E231 LGreen f200 @flshemulo@ L3/E220 LCyan f200 @flshemulo@ L4/E221 LWhite f200 @flshemulo@ L5/E203 LCyan @flshemulo@ L6/E260 LWhite w200 f200 @flshemuli@ L7/E212 LCyan f200 @flshemuli@ L8/E232 LGreen f200 @flshemuli@ L9/E241 LWhite f200 @flshemuli@ L10/E205 LRed @flshemuli@ L11/E219 LCyan f200 @flshemuli@ L12/E215 LKhaki f200 @flshemuli@ L13/E260 LRed f200 @flshemuc@ L14/E256 LWhite fd800 @flshemuc@ L15/E236 LYellow f200 @flshemuc@ L16/E260 LWhite w200 f200 @flshemuri@ L17/E213 LCyan f200 @flshemuri@ L18/E242 LWhite f200 @flshemuri@ L19/E207 LRed @flshemuri@ L20/E218 LCyan f200 @flshemuri@ L21/E216 LKhaki f200 @flshemuri@ L22/E260 LCyan w400 f200 @flshemuro@ L23/E214 LCyan f200 @flshemuro@ L24/E233 LGreen f200 @flshemuro@ L25/E217 LCyan f200 @flshemuro@ L26/E222 LWhite f200 @flshemuro@ L27/E204 LCyan @flshemuro@ L28"
+  },
+  "85": {
+    "source": "ON Cyan AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCyan AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E255 Cyan AL0 AT0 AW100 AH100/E201 White AL0 AT0 AW100 AH100",
+    "dimmed": "E255 LCyan AL0 AT0 AW100 AH100/E201 LWhite AL0 AT0 AW100 AH100"
+  },
+  "20": {
+    "source": "E260 White w200 f200/E212 Cyan f200/E232 Green f200/E241 White f200/E205 Red/E219 Cyan f200/E215 Khaki f200/E211 Cyan f200/E231 Green f200/E220 Cyan f200/E221 White f200/E203 Cyan",
+    "dimmed": "E260 CWhite w200 f200/E212 CCyan f200/E232 CGreen f200/E241 CWhite f200/E205 CRed/E219 CCyan f200/E215 CKhaki f200/E211 CCyan f200/E231 CGreen f200/E220 CCyan f200/E221 CWhite f200/E203 CCyan"
+  },
+  "21": {
+    "source": "E260 Red f200/E256 White fd800/E236 Yellow f200",
+    "dimmed": "E260 CRed f200/E256 CWhite fd800/E236 CYellow f200"
+  },
+  "22": {
+    "source": "E260 White w200 f200/E213 Cyan f200/E242 White f200/E207 Red/E218 Cyan f200/E216 Khaki f200/E214 Cyan f200/E233 Green f200/E217 Cyan f200/E222 White f200/E204 Cyan",
+    "dimmed": "E260 CWhite w200 f200/E213 CCyan f200/E242 CWhite f200/E207 CRed/E218 CCyan f200/E216 CKhaki f200/E214 CCyan f200/E233 CGreen f200/E217 CCyan f200/E222 CWhite f200/E204 CCyan"
+  },
+  "23": {
+    "source": "E260 Cyan w400 f200/E211 Cyan f200/E231 Green f200/E220 Cyan f200/E221 White f200/E203 Cyan",
+    "dimmed": "E260 CCyan w400 f200/E211 CCyan f200/E231 CGreen f200/E220 CCyan f200/E221 CWhite f200/E203 CCyan"
+  },
+  "24": {
+    "source": "E260 White w200 f200/E212 Cyan f200/E232 Green f200/E241 White f200/E205 Red/E219 Cyan f200/E215 Khaki f200",
+    "dimmed": "E260 CWhite w200 f200/E212 CCyan f200/E232 CGreen f200/E241 CWhite f200/E205 CRed/E219 CCyan f200/E215 CKhaki f200"
+  },
+  "25": {
+    "source": "E260 Red f200/E256 White fd800/E236 Yellow f200",
+    "dimmed": "E260 CRed f200/E256 CWhite fd800/E236 CYellow f200"
+  },
+  "26": {
+    "source": "E260 White w200 f200/E213 Cyan f200/E242 White f200/E207 Red/E218 Cyan f200/E216 Khaki f200",
+    "dimmed": "E260 CWhite w200 f200/E213 CCyan f200/E242 CWhite f200/E207 CRed/E218 CCyan f200/E216 CKhaki f200"
+  },
+  "27": {
+    "source": "E260 Cyan w400 f200/E214 Cyan f200/E233 Green f200/E217 Cyan f200/E222 White f200/E204 Cyan",
+    "dimmed": "E260 CCyan w400 f200/E214 CCyan f200/E233 CGreen f200/E217 CCyan f200/E222 CWhite f200/E204 CCyan"
+  }
+}

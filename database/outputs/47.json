@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Red L10 AT0 APCOrange",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "S3 Red AL0 AT0 AW100 AH15 L0/W43 Red f200 AL0 AT0 AW100 AH15 L1/W66 White AL0 AT0 AW100 AH15 L2/E103 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S3 LRed AL0 AT0 AW100 AH15 L0/W43 LRed f200 AL0 AT0 AW100 AH15 L1/W66 LWhite AL0 AT0 AW100 AH15 L2/E103 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S4 Red AL0 AT0 AW100 AH15 L0/S5 White AL0 AT0 AW100 AH15 L1/W73 Red f200 AL0 AT0 AW100 AH15 L2/E104 White AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S4 LRed AL0 AT0 AW100 AH15 L0/S5 LWhite AL0 AT0 AW100 AH15 L1/W73 LRed f200 AL0 AT0 AW100 AH15 L2/E104 LWhite AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S3 Red @flshemulo@ L0/W43 Red f200 @flshemulo@ L1/W66 White @flshemulo@ L2/E103 White @flshemulo@ L3/W53 Red f200 @flshemuli@ L0/W54 White @flshemuli@ L1/E107 Red @flshemuli@ L2/S3 White @flshemuc@ L0/W45 White f200 @flshemuc@ L1/W46 Red 60 fd800 @flshemuc@ L2/E105 Red @flshemuc@ L3/S4 Red/S7 Red @flshemuri@ L0/W63 Red f200 @flshemuri@ L1/W55 White f200 @flshemuri@ L2/W64 White @flshemuri@ L3/W71 Red @flshemuri@ L4/S4 Red/S5 White @flshemuro@ L0/W73 Red f200 @flshemuro@ L1/E104 White @flshemuro@ L2",
+    "dimmed": "S3 LRed @flshemulo@ L0/W43 LRed f200 @flshemulo@ L1/W66 LWhite @flshemulo@ L2/E103 LWhite @flshemulo@ L3/W53 LRed f200 @flshemuli@ L0/W54 LWhite @flshemuli@ L1/E107 LRed @flshemuli@ L2/S3 LWhite @flshemuc@ L0/W45 LWhite f200 @flshemuc@ L1/W46 LRed 60 fd800 @flshemuc@ L2/E105 LRed @flshemuc@ L3/S4 LRed/S7 LRed @flshemuri@ L0/W63 LRed f200 @flshemuri@ L1/W55 LWhite f200 @flshemuri@ L2/W64 LWhite @flshemuri@ L3/W71 LRed @flshemuri@ L4/S4 LRed/S5 LWhite @flshemuro@ L0/W73 LRed f200 @flshemuro@ L1/E104 LWhite @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "S3 Red/W43 Red f200/W66 White/E103 White",
+    "dimmed": "S3 CRed/W43 CRed f200/W66 CWhite/E103 CWhite"
+  },
+  "24": {
+    "source": "W53 Red f200/W54 White/E107 Red",
+    "dimmed": "W53 CRed f200/W54 CWhite/E107 CRed"
+  },
+  "25": {
+    "source": "S3 White/W45 White f200/W46 Red 60 fd800/E105 Red",
+    "dimmed": "S3 CWhite/W45 CWhite f200/W46 CRed 60 fd800/E105 CRed"
+  },
+  "26": {
+    "source": "S4 Red/S7 Red/W63 Red f200/W55 White f200/W64 White/W71 Red",
+    "dimmed": "S4 CRed/S7 CRed/W63 CRed f200/W55 CWhite f200/W64 CWhite/W71 CRed"
+  },
+  "27": {
+    "source": "S4 Red/S5 White/W73 Red f200/E104 White",
+    "dimmed": "S4 CRed/S5 CWhite/W73 CRed f200/E104 CWhite"
+  }
+}

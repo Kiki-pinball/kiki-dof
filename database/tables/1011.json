@@ -1,0 +1,13 @@
+{
+  "id": 1011,
+  "display": "FP: Star Wars DSA - Ultimate Pro",
+  "xml": "FP: Star Wars DSA - Ultimate Pro",
+  "rom": "fp_sw_dsa_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

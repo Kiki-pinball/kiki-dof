@@ -1,0 +1,13 @@
+{
+  "id": 1029,
+  "display": "FP: Kiss (Ultimate Pro)",
+  "xml": "FP: Kiss (Ultimate Pro)",
+  "rom": "fp_kiss_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

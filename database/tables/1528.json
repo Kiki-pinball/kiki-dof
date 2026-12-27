@@ -1,0 +1,27 @@
+{
+  "id": 1528,
+  "display": "Carnaval no Rio (LTD do Brasil 1977)",
+  "xml": "Carnaval no Rio (LTD do Brasil 1977)",
+  "rom": "carnavalnorio",
+  "aliases": [],
+  "rules": {
+    "1": "E123 blink fu600 fd500",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E120",
+    "10": "E109",
+    "11": "E107",
+    "12": "E108",
+    "14": "E122",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Dark_orange",
+    "29": "ON",
+    "36": "E107",
+    "37": "E109",
+    "38": "E108",
+    "69": "E133",
+    "104": "E131",
+    "105": "E132"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format": "dof-game-1",
+  "slug": "orbit-lab",
+  "name": "Orbit Lab (example)",
+  "rom": "orbitlab",
+  "aliases": [
+    "orbitlab2"
+  ],
+  "rules": {
+    "1": "L1 Blink",
+    "2": "L2",
+    "8": "S1",
+    "9": "S2",
+    "25": "L3 Blue"
+  }
+}

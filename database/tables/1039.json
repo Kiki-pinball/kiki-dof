@@ -1,0 +1,23 @@
+{
+  "id": 1039,
+  "display": "Endless Summer, The",
+  "xml": "Endless Summer, The",
+  "rom": "ndlsmr",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "2": "E141 Blink f500 fd550",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "16": "E105",
+    "17": "E108",
+    "18": "E109",
+    "28": "ON White",
+    "29": "ON",
+    "31": "E899 White Blink F100/E900 Dark_turquoise F100/E901 Lawn_green F100/E902 Yellow F100/E903 Firebrick F100/E904 Dark_slate_blue F100/E905 Midnight_blue Blink F100/E906 Orange Blink F100",
+    "72": "E899 White Blink F100/E900 Dark_turquoise F100/E901 Lawn_green F100/E902 Yellow F100/E903 Firebrick F100/E904 Dark_slate_blue F100/E905 Midnight_blue Blink F100/E906 Orange Blink F100"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Yellow L8 AT0/Blue L9 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "S14 Blue AL0 AT0 AW100 AH15 L0/W32 Purple f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "S14 LBlue AL0 AT0 AW100 AH15 L0/W32 LPurple f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "W31 Purple f200 AL0 AT0 AW100 AH15 L0",
+    "dimmed": "W31 LPurple f200 AL0 AT0 AW100 AH15 L0"
+  },
+  "76": {
+    "source": "S14 Blue @flshemulo@ L0/W32 Purple f200 @flshemulo@ L1/S13 Yellow @flshemuli@ L0/W14 Steel_blue @flshemuli@ L1/E101 Purple f200 @flshemuli@ L2/S11 Yellow @flshemuc@ L0/W13 Steel_blue @flshemuc@ L1/S12 Yellow @flshemuri@ L0/W12 Steel_blue @flshemuri@ L1/W31 Purple f200 @flshemuro@ L0",
+    "dimmed": "S14 LBlue @flshemulo@ L0/W32 LPurple f200 @flshemulo@ L1/S13 LYellow @flshemuli@ L0/W14 LSteel_blue @flshemuli@ L1/E101 LPurple f200 @flshemuli@ L2/S11 LYellow @flshemuc@ L0/W13 LSteel_blue @flshemuc@ L1/S12 LYellow @flshemuri@ L0/W12 LSteel_blue @flshemuri@ L1/W31 LPurple f200 @flshemuro@ L0"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Steel_blue AL0 AT0",
+    "dimmed": "ON LSteel_blue AL0 AT0"
+  },
+  "23": {
+    "source": "S14 Blue/W32 Purple f200",
+    "dimmed": "S14 CBlue/W32 CPurple f200"
+  },
+  "24": {
+    "source": "S13 Yellow/W14 Steel_blue/E101 Purple f200",
+    "dimmed": "S13 CYellow/W14 CSteel_blue/E101 CPurple f200"
+  },
+  "25": {
+    "source": "S11 Yellow/W13 Steel_blue",
+    "dimmed": "S11 CYellow/W13 CSteel_blue"
+  },
+  "26": {
+    "source": "S12 Yellow/W12 Steel_blue",
+    "dimmed": "S12 CYellow/W12 CSteel_blue"
+  },
+  "27": {
+    "source": "W31 Purple f200",
+    "dimmed": "W31 CPurple f200"
+  }
+}

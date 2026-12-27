@@ -1,0 +1,13 @@
+{
+  "id": 1208,
+  "display": "Flying Chariots",
+  "xml": "Flying Chariots",
+  "rom": "FlyingChariots_1963",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

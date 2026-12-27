@@ -1,0 +1,3742 @@
+{
+  "toys": {
+    "8": [
+      "Flipper Left",
+      "Mono"
+    ],
+    "9": [
+      "Flipper Right",
+      "Mono"
+    ],
+    "10": [
+      "8 Bumper Center",
+      "Mono"
+    ],
+    "11": [
+      "8 Bumper Left",
+      "Mono"
+    ],
+    "12": [
+      "8 Bumper Right",
+      "Mono"
+    ],
+    "13": [
+      "8 Bumper Back",
+      "Mono"
+    ],
+    "14": [
+      "Knocker",
+      "Mono"
+    ],
+    "15": [
+      "Shaker",
+      "Mono"
+    ],
+    "16": [
+      "Gear",
+      "Mono"
+    ],
+    "17": [
+      "Slingshot Left",
+      "Mono"
+    ],
+    "18": [
+      "Slingshot Right",
+      "Mono"
+    ],
+    "32": [
+      "Fan",
+      "Mono"
+    ],
+    "33": [
+      "10 Bumper Middle Left",
+      "Mono"
+    ],
+    "34": [
+      "10 Bumper Middle Center",
+      "Mono"
+    ],
+    "35": [
+      "10 Bumper Middle Right",
+      "Mono"
+    ],
+    "36": [
+      "10 Bumper Back Left",
+      "Mono"
+    ],
+    "37": [
+      "10 Bumper Back Center",
+      "Mono"
+    ],
+    "38": [
+      "10 Bumper Back Right",
+      "Mono"
+    ],
+    "62": [
+      "Topper Bell",
+      "Mono"
+    ],
+    "69": [
+      "Chime Unit High Tone",
+      "Mono"
+    ],
+    "70": [
+      "Chime Unit Mid Tone",
+      "Mono"
+    ],
+    "71": [
+      "Chime Unit Low Tone",
+      "Mono"
+    ],
+    "77": [
+      "Chime Unit Extra-Low Tone",
+      "Mono"
+    ],
+    "78": [
+      "Chime 5",
+      "Mono"
+    ],
+    "103": [
+      "Shell Bell Small",
+      "Mono"
+    ],
+    "104": [
+      "Shell Bell Large",
+      "Mono"
+    ],
+    "105": [
+      "Repeating Bell",
+      "Mono"
+    ],
+    "1": [
+      "Start Button",
+      "Mono NoFeedback"
+    ],
+    "2": [
+      "Launch Button",
+      "Mono NoFeedback"
+    ],
+    "3": [
+      "Extra Ball",
+      "Mono NoFeedback"
+    ],
+    "4": [
+      "Coin",
+      "Mono NoFeedback"
+    ],
+    "5": [
+      "How to play",
+      "Mono NoFeedback"
+    ],
+    "6": [
+      "Genre",
+      "Mono NoFeedback"
+    ],
+    "19": [
+      "Strobe",
+      "Mono NoFeedback"
+    ],
+    "29": [
+      "Exit",
+      "Mono NoFeedback"
+    ],
+    "30": [
+      "Beacon",
+      "Mono NoFeedback"
+    ],
+    "39": [
+      "Custom Output 1",
+      "Mono NoFeedback"
+    ],
+    "40": [
+      "Custom Output 2",
+      "Mono NoFeedback"
+    ],
+    "43": [
+      "Authentic Launch Ball",
+      "Mono NoFeedback"
+    ],
+    "65": [
+      "Table Variables",
+      "Mono NoFeedback"
+    ],
+    "68": [
+      "Hellball Motor",
+      "Mono NoFeedback"
+    ],
+    "79": [
+      "ZB Launch Ball",
+      "Mono NoFeedback"
+    ],
+    "89": [
+      "Fire Button",
+      "Mono NoFeedback"
+    ],
+    "93": [
+      "Custom Output 3",
+      "Mono NoFeedback"
+    ],
+    "94": [
+      "Custom Output 4",
+      "Mono NoFeedback"
+    ],
+    "97": [
+      "Custom Output 5",
+      "Mono NoFeedback"
+    ],
+    "98": [
+      "Custom Output 6",
+      "Mono NoFeedback"
+    ],
+    "99": [
+      "Custom Output 7",
+      "Mono NoFeedback"
+    ],
+    "100": [
+      "Custom Output 8",
+      "Mono NoFeedback"
+    ],
+    "115": [
+      "Speaker",
+      "Mono NoFeedback"
+    ],
+    "20": [
+      "3 Flasher Left",
+      "RGB"
+    ],
+    "21": [
+      "3 Flasher Center",
+      "RGB"
+    ],
+    "22": [
+      "3 Flasher Right",
+      "RGB"
+    ],
+    "23": [
+      "5 Flasher Outside Left",
+      "RGB"
+    ],
+    "24": [
+      "5 Flasher Left",
+      "RGB"
+    ],
+    "25": [
+      "5 Flasher Center",
+      "RGB"
+    ],
+    "26": [
+      "5 Flasher Right",
+      "RGB"
+    ],
+    "27": [
+      "5 Flasher Outside Right",
+      "RGB"
+    ],
+    "28": [
+      "RGB Flippers",
+      "RGB"
+    ],
+    "31": [
+      "RGB Undercab Smart",
+      "RGB"
+    ],
+    "41": [
+      "Custom RGB 1",
+      "RGB"
+    ],
+    "42": [
+      "Custom RGB 2",
+      "RGB"
+    ],
+    "67": [
+      "Hellball Color",
+      "RGB"
+    ],
+    "72": [
+      "RGB Undercab Complex",
+      "RGB"
+    ],
+    "73": [
+      "RGB Left Magnasave",
+      "RGB"
+    ],
+    "90": [
+      "RGB Right Magnasave",
+      "RGB"
+    ],
+    "101": [
+      "Custom RGB 3",
+      "RGB"
+    ],
+    "102": [
+      "Custom RGB 4",
+      "RGB"
+    ],
+    "106": [
+      "RGB Fire Button",
+      "RGB"
+    ],
+    "74": [
+      "PF Left Flashers MX",
+      "RGB Addressable"
+    ],
+    "75": [
+      "PF Right Flashers MX",
+      "RGB Addressable"
+    ],
+    "76": [
+      "PF Back Flashers MX",
+      "RGB Addressable"
+    ],
+    "80": [
+      "PF Left Effects MX",
+      "RGB Addressable"
+    ],
+    "81": [
+      "PF Right Effects MX",
+      "RGB Addressable"
+    ],
+    "82": [
+      "PF Back Strobe MX",
+      "RGB Addressable"
+    ],
+    "83": [
+      "PF Back Effects MX",
+      "RGB Addressable"
+    ],
+    "84": [
+      "PF Back Beacon MX",
+      "RGB Addressable"
+    ],
+    "85": [
+      "Flipper Button MX",
+      "RGB Addressable"
+    ],
+    "86": [
+      "Flipper Button PBX MX",
+      "RGB Addressable"
+    ],
+    "87": [
+      "PF Back PBX MX",
+      "RGB Addressable"
+    ],
+    "91": [
+      "Magnasave Left MX",
+      "RGB Addressable"
+    ],
+    "92": [
+      "Magnasave Right MX",
+      "RGB Addressable"
+    ],
+    "96": [
+      "RGB Undercab Complex MX",
+      "RGB Addressable"
+    ],
+    "107": [
+      "Fire MX",
+      "RGB Addressable"
+    ],
+    "108": [
+      "Launch Ball MX",
+      "RGB Addressable"
+    ],
+    "109": [
+      "Extra Ball MX",
+      "RGB Addressable"
+    ],
+    "110": [
+      "Custom MX 1",
+      "RGB Addressable"
+    ],
+    "111": [
+      "Custom MX 2",
+      "RGB Addressable"
+    ],
+    "112": [
+      "Start MX",
+      "RGB Addressable"
+    ],
+    "113": [
+      "Exit MX",
+      "RGB Addressable"
+    ],
+    "114": [
+      "Speaker MX",
+      "RGB Addressable"
+    ],
+    "116": [
+      "PF Left Effects MX HD",
+      "RGB Addressable"
+    ],
+    "117": [
+      "PF Right Effects MX HD",
+      "RGB Addressable"
+    ],
+    "118": [
+      "PF Back Effects MX HD",
+      "RGB Addressable"
+    ],
+    "119": [
+      "PF Logo Effects MX HD",
+      "RGB Addressable"
+    ],
+    "120": [
+      "PF Logo Effects MX SD",
+      "RGB Addressable"
+    ],
+    "121": [
+      "PF Left Flashers MX HD",
+      "RGB Addressable"
+    ],
+    "122": [
+      "PF Right Flashers MX HD",
+      "RGB Addressable"
+    ],
+    "123": [
+      "PF Back Flashers MX HD",
+      "RGB Addressable"
+    ],
+    "124": [
+      "Custom MX 3",
+      "RGB Addressable"
+    ],
+    "125": [
+      "Custom MX 4",
+      "RGB Addressable"
+    ]
+  },
+  "devices": {
+    "1": [
+      "Ledwiz 1",
+      32
+    ],
+    "2": [
+      "Ledwiz 2",
+      32
+    ],
+    "8": [
+      "FRDM-KL25Z 1",
+      32
+    ],
+    "11": [
+      "PinOne 1",
+      63
+    ],
+    "19": [
+      "PacDrive 1",
+      16
+    ],
+    "20": [
+      "PacLed 1",
+      64
+    ],
+    "27": [
+      "Ultimate/IO 1",
+      96
+    ],
+    "30": [
+      "WS2811 1",
+      512
+    ],
+    "31": [
+      "WS2811 2",
+      512
+    ],
+    "40": [
+      "SainSmart 1",
+      8
+    ],
+    "51": [
+      "Pinscape 1",
+      128
+    ],
+    "70": [
+      "Philips_Hue 1",
+      150
+    ],
+    "80": [
+      "Pincontrol1 1",
+      32
+    ],
+    "85": [
+      "Pincontrol2 1",
+      512
+    ],
+    "90": [
+      "DudesCab 1",
+      128
+    ],
+    "100": [
+      "Artnet 1",
+      512
+    ],
+    "120": [
+      "PinscapePico 1",
+      255
+    ]
+  },
+  "palette": [
+    "Black=#000000FF",
+    "White=#FFFFFFFF",
+    "Red=#FF0000FF",
+    "Lime=#00FF00FF",
+    "Blue=#0000FFFF",
+    "Yellow=#FFFF00FF",
+    "Cyan=#00FFFFFF",
+    "Magenta=#FF00FFFF",
+    "Silver=#C0C0C0FF",
+    "Gray=#808080FF",
+    "Brown=#800000FF",
+    "Olive=#808000FF",
+    "Green=#008000FF",
+    "Purple=#800080FF",
+    "Teal=#008080FF",
+    "Navy=#000080FF",
+    "Dark_red=#8B0000FF",
+    "Firebrick=#B22222FF",
+    "Crimson=#DC143CFF",
+    "Tomato=#FF6347FF",
+    "Coral=#FF7F50FF",
+    "Indian_red=#CD5C5CFF",
+    "Light_coral=#F08080FF",
+    "Dark_salmon=#E9967AFF",
+    "Salmon=#FA8072FF",
+    "Light_salmon=#FFA07AFF",
+    "Orange_red=#FF4500FF",
+    "Dark_orange=#FF8C00FF",
+    "Orange=#FFA500FF",
+    "Gold=#FFD700FF",
+    "Dark_golden_rod=#B8860BFF",
+    "Golden_rod=#DAA520FF",
+    "Pale_golden_rod=#EEE8AAFF",
+    "Dark_khaki=#BDB76BFF",
+    "Khaki=#F0E68CFF",
+    "Yellow_green=#9ACD32FF",
+    "Dark_olive_green=#556B2FFF",
+    "Olive_drab=#6B8E23FF",
+    "Lawn_green=#7CFC00FF",
+    "Chart_reuse=#7FFF00FF",
+    "Green_yellow=#ADFF2FFF",
+    "Dark_green=#006400FF",
+    "Forest_green=#228B22FF",
+    "Lime_green=#32CD32FF",
+    "Light_green=#90EE90FF",
+    "Pale_green=#98FB98FF",
+    "Dark_sea_green=#8FBC8FFF",
+    "Medium_spring_green=#00FA9AFF",
+    "Spring_green=#00FF7FFF",
+    "Sea_green=#2E8B57FF",
+    "Medium_aqua_marine=#66CDAAFF",
+    "Medium_sea_green=#3CB371FF",
+    "Light_sea_green=#20B2AAFF",
+    "Dark_slate_gray=#2F4F4FFF",
+    "Dark_cyan=#008B8BFF",
+    "Aqua=#00FFFFFF",
+    "Light_cyan=#E0FFFFFF",
+    "Dark_turquoise=#00CED1FF",
+    "Turquoise=#40E0D0FF",
+    "Medium_turquoise=#48D1CCFF",
+    "Pale_turquoise=#AFEEEEFF",
+    "Aqua_marine=#7FFFD4FF",
+    "Powder_blue=#B0E0E6FF",
+    "Cadet_blue=#5F9EA0FF",
+    "Steel_blue=#4682B4FF",
+    "Corn_flower_blue=#6495EDFF",
+    "Deep_sky_blue=#00BFFFFF",
+    "Dodger_blue=#1E90FFFF",
+    "Light_blue=#ADD8E6FF",
+    "Sky_blue=#87CEEBFF",
+    "Light_sky_blue=#87CEFAFF",
+    "Midnight_blue=#191970FF",
+    "Dark_blue=#00008BFF",
+    "Medium_blue=#0000CDFF",
+    "Royal_blue=#4169E1FF",
+    "Blue_violet=#8A2BE2FF",
+    "Indigo=#4B0082FF",
+    "Dark_slate_blue=#483D8BFF",
+    "Slate_blue=#6A5ACDFF",
+    "Medium_slate_blue=#7B68EEFF",
+    "Medium_purple=#9370DBFF",
+    "Dark_magenta=#8B008BFF",
+    "Dark_violet=#9400D3FF",
+    "Dark_orchid=#9932CCFF",
+    "Medium_orchid=#BA55D3FF",
+    "Thistle=#D8BFD8FF",
+    "Plum=#DDA0DDFF",
+    "Violet=#EE82EEFF",
+    "Orchid=#DA70D6FF",
+    "Medium_violet_red=#C71585FF",
+    "Pale_violet_red=#DB7093FF",
+    "Deep_pink=#FF1493FF",
+    "Light_pink=#FFB6C1FF",
+    "Pink=#FFC0CBFF",
+    "Antique_white=#FAEBD7FF",
+    "Beige=#F5F5DCFF",
+    "Bisque=#FFE4C4FF",
+    "Corn_silk=#FFF8DCFF",
+    "Lemon_chiffon=#FFFACDFF",
+    "Light_golden_rod=#FAFAD2FF",
+    "Light_yellow=#FFFFE0FF",
+    "Saddle_brown=#8B4513FF",
+    "Sienna=#A0522DFF",
+    "Chocolate=#D2691EFF",
+    "Peru=#CD853FFF",
+    "Sandy_brown=#F4A460FF",
+    "Burly_wood=#DEB887FF",
+    "Tan=#D2B48CFF",
+    "Rosy_brown=#BC8F8FFF",
+    "Moccasin=#FFE4B5FF",
+    "Navajo_white=#FFDEADFF",
+    "Peach_puff=#FFDAB9FF",
+    "Misty_rose=#FFE4E1FF",
+    "Lavender_blush=#FFF0F5FF",
+    "Papaya_whip=#FFEFD5FF",
+    "Slate_gray=#708090FF",
+    "Light_slate_gray=#778899FF",
+    "Light_steel_blue=#B0C4DEFF",
+    "Lavender=#E6E6FAFF",
+    "Dim_gray=#696969FF",
+    "Dark_gray=#A9A9A9FF",
+    "Amber=#FFBF00FF"
+  ],
+  "variables": [
+    "t = 60 I48",
+    "dt = 60 I48",
+    "strblft = White AH30 AL0 AT0 AW9 SHPCircle3",
+    "strbrgt = White AH30 AL91 AT0 AW9 SHPCircle3",
+    "flshemulo = AH100 AL0 AT0 AW19 SHPCircle3",
+    "flshemuli = AH100 AL20 AT0 AW19 SHPCircle3",
+    "flshemuc = AH100 AL40 AT0 AW19 SHPCircle3",
+    "flshemuri = AH100 AL60 AT0 AW19 SHPCircle3",
+    "flshemuro = AH100 AL80 AT0 AW19 SHPCircle3",
+    "flasherclo = AH100 AL0 AT0 AW14",
+    "flashercli = AH100 AL20 AT0 AW14",
+    "flashercc = AH100 AL40 AT0 AW14",
+    "flashercri = AH100 AL60 AT0 AW14",
+    "flashercro = AH100 AL80 AT0 AW14",
+    "LetterA = SHPLetterA",
+    "LetterB = SHPLetterB",
+    "LetterC = SHPLetterC",
+    "LetterD = SHPLetterD",
+    "LetterE = SHPLetterE",
+    "LetterF = SHPLetterF",
+    "LetterG = SHPLetterG",
+    "LetterH = SHPLetterH",
+    "LetterI = SHPLetterI",
+    "LetterJ = SHPLetterJ",
+    "LetterK = SHPLetterK",
+    "LetterL = SHPLetterL",
+    "LetterM = SHPLetterM",
+    "LetterN = SHPLetterN",
+    "LetterO = SHPLetterO",
+    "LetterP = SHPLetterP",
+    "LetterQ = SHPLetterQ",
+    "LetterR = SHPLetterR",
+    "LetterS = SHPLetterS",
+    "LetterT = SHPLetterT",
+    "LetterU = SHPLetterU",
+    "LetterV = SHPLetterV",
+    "LetterW = SHPLetterW",
+    "LetterX = SHPLetterX",
+    "LetterY = SHPLetterY",
+    "LetterZ = SHPLetterZ",
+    "ForwardSlash = SHPForwardSlash",
+    "Apostrophe = SHPApostrophe",
+    "ArrowLeft = SHPArrowLeft",
+    "ArrowRight = SHPArrowRight",
+    "AtSymbol = SHPAtSymbol",
+    "CirclePulse = SHPCirclePulse",
+    "Colon = SHPColon",
+    "ColorBurst = SHPColorBurst",
+    "ColorSwirl = SHPColorSwirl",
+    "Comma = SHPComma",
+    "CrossPulse = SHPCrossPulse",
+    "DiamondBoxPulse = SHPDiamondBoxPulse",
+    "DiamondPulse = SHPDiamondPulse",
+    "Equals = SHPEquals",
+    "Exclamation = SHPExclamation",
+    "FillBottomTop = SHPFillBottomTop",
+    "FillLeftRight = SHPFillLeftRight",
+    "FillRightLeft = SHPFillRightLeft",
+    "FillTopBottom = SHPFillTopBottom",
+    "GreaterThan = SHPGreaterThan",
+    "LeftBracket = SHPLeftBracket",
+    "LeftRight = SHPLeftRight",
+    "LessThan = SHPLessThan",
+    "Minus = SHPMinus",
+    "Percent = SHPPercent",
+    "Period = SHPPeriod",
+    "Plus = SHPPlus",
+    "PointPlop = SHPPointPlop",
+    "Pound = SHPPound",
+    "QuestionMark = SHPQuestionMark",
+    "QuotationMarks = SHPQuotationMarks",
+    "RightBracket = SHPRightBracket",
+    "RoundAndRound = SHPRoundAndRound",
+    "RoundPulse = SHPRoundPulse",
+    "Semi-Colon = SHPSemi-Colon",
+    "Smiley = SHPSmiley",
+    "SquarePlop = SHPSquarePlop",
+    "SquarePulse = SHPSquarePulse",
+    "Times = SHPTimes",
+    "UpDown = SHPUpDown",
+    "VLinePulse = SHPVLinePulse",
+    "Number0 = SHPNumber0",
+    "Number1 = SHPNumber1",
+    "Number2 = SHPNumber2",
+    "Number3 = SHPNumber3",
+    "Number4 = SHPNumber4",
+    "Number5 = SHPNumber5",
+    "Number6 = SHPNumber6",
+    "Number7 = SHPNumber7",
+    "Number8 = SHPNumber8",
+    "Number9 = SHPNumber9"
+  ],
+  "mapping": [
+    {
+      "group": "Strobe MX Left",
+      "field": "Color",
+      "default": 2,
+      "variable_id": 14,
+      "type_id": 15,
+      "choice": 5
+    },
+    {
+      "group": "Strobe MX Left",
+      "field": "AH",
+      "default": 30,
+      "variable_id": 14,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Left",
+      "field": "AL",
+      "default": 0,
+      "variable_id": 14,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Left",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 14,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Left",
+      "field": "AW",
+      "default": 9,
+      "variable_id": 14,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Left",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 14,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "Color",
+      "default": 2,
+      "variable_id": 15,
+      "type_id": 15,
+      "choice": 5
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "AH",
+      "default": 30,
+      "variable_id": 15,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "AL",
+      "default": 91,
+      "variable_id": 15,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 15,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "AW",
+      "default": 9,
+      "variable_id": 15,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Strobe MX Right",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 15,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Left Out",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 16,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left Out",
+      "field": "AL",
+      "default": 0,
+      "variable_id": 16,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left Out",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 16,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left Out",
+      "field": "AW",
+      "default": 19,
+      "variable_id": 16,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left Out",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 16,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Left",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 17,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left",
+      "field": "AL",
+      "default": 20,
+      "variable_id": 17,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 17,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left",
+      "field": "AW",
+      "default": 19,
+      "variable_id": 17,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Left",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 17,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Center",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 18,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Center",
+      "field": "AL",
+      "default": 40,
+      "variable_id": 18,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Center",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 18,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Center",
+      "field": "AW",
+      "default": 19,
+      "variable_id": 18,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Center",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 18,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Right",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 19,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right",
+      "field": "AL",
+      "default": 60,
+      "variable_id": 19,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 19,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right",
+      "field": "AW",
+      "default": 19,
+      "variable_id": 19,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 19,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Right Out",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 20,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right Out",
+      "field": "AL",
+      "default": 80,
+      "variable_id": 20,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right Out",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 20,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right Out",
+      "field": "AW",
+      "default": 19,
+      "variable_id": 20,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Right Out",
+      "field": "SHP",
+      "default": 56,
+      "variable_id": 20,
+      "type_id": 12,
+      "choice": 7
+    },
+    {
+      "group": "Flasher MX Character Left Out",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 21,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left Out",
+      "field": "AL",
+      "default": 0,
+      "variable_id": 21,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left Out",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 21,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left Out",
+      "field": "AW",
+      "default": 14,
+      "variable_id": 21,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 22,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left",
+      "field": "AL",
+      "default": 20,
+      "variable_id": 22,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 22,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Left",
+      "field": "AW",
+      "default": 14,
+      "variable_id": 22,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Center",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 23,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Center",
+      "field": "AL",
+      "default": 40,
+      "variable_id": 23,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Center",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 23,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Center",
+      "field": "AW",
+      "default": 14,
+      "variable_id": 23,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 24,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right",
+      "field": "AL",
+      "default": 60,
+      "variable_id": 24,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 24,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right",
+      "field": "AW",
+      "default": 14,
+      "variable_id": 24,
+      "type_id": 9,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right Out",
+      "field": "AH",
+      "default": 100,
+      "variable_id": 25,
+      "type_id": 11,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right Out",
+      "field": "AL",
+      "default": 80,
+      "variable_id": 25,
+      "type_id": 8,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right Out",
+      "field": "AT",
+      "default": 0,
+      "variable_id": 25,
+      "type_id": 10,
+      "choice": 6
+    },
+    {
+      "group": "Flasher MX Character Right Out",
+      "field": "AW",
+      "default": 14,
+      "variable_id": 25,
+      "type_id": 9,
+      "choice": 6
+    }
+  ],
+  "choices": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "4"
+      ],
+      [
+        "5",
+        "5"
+      ],
+      [
+        "6",
+        "6"
+      ],
+      [
+        "7",
+        "7"
+      ],
+      [
+        "8",
+        "8"
+      ],
+      [
+        "9",
+        "9"
+      ],
+      [
+        "10",
+        "10"
+      ],
+      [
+        "11",
+        "11"
+      ],
+      [
+        "12",
+        "12"
+      ],
+      [
+        "13",
+        "13"
+      ],
+      [
+        "14",
+        "14"
+      ],
+      [
+        "15",
+        "15"
+      ],
+      [
+        "16",
+        "16"
+      ],
+      [
+        "17",
+        "17"
+      ],
+      [
+        "18",
+        "18"
+      ],
+      [
+        "19",
+        "19"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "21",
+        "21"
+      ],
+      [
+        "22",
+        "22"
+      ],
+      [
+        "23",
+        "23"
+      ],
+      [
+        "24",
+        "24"
+      ],
+      [
+        "25",
+        "25"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "27",
+        "27"
+      ],
+      [
+        "28",
+        "28"
+      ],
+      [
+        "29",
+        "29"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "31",
+        "31"
+      ],
+      [
+        "32",
+        "32"
+      ],
+      [
+        "33",
+        "33"
+      ],
+      [
+        "34",
+        "34"
+      ],
+      [
+        "35",
+        "35"
+      ],
+      [
+        "36",
+        "36"
+      ],
+      [
+        "37",
+        "37"
+      ],
+      [
+        "38",
+        "38"
+      ],
+      [
+        "39",
+        "39"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "41",
+        "41"
+      ],
+      [
+        "42",
+        "42"
+      ],
+      [
+        "43",
+        "43"
+      ],
+      [
+        "44",
+        "44"
+      ],
+      [
+        "45",
+        "45"
+      ],
+      [
+        "46",
+        "46"
+      ],
+      [
+        "47",
+        "47"
+      ],
+      [
+        "48",
+        "48"
+      ]
+    ],
+    [
+      [
+        "10",
+        "10"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "50",
+        "50"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "70",
+        "70"
+      ],
+      [
+        "80",
+        "80"
+      ],
+      [
+        "90",
+        "90"
+      ],
+      [
+        "100",
+        "100"
+      ],
+      [
+        "110",
+        "110"
+      ],
+      [
+        "120",
+        "120"
+      ]
+    ],
+    [
+      [
+        "00",
+        "00"
+      ],
+      [
+        "01",
+        "01"
+      ],
+      [
+        "02",
+        "02"
+      ],
+      [
+        "03",
+        "03"
+      ],
+      [
+        "04",
+        "04"
+      ],
+      [
+        "05",
+        "05"
+      ],
+      [
+        "06",
+        "06"
+      ],
+      [
+        "07",
+        "07"
+      ],
+      [
+        "08",
+        "08"
+      ],
+      [
+        "09",
+        "09"
+      ],
+      [
+        "0A",
+        "0A"
+      ],
+      [
+        "0B",
+        "0B"
+      ],
+      [
+        "0C",
+        "0C"
+      ],
+      [
+        "0D",
+        "0D"
+      ],
+      [
+        "0E",
+        "0E"
+      ],
+      [
+        "0F",
+        "0F"
+      ],
+      [
+        "10",
+        "10"
+      ],
+      [
+        "11",
+        "11"
+      ],
+      [
+        "12",
+        "12"
+      ],
+      [
+        "13",
+        "13"
+      ],
+      [
+        "14",
+        "14"
+      ],
+      [
+        "15",
+        "15"
+      ],
+      [
+        "16",
+        "16"
+      ],
+      [
+        "17",
+        "17"
+      ],
+      [
+        "18",
+        "18"
+      ],
+      [
+        "19",
+        "19"
+      ],
+      [
+        "1A",
+        "1A"
+      ],
+      [
+        "1B",
+        "1B"
+      ],
+      [
+        "1C",
+        "1C"
+      ],
+      [
+        "1D",
+        "1D"
+      ],
+      [
+        "1E",
+        "1E"
+      ],
+      [
+        "1F",
+        "1F"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "21",
+        "21"
+      ],
+      [
+        "22",
+        "22"
+      ],
+      [
+        "23",
+        "23"
+      ],
+      [
+        "24",
+        "24"
+      ],
+      [
+        "25",
+        "25"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "27",
+        "27"
+      ],
+      [
+        "28",
+        "28"
+      ],
+      [
+        "29",
+        "29"
+      ],
+      [
+        "2A",
+        "2A"
+      ],
+      [
+        "2B",
+        "2B"
+      ],
+      [
+        "2C",
+        "2C"
+      ],
+      [
+        "2D",
+        "2D"
+      ],
+      [
+        "2E",
+        "2E"
+      ],
+      [
+        "2F",
+        "2F"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "31",
+        "31"
+      ],
+      [
+        "32",
+        "32"
+      ],
+      [
+        "33",
+        "33"
+      ],
+      [
+        "34",
+        "34"
+      ],
+      [
+        "35",
+        "35"
+      ],
+      [
+        "36",
+        "36"
+      ],
+      [
+        "37",
+        "37"
+      ],
+      [
+        "38",
+        "38"
+      ],
+      [
+        "39",
+        "39"
+      ],
+      [
+        "3A",
+        "3A"
+      ],
+      [
+        "3B",
+        "3B"
+      ],
+      [
+        "3C",
+        "3C"
+      ],
+      [
+        "3D",
+        "3D"
+      ],
+      [
+        "3E",
+        "3E"
+      ],
+      [
+        "3F",
+        "3F"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "41",
+        "41"
+      ],
+      [
+        "42",
+        "42"
+      ],
+      [
+        "43",
+        "43"
+      ],
+      [
+        "44",
+        "44"
+      ],
+      [
+        "45",
+        "45"
+      ],
+      [
+        "46",
+        "46"
+      ],
+      [
+        "47",
+        "47"
+      ],
+      [
+        "48",
+        "48"
+      ],
+      [
+        "49",
+        "49"
+      ],
+      [
+        "4A",
+        "4A"
+      ],
+      [
+        "4B",
+        "4B"
+      ],
+      [
+        "4C",
+        "4C"
+      ],
+      [
+        "4D",
+        "4D"
+      ],
+      [
+        "4E",
+        "4E"
+      ],
+      [
+        "4F",
+        "4F"
+      ],
+      [
+        "50",
+        "50"
+      ],
+      [
+        "51",
+        "51"
+      ],
+      [
+        "52",
+        "52"
+      ],
+      [
+        "53",
+        "53"
+      ],
+      [
+        "54",
+        "54"
+      ],
+      [
+        "55",
+        "55"
+      ],
+      [
+        "56",
+        "56"
+      ],
+      [
+        "57",
+        "57"
+      ],
+      [
+        "58",
+        "58"
+      ],
+      [
+        "59",
+        "59"
+      ],
+      [
+        "5A",
+        "5A"
+      ],
+      [
+        "5B",
+        "5B"
+      ],
+      [
+        "5C",
+        "5C"
+      ],
+      [
+        "5D",
+        "5D"
+      ],
+      [
+        "5E",
+        "5E"
+      ],
+      [
+        "5F",
+        "5F"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "61",
+        "61"
+      ],
+      [
+        "62",
+        "62"
+      ],
+      [
+        "63",
+        "63"
+      ],
+      [
+        "64",
+        "64"
+      ],
+      [
+        "65",
+        "65"
+      ],
+      [
+        "66",
+        "66"
+      ],
+      [
+        "67",
+        "67"
+      ],
+      [
+        "68",
+        "68"
+      ],
+      [
+        "69",
+        "69"
+      ],
+      [
+        "6A",
+        "6A"
+      ],
+      [
+        "6B",
+        "6B"
+      ],
+      [
+        "6C",
+        "6C"
+      ],
+      [
+        "6D",
+        "6D"
+      ],
+      [
+        "6E",
+        "6E"
+      ],
+      [
+        "6F",
+        "6F"
+      ],
+      [
+        "70",
+        "70"
+      ],
+      [
+        "71",
+        "71"
+      ],
+      [
+        "72",
+        "72"
+      ],
+      [
+        "73",
+        "73"
+      ],
+      [
+        "74",
+        "74"
+      ],
+      [
+        "75",
+        "75"
+      ],
+      [
+        "76",
+        "76"
+      ],
+      [
+        "77",
+        "77"
+      ],
+      [
+        "78",
+        "78"
+      ],
+      [
+        "79",
+        "79"
+      ],
+      [
+        "7A",
+        "7A"
+      ],
+      [
+        "7B",
+        "7B"
+      ],
+      [
+        "7C",
+        "7C"
+      ],
+      [
+        "7D",
+        "7D"
+      ],
+      [
+        "7E",
+        "7E"
+      ],
+      [
+        "7F",
+        "7F"
+      ],
+      [
+        "80",
+        "80"
+      ],
+      [
+        "81",
+        "81"
+      ],
+      [
+        "82",
+        "82"
+      ],
+      [
+        "83",
+        "83"
+      ],
+      [
+        "84",
+        "84"
+      ],
+      [
+        "85",
+        "85"
+      ],
+      [
+        "86",
+        "86"
+      ],
+      [
+        "87",
+        "87"
+      ],
+      [
+        "88",
+        "88"
+      ],
+      [
+        "89",
+        "89"
+      ],
+      [
+        "8A",
+        "8A"
+      ],
+      [
+        "8B",
+        "8B"
+      ],
+      [
+        "8C",
+        "8C"
+      ],
+      [
+        "8D",
+        "8D"
+      ],
+      [
+        "8E",
+        "8E"
+      ],
+      [
+        "8F",
+        "8F"
+      ],
+      [
+        "90",
+        "90"
+      ],
+      [
+        "91",
+        "91"
+      ],
+      [
+        "92",
+        "92"
+      ],
+      [
+        "93",
+        "93"
+      ],
+      [
+        "94",
+        "94"
+      ],
+      [
+        "95",
+        "95"
+      ],
+      [
+        "96",
+        "96"
+      ],
+      [
+        "97",
+        "97"
+      ],
+      [
+        "98",
+        "98"
+      ],
+      [
+        "99",
+        "99"
+      ],
+      [
+        "9A",
+        "9A"
+      ],
+      [
+        "9B",
+        "9B"
+      ],
+      [
+        "9C",
+        "9C"
+      ],
+      [
+        "9D",
+        "9D"
+      ],
+      [
+        "9E",
+        "9E"
+      ],
+      [
+        "9F",
+        "9F"
+      ],
+      [
+        "A0",
+        "A0"
+      ],
+      [
+        "A1",
+        "A1"
+      ],
+      [
+        "A2",
+        "A2"
+      ],
+      [
+        "A3",
+        "A3"
+      ],
+      [
+        "A4",
+        "A4"
+      ],
+      [
+        "A5",
+        "A5"
+      ],
+      [
+        "A6",
+        "A6"
+      ],
+      [
+        "A7",
+        "A7"
+      ],
+      [
+        "A8",
+        "A8"
+      ],
+      [
+        "A9",
+        "A9"
+      ],
+      [
+        "AA",
+        "AA"
+      ],
+      [
+        "AB",
+        "AB"
+      ],
+      [
+        "AC",
+        "AC"
+      ],
+      [
+        "AD",
+        "AD"
+      ],
+      [
+        "AE",
+        "AE"
+      ],
+      [
+        "AF",
+        "AF"
+      ],
+      [
+        "B0",
+        "B0"
+      ],
+      [
+        "B1",
+        "B1"
+      ],
+      [
+        "B2",
+        "B2"
+      ],
+      [
+        "B3",
+        "B3"
+      ],
+      [
+        "B4",
+        "B4"
+      ],
+      [
+        "B5",
+        "B5"
+      ],
+      [
+        "B6",
+        "B6"
+      ],
+      [
+        "B7",
+        "B7"
+      ],
+      [
+        "B8",
+        "B8"
+      ],
+      [
+        "B9",
+        "B9"
+      ],
+      [
+        "BA",
+        "BA"
+      ],
+      [
+        "BB",
+        "BB"
+      ],
+      [
+        "BC",
+        "BC"
+      ],
+      [
+        "BD",
+        "BD"
+      ],
+      [
+        "BE",
+        "BE"
+      ],
+      [
+        "BF",
+        "BF"
+      ],
+      [
+        "C0",
+        "C0"
+      ],
+      [
+        "C1",
+        "C1"
+      ],
+      [
+        "C2",
+        "C2"
+      ],
+      [
+        "C3",
+        "C3"
+      ],
+      [
+        "C4",
+        "C4"
+      ],
+      [
+        "C5",
+        "C5"
+      ],
+      [
+        "C6",
+        "C6"
+      ],
+      [
+        "C7",
+        "C7"
+      ],
+      [
+        "C8",
+        "C8"
+      ],
+      [
+        "C9",
+        "C9"
+      ],
+      [
+        "CA",
+        "CA"
+      ],
+      [
+        "CB",
+        "CB"
+      ],
+      [
+        "CC",
+        "CC"
+      ],
+      [
+        "CD",
+        "CD"
+      ],
+      [
+        "CE",
+        "CE"
+      ],
+      [
+        "CF",
+        "CF"
+      ],
+      [
+        "D0",
+        "D0"
+      ],
+      [
+        "D1",
+        "D1"
+      ],
+      [
+        "D2",
+        "D2"
+      ],
+      [
+        "D3",
+        "D3"
+      ],
+      [
+        "D4",
+        "D4"
+      ],
+      [
+        "D5",
+        "D5"
+      ],
+      [
+        "D6",
+        "D6"
+      ],
+      [
+        "D7",
+        "D7"
+      ],
+      [
+        "D8",
+        "D8"
+      ],
+      [
+        "D9",
+        "D9"
+      ],
+      [
+        "DA",
+        "DA"
+      ],
+      [
+        "DB",
+        "DB"
+      ],
+      [
+        "DC",
+        "DC"
+      ],
+      [
+        "DD",
+        "DD"
+      ],
+      [
+        "DE",
+        "DE"
+      ],
+      [
+        "DF",
+        "DF"
+      ],
+      [
+        "E0",
+        "E0"
+      ],
+      [
+        "E1",
+        "E1"
+      ],
+      [
+        "E2",
+        "E2"
+      ],
+      [
+        "E3",
+        "E3"
+      ],
+      [
+        "E4",
+        "E4"
+      ],
+      [
+        "E5",
+        "E5"
+      ],
+      [
+        "E6",
+        "E6"
+      ],
+      [
+        "E7",
+        "E7"
+      ],
+      [
+        "E8",
+        "E8"
+      ],
+      [
+        "E9",
+        "E9"
+      ],
+      [
+        "EA",
+        "EA"
+      ],
+      [
+        "EB",
+        "EB"
+      ],
+      [
+        "EC",
+        "EC"
+      ],
+      [
+        "ED",
+        "ED"
+      ],
+      [
+        "EE",
+        "EE"
+      ],
+      [
+        "EF",
+        "EF"
+      ],
+      [
+        "F0",
+        "F0"
+      ],
+      [
+        "F1",
+        "F1"
+      ],
+      [
+        "F2",
+        "F2"
+      ],
+      [
+        "F3",
+        "F3"
+      ],
+      [
+        "F4",
+        "F4"
+      ],
+      [
+        "F5",
+        "F5"
+      ],
+      [
+        "F6",
+        "F6"
+      ],
+      [
+        "F7",
+        "F7"
+      ],
+      [
+        "F8",
+        "F8"
+      ],
+      [
+        "F9",
+        "F9"
+      ],
+      [
+        "FA",
+        "FA"
+      ],
+      [
+        "FB",
+        "FB"
+      ],
+      [
+        "FC",
+        "FC"
+      ],
+      [
+        "FD",
+        "FD"
+      ],
+      [
+        "FE",
+        "FE"
+      ],
+      [
+        "FF",
+        "FF"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "10",
+        "10"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "50",
+        "50"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "120",
+        "120"
+      ],
+      [
+        "180",
+        "180"
+      ],
+      [
+        "240",
+        "240"
+      ],
+      [
+        "300",
+        "300"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "4"
+      ],
+      [
+        "5",
+        "5"
+      ],
+      [
+        "6",
+        "6"
+      ],
+      [
+        "7",
+        "7"
+      ],
+      [
+        "8",
+        "8"
+      ],
+      [
+        "9",
+        "9"
+      ],
+      [
+        "10",
+        "10"
+      ],
+      [
+        "11",
+        "11"
+      ],
+      [
+        "12",
+        "12"
+      ],
+      [
+        "13",
+        "13"
+      ],
+      [
+        "14",
+        "14"
+      ],
+      [
+        "15",
+        "15"
+      ],
+      [
+        "16",
+        "16"
+      ],
+      [
+        "17",
+        "17"
+      ],
+      [
+        "18",
+        "18"
+      ],
+      [
+        "19",
+        "19"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "21",
+        "21"
+      ],
+      [
+        "22",
+        "22"
+      ],
+      [
+        "23",
+        "23"
+      ],
+      [
+        "24",
+        "24"
+      ],
+      [
+        "25",
+        "25"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "27",
+        "27"
+      ],
+      [
+        "28",
+        "28"
+      ],
+      [
+        "29",
+        "29"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "31",
+        "31"
+      ],
+      [
+        "32",
+        "32"
+      ],
+      [
+        "33",
+        "33"
+      ],
+      [
+        "34",
+        "34"
+      ],
+      [
+        "35",
+        "35"
+      ],
+      [
+        "36",
+        "36"
+      ],
+      [
+        "37",
+        "37"
+      ],
+      [
+        "38",
+        "38"
+      ],
+      [
+        "39",
+        "39"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "41",
+        "41"
+      ],
+      [
+        "42",
+        "42"
+      ],
+      [
+        "43",
+        "43"
+      ],
+      [
+        "44",
+        "44"
+      ],
+      [
+        "45",
+        "45"
+      ],
+      [
+        "46",
+        "46"
+      ],
+      [
+        "47",
+        "47"
+      ],
+      [
+        "48",
+        "48"
+      ]
+    ],
+    [
+      [
+        "1",
+        "Black"
+      ],
+      [
+        "2",
+        "White"
+      ],
+      [
+        "3",
+        "Red"
+      ],
+      [
+        "4",
+        "Lime"
+      ],
+      [
+        "5",
+        "Blue"
+      ],
+      [
+        "6",
+        "Yellow"
+      ],
+      [
+        "7",
+        "Cyan"
+      ],
+      [
+        "8",
+        "Magenta"
+      ],
+      [
+        "9",
+        "Silver"
+      ],
+      [
+        "10",
+        "Gray"
+      ],
+      [
+        "11",
+        "Brown"
+      ],
+      [
+        "12",
+        "Olive"
+      ],
+      [
+        "13",
+        "Green"
+      ],
+      [
+        "14",
+        "Purple"
+      ],
+      [
+        "15",
+        "Teal"
+      ],
+      [
+        "16",
+        "Navy"
+      ],
+      [
+        "17",
+        "Dark_red"
+      ],
+      [
+        "18",
+        "Firebrick"
+      ],
+      [
+        "19",
+        "Crimson"
+      ],
+      [
+        "20",
+        "Tomato"
+      ],
+      [
+        "21",
+        "Coral"
+      ],
+      [
+        "22",
+        "Indian_red"
+      ],
+      [
+        "23",
+        "Light_coral"
+      ],
+      [
+        "24",
+        "Dark_salmon"
+      ],
+      [
+        "25",
+        "Salmon"
+      ],
+      [
+        "26",
+        "Light_salmon"
+      ],
+      [
+        "27",
+        "Orange_red"
+      ],
+      [
+        "28",
+        "Dark_orange"
+      ],
+      [
+        "29",
+        "Orange"
+      ],
+      [
+        "30",
+        "Gold"
+      ],
+      [
+        "31",
+        "Dark_golden_rod"
+      ],
+      [
+        "32",
+        "Golden_rod"
+      ],
+      [
+        "33",
+        "Pale_golden_rod"
+      ],
+      [
+        "34",
+        "Dark_khaki"
+      ],
+      [
+        "35",
+        "Khaki"
+      ],
+      [
+        "36",
+        "Yellow_green"
+      ],
+      [
+        "37",
+        "Dark_olive_green"
+      ],
+      [
+        "38",
+        "Olive_drab"
+      ],
+      [
+        "39",
+        "Lawn_green"
+      ],
+      [
+        "40",
+        "Chart_reuse"
+      ],
+      [
+        "41",
+        "Green_yellow"
+      ],
+      [
+        "42",
+        "Dark_green"
+      ],
+      [
+        "43",
+        "Forest_green"
+      ],
+      [
+        "44",
+        "Lime_green"
+      ],
+      [
+        "45",
+        "Light_green"
+      ],
+      [
+        "46",
+        "Pale_green"
+      ],
+      [
+        "47",
+        "Dark_sea_green"
+      ],
+      [
+        "48",
+        "Medium_spring_green"
+      ],
+      [
+        "49",
+        "Spring_green"
+      ],
+      [
+        "50",
+        "Sea_green"
+      ],
+      [
+        "51",
+        "Medium_aqua_marine"
+      ],
+      [
+        "52",
+        "Medium_sea_green"
+      ],
+      [
+        "53",
+        "Light_sea_green"
+      ],
+      [
+        "54",
+        "Dark_slate_gray"
+      ],
+      [
+        "55",
+        "Dark_cyan"
+      ],
+      [
+        "56",
+        "Aqua"
+      ],
+      [
+        "57",
+        "Light_cyan"
+      ],
+      [
+        "58",
+        "Dark_turquoise"
+      ],
+      [
+        "59",
+        "Turquoise"
+      ],
+      [
+        "60",
+        "Medium_turquoise"
+      ],
+      [
+        "61",
+        "Pale_turquoise"
+      ],
+      [
+        "62",
+        "Aqua_marine"
+      ],
+      [
+        "63",
+        "Powder_blue"
+      ],
+      [
+        "64",
+        "Cadet_blue"
+      ],
+      [
+        "65",
+        "Steel_blue"
+      ],
+      [
+        "66",
+        "Corn_flower_blue"
+      ],
+      [
+        "67",
+        "Deep_sky_blue"
+      ],
+      [
+        "68",
+        "Dodger_blue"
+      ],
+      [
+        "69",
+        "Light_blue"
+      ],
+      [
+        "70",
+        "Sky_blue"
+      ],
+      [
+        "71",
+        "Light_sky_blue"
+      ],
+      [
+        "72",
+        "Midnight_blue"
+      ],
+      [
+        "73",
+        "Dark_blue"
+      ],
+      [
+        "74",
+        "Medium_blue"
+      ],
+      [
+        "75",
+        "Royal_blue"
+      ],
+      [
+        "76",
+        "Blue_violet"
+      ],
+      [
+        "77",
+        "Indigo"
+      ],
+      [
+        "78",
+        "Dark_slate_blue"
+      ],
+      [
+        "79",
+        "Slate_blue"
+      ],
+      [
+        "80",
+        "Medium_slate_blue"
+      ],
+      [
+        "81",
+        "Medium_purple"
+      ],
+      [
+        "82",
+        "Dark_magenta"
+      ],
+      [
+        "83",
+        "Dark_violet"
+      ],
+      [
+        "84",
+        "Dark_orchid"
+      ],
+      [
+        "85",
+        "Medium_orchid"
+      ],
+      [
+        "86",
+        "Thistle"
+      ],
+      [
+        "87",
+        "Plum"
+      ],
+      [
+        "88",
+        "Violet"
+      ],
+      [
+        "89",
+        "Orchid"
+      ],
+      [
+        "90",
+        "Medium_violet_red"
+      ],
+      [
+        "91",
+        "Pale_violet_red"
+      ],
+      [
+        "92",
+        "Deep_pink"
+      ],
+      [
+        "94",
+        "Light_pink"
+      ],
+      [
+        "95",
+        "Pink"
+      ],
+      [
+        "96",
+        "Antique_white"
+      ],
+      [
+        "97",
+        "Beige"
+      ],
+      [
+        "98",
+        "Bisque"
+      ],
+      [
+        "101",
+        "Corn_silk"
+      ],
+      [
+        "102",
+        "Lemon_chiffon"
+      ],
+      [
+        "103",
+        "Light_golden_rod"
+      ],
+      [
+        "104",
+        "Light_yellow"
+      ],
+      [
+        "105",
+        "Saddle_brown"
+      ],
+      [
+        "106",
+        "Sienna"
+      ],
+      [
+        "107",
+        "Chocolate"
+      ],
+      [
+        "108",
+        "Peru"
+      ],
+      [
+        "109",
+        "Sandy_brown"
+      ],
+      [
+        "110",
+        "Burly_wood"
+      ],
+      [
+        "111",
+        "Tan"
+      ],
+      [
+        "112",
+        "Rosy_brown"
+      ],
+      [
+        "113",
+        "Moccasin"
+      ],
+      [
+        "114",
+        "Navajo_white"
+      ],
+      [
+        "115",
+        "Peach_puff"
+      ],
+      [
+        "116",
+        "Misty_rose"
+      ],
+      [
+        "117",
+        "Lavender_blush"
+      ],
+      [
+        "120",
+        "Papaya_whip"
+      ],
+      [
+        "123",
+        "Slate_gray"
+      ],
+      [
+        "124",
+        "Light_slate_gray"
+      ],
+      [
+        "125",
+        "Light_steel_blue"
+      ],
+      [
+        "126",
+        "Lavender"
+      ],
+      [
+        "134",
+        "Dim_gray"
+      ],
+      [
+        "135",
+        "Dark_gray"
+      ],
+      [
+        "183",
+        "Amber"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "4"
+      ],
+      [
+        "5",
+        "5"
+      ],
+      [
+        "6",
+        "6"
+      ],
+      [
+        "7",
+        "7"
+      ],
+      [
+        "8",
+        "8"
+      ],
+      [
+        "9",
+        "9"
+      ],
+      [
+        "10",
+        "10"
+      ],
+      [
+        "11",
+        "11"
+      ],
+      [
+        "12",
+        "12"
+      ],
+      [
+        "13",
+        "13"
+      ],
+      [
+        "14",
+        "14"
+      ],
+      [
+        "15",
+        "15"
+      ],
+      [
+        "16",
+        "16"
+      ],
+      [
+        "17",
+        "17"
+      ],
+      [
+        "18",
+        "18"
+      ],
+      [
+        "19",
+        "19"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "21",
+        "21"
+      ],
+      [
+        "22",
+        "22"
+      ],
+      [
+        "23",
+        "23"
+      ],
+      [
+        "24",
+        "24"
+      ],
+      [
+        "25",
+        "25"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "27",
+        "27"
+      ],
+      [
+        "28",
+        "28"
+      ],
+      [
+        "29",
+        "29"
+      ],
+      [
+        "30",
+        "30"
+      ],
+      [
+        "31",
+        "31"
+      ],
+      [
+        "32",
+        "32"
+      ],
+      [
+        "33",
+        "33"
+      ],
+      [
+        "34",
+        "34"
+      ],
+      [
+        "35",
+        "35"
+      ],
+      [
+        "36",
+        "36"
+      ],
+      [
+        "37",
+        "37"
+      ],
+      [
+        "38",
+        "38"
+      ],
+      [
+        "39",
+        "39"
+      ],
+      [
+        "40",
+        "40"
+      ],
+      [
+        "41",
+        "41"
+      ],
+      [
+        "42",
+        "42"
+      ],
+      [
+        "43",
+        "43"
+      ],
+      [
+        "44",
+        "44"
+      ],
+      [
+        "45",
+        "45"
+      ],
+      [
+        "46",
+        "46"
+      ],
+      [
+        "47",
+        "47"
+      ],
+      [
+        "48",
+        "48"
+      ],
+      [
+        "49",
+        "49"
+      ],
+      [
+        "50",
+        "50"
+      ],
+      [
+        "51",
+        "51"
+      ],
+      [
+        "52",
+        "52"
+      ],
+      [
+        "53",
+        "53"
+      ],
+      [
+        "54",
+        "54"
+      ],
+      [
+        "55",
+        "55"
+      ],
+      [
+        "56",
+        "56"
+      ],
+      [
+        "57",
+        "57"
+      ],
+      [
+        "58",
+        "58"
+      ],
+      [
+        "59",
+        "59"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "61",
+        "61"
+      ],
+      [
+        "62",
+        "62"
+      ],
+      [
+        "63",
+        "63"
+      ],
+      [
+        "64",
+        "64"
+      ],
+      [
+        "65",
+        "65"
+      ],
+      [
+        "66",
+        "66"
+      ],
+      [
+        "67",
+        "67"
+      ],
+      [
+        "68",
+        "68"
+      ],
+      [
+        "69",
+        "69"
+      ],
+      [
+        "70",
+        "70"
+      ],
+      [
+        "71",
+        "71"
+      ],
+      [
+        "72",
+        "72"
+      ],
+      [
+        "73",
+        "73"
+      ],
+      [
+        "74",
+        "74"
+      ],
+      [
+        "75",
+        "75"
+      ],
+      [
+        "76",
+        "76"
+      ],
+      [
+        "77",
+        "77"
+      ],
+      [
+        "78",
+        "78"
+      ],
+      [
+        "79",
+        "79"
+      ],
+      [
+        "80",
+        "80"
+      ],
+      [
+        "81",
+        "81"
+      ],
+      [
+        "82",
+        "82"
+      ],
+      [
+        "83",
+        "83"
+      ],
+      [
+        "84",
+        "84"
+      ],
+      [
+        "85",
+        "85"
+      ],
+      [
+        "86",
+        "86"
+      ],
+      [
+        "87",
+        "87"
+      ],
+      [
+        "88",
+        "88"
+      ],
+      [
+        "89",
+        "89"
+      ],
+      [
+        "90",
+        "90"
+      ],
+      [
+        "91",
+        "91"
+      ],
+      [
+        "92",
+        "92"
+      ],
+      [
+        "93",
+        "93"
+      ],
+      [
+        "94",
+        "94"
+      ],
+      [
+        "95",
+        "95"
+      ],
+      [
+        "96",
+        "96"
+      ],
+      [
+        "97",
+        "97"
+      ],
+      [
+        "98",
+        "98"
+      ],
+      [
+        "99",
+        "99"
+      ],
+      [
+        "100",
+        "100"
+      ]
+    ],
+    [
+      [
+        "42",
+        "Round1"
+      ],
+      [
+        "43",
+        "Round2"
+      ],
+      [
+        "44",
+        "Round3"
+      ],
+      [
+        "45",
+        "Round4"
+      ],
+      [
+        "46",
+        "Round5"
+      ],
+      [
+        "47",
+        "Round6"
+      ],
+      [
+        "48",
+        "Square1"
+      ],
+      [
+        "49",
+        "Square2"
+      ],
+      [
+        "50",
+        "Square3"
+      ],
+      [
+        "51",
+        "Square4"
+      ],
+      [
+        "52",
+        "Square5"
+      ],
+      [
+        "53",
+        "Square6"
+      ],
+      [
+        "54",
+        "Circle1"
+      ],
+      [
+        "55",
+        "Circle2"
+      ],
+      [
+        "56",
+        "Circle3"
+      ],
+      [
+        "57",
+        "Circle4"
+      ],
+      [
+        "58",
+        "Circle5"
+      ],
+      [
+        "59",
+        "Circle6"
+      ],
+      [
+        "60",
+        "Cross1"
+      ],
+      [
+        "61",
+        "Cross2"
+      ],
+      [
+        "62",
+        "Cross3"
+      ],
+      [
+        "63",
+        "Cross4"
+      ],
+      [
+        "64",
+        "Cross5"
+      ],
+      [
+        "65",
+        "Cross6"
+      ],
+      [
+        "66",
+        "Box1"
+      ],
+      [
+        "67",
+        "Box2"
+      ],
+      [
+        "68",
+        "Box3"
+      ],
+      [
+        "69",
+        "Box4"
+      ],
+      [
+        "70",
+        "Box5"
+      ],
+      [
+        "71",
+        "Box6"
+      ],
+      [
+        "72",
+        "Diamond1"
+      ],
+      [
+        "73",
+        "Diamond2"
+      ],
+      [
+        "74",
+        "Diamond3"
+      ],
+      [
+        "75",
+        "Diamond4"
+      ],
+      [
+        "76",
+        "Diamond5"
+      ],
+      [
+        "77",
+        "Diamond6"
+      ],
+      [
+        "78",
+        "Smiley"
+      ],
+      [
+        "79",
+        "Frowny"
+      ],
+      [
+        "80",
+        "Round8"
+      ]
+    ]
+  ],
+  "defaults": {
+    "pwm": true,
+    "flashers": 2,
+    "contactors": 3,
+    "no_feedback": false,
+    "fan_min": 1,
+    "fan_max": 48,
+    "shaker_min": 1,
+    "shaker_max": 48,
+    "targets_duration": 60,
+    "targets_intensity": 48,
+    "drop_targets_duration": 60,
+    "drop_targets_intensity": 48,
+    "alpha_rgb_channel": "FF",
+    "alpha_rgb_mx_channel": "FF",
+    "alpha_strobe_mx_channel": "FF",
+    "front_no_blink": false,
+    "strobe_intensity": 48
+  }
+}

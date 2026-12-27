@@ -1,0 +1,56 @@
+{
+  "14": {
+    "source": "E428",
+    "normalized": "E428 I60"
+  },
+  "1": {
+    "source": "E427 Blink fu500 fd600",
+    "normalized": "E427 Blink"
+  },
+  "24": {
+    "source": "E408 Yellow/E414 Green/",
+    "normalized": "E408 Yellow/E414 Green",
+    "dimmed": "E408 CYellow/E414 CGreen"
+  },
+  "26": {
+    "source": "E409 Yellow/E415 Green/",
+    "normalized": "E409 Yellow/E415 Green",
+    "dimmed": "E409 CYellow/E415 CGreen"
+  },
+  "80": {
+    "source": "E401 Antique_white AT80 AH29 ADD AS200 500 2 F100",
+    "dimmed": "E401 LAntique_white AT80 AH29 ADD AS200 500 2 F100"
+  },
+  "81": {
+    "source": "E450 Amber AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "E450 LAmber AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "85": {
+    "source": "ON white AT0 AL0 AW100 AH100",
+    "dimmed": "ON Lwhite AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON blue AL0 AT0",
+    "dimmed": "ON Lblue AL0 AT0"
+  },
+  "116": {
+    "source": "E401 Antique_white AT80 AH29 ADD AS200 500 2 F100",
+    "dimmed": "E401 LAntique_white AT80 AH29 ADD AS200 500 2 F100"
+  },
+  "117": {
+    "source": "E450 Amber AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "E450 LAmber AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "23": {
+    "source": "E406 Red/E410 Yellow/E412 Green/E417 White/E419 Yellow/E421 Orange/E423 Yellow",
+    "dimmed": "E406 CRed/E410 CYellow/E412 CGreen/E417 CWhite/E419 CYellow/E421 COrange/E423 CYellow"
+  },
+  "25": {
+    "source": "E405 Blue/E416 White",
+    "dimmed": "E405 CBlue/E416 CWhite"
+  },
+  "27": {
+    "source": "E407 Red/E411 Yellow/E413 Green/E418 White/E420 Yellow/E422 Orange/E424 yellow",
+    "dimmed": "E407 CRed/E411 CYellow/E413 CGreen/E418 CWhite/E420 CYellow/E422 COrange/E424 Cyellow"
+  }
+}

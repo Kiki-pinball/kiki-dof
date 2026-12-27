@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Green AL0 AW19 FU200 FD150 SHPFillBottomTop L11/Red AL20 AW19 FU200 FD150 SHPDiamondPulse L11/Green AL40 AW19 FU200 FD150 SHPFillBottomTop L11/Red AL60 AW19 FU200 FD150 SHPDiamondPulse L11/Green AL80 AW19 FU200 FD150 SHPFillBottomTop L11",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S14",
+    "normalized": "S14 I60"
+  },
+  "2": {
+    "source": "W31 Blink fu500 fd600",
+    "normalized": "W31 Blink"
+  },
+  "74": {
+    "source": "S17 White AL0 AT0 AW100 AH15 L0/W9 White AL0 AT0 AW100 AH15 L1/W17 Green f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S17 LWhite AL0 AT0 AW100 AH15 L0/W9 LWhite AL0 AT0 AW100 AH15 L1/W17 LGreen f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S6 Yellow AL0 AT0 AW100 AH15 L0/S18 White AL0 AT0 AW100 AH15 L1/W16 White AL0 AT0 AW100 AH15 L2/W20 Green f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S6 LYellow AL0 AT0 AW100 AH15 L0/S18 LWhite AL0 AT0 AW100 AH15 L1/W16 LWhite AL0 AT0 AW100 AH15 L2/W20 LGreen f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S17 White @flshemulo@ L0/W9 White @flshemulo@ L1/W17 Green f200 @flshemulo@ L2/S19 Red @flshemuli@ L0/W18 Green f200 @flshemuli@ L1/S1 Yellow fd800 @flshemuc@ L0/S20 Red @flshemuc@ L1/S7 Yellow @flshemuri@ L0/S21 Red @flshemuri@ L1/W19 Green f200 @flshemuri@ L2/S6 Yellow @flshemuro@ L0/S18 White @flshemuro@ L1/W16 White @flshemuro@ L2/W20 Green f200 @flshemuro@ L3",
+    "dimmed": "S17 LWhite @flshemulo@ L0/W9 LWhite @flshemulo@ L1/W17 LGreen f200 @flshemulo@ L2/S19 LRed @flshemuli@ L0/W18 LGreen f200 @flshemuli@ L1/S1 LYellow fd800 @flshemuc@ L0/S20 LRed @flshemuc@ L1/S7 LYellow @flshemuri@ L0/S21 LRed @flshemuri@ L1/W19 LGreen f200 @flshemuri@ L2/S6 LYellow @flshemuro@ L0/S18 LWhite @flshemuro@ L1/W16 LWhite @flshemuro@ L2/W20 LGreen f200 @flshemuro@ L3"
+  },
+  "81": {
+    "source": "W31 Red L0 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15/W31 Green L1 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15",
+    "dimmed": "W31 LRed L0 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15/W31 LGreen L1 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S23 Red AL0 AT0",
+    "dimmed": "S23 LRed AL0 AT0"
+  },
+  "108": {
+    "source": "W31 Yellow AT0 AL0 AW100 AH100 Blink fu500 fd600",
+    "dimmed": "W31 LYellow AT0 AL0 AW100 AH100 Blink fu500 fd600"
+  },
+  "117": {
+    "source": "W31 Red L0 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15/W31 Green L1 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15",
+    "dimmed": "W31 LRed L0 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15/W31 LGreen L1 AFDEN20 AFMIN100 AFMAX160 AL0 AW100 AT85 AH15"
+  },
+  "23": {
+    "source": "S17 White/W9 White/W17 Green f200",
+    "dimmed": "S17 CWhite/W9 CWhite/W17 CGreen f200"
+  },
+  "24": {
+    "source": "S19 Red/W18 Green f200",
+    "dimmed": "S19 CRed/W18 CGreen f200"
+  },
+  "25": {
+    "source": "S1 Yellow fd800/S20 Red",
+    "dimmed": "S1 CYellow fd800/S20 CRed"
+  },
+  "26": {
+    "source": "S7 Yellow/S21 Red/W19 Green f200",
+    "dimmed": "S7 CYellow/S21 CRed/W19 CGreen f200"
+  },
+  "27": {
+    "source": "S6 Yellow/S18 White/W16 White/W20 Green f200",
+    "dimmed": "S6 CYellow/S18 CWhite/W16 CWhite/W20 CGreen f200"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1201,
+  "display": "FP: Mission Impossible",
+  "xml": "FP: Mission Impossible",
+  "rom": "fp_Mission_Impossible",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "E140 Blink fu200 fd200",
+    "normalized": "E140 Blink"
+  },
+  "2": {
+    "source": "E139 Blink fu200 fd200",
+    "normalized": "E139 Blink"
+  },
+  "106": {
+    "source": "@rgbsplit@ E115|E114|E116",
+    "normalized": "E115 nobool,E114 nobool,E116 nobool"
+  },
+  "85": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "86": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  }
+}

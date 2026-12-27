@@ -1,0 +1,13 @@
+{
+  "id": 1437,
+  "display": "Exploding Kittens",
+  "xml": "Exploding Kittens",
+  "rom": "fx_kittens",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

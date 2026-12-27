@@ -1,0 +1,13 @@
+{
+  "id": 897,
+  "display": "FP: Tribute to the 80's - Tempexx",
+  "xml": "FP: Tribute to the 80's - Tempexx",
+  "rom": "fp_tempexx",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

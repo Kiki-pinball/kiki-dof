@@ -1,0 +1,13 @@
+{
+  "id": 1368,
+  "display": "Black Knight - Sword Of Rage LE",
+  "xml": "Black Knight - Sword Of Rage LE",
+  "rom": "bksorle",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

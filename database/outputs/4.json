@@ -1,0 +1,58 @@
+{
+  "87": {
+    "source": "Purple AL0 AW19 FU200 FD150 SHPSquare2 L8/White AL20 AW19 FU200 FD150 SHPRoundPulse L8/Purple AL40 AW19 FU200 FD150 SHPSquare2 L8/White AL60 AW19 FU200 FD150 SHPRoundPulse L8/Purple AL80 AW19 FU200 FD150 SHPSquare2 L8",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "W9 Red AL0 AT0 AW100 AH15 L0/W16 Red AL0 AT0 AW100 AH15 L1/W35 Red f200 AL0 AT0 AW100 AH15 L2/W39 Yellow f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W9 LRed AL0 AT0 AW100 AH15 L0/W16 LRed AL0 AT0 AW100 AH15 L1/W35 LRed f200 AL0 AT0 AW100 AH15 L2/W39 LYellow f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W15 Red AL0 AT0 AW100 AH15 L0/W34 Red f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W15 LRed AL0 AT0 AW100 AH15 L0/W34 LRed f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W9 Red @flshemulo@ L1/W16 Red @flshemulo@ L2/W35 Red f200 @flshemulo@ L3/W39 Yellow f200 @flshemulo@ L4/W13 White @flshemuli@ L1/W37 White f200 @flshemuli@ L2/W14 White @flshemuc@ L1/W12 White @flshemuri@ L1/W36 White f200 @flshemuri@ L2/W15 Red @flshemuro@ L1/W34 Red f200 @flshemuro@ L2",
+    "dimmed": "W9 LRed @flshemulo@ L1/W16 LRed @flshemulo@ L2/W35 LRed f200 @flshemulo@ L3/W39 LYellow f200 @flshemulo@ L4/W13 LWhite @flshemuli@ L1/W37 LWhite f200 @flshemuli@ L2/W14 LWhite @flshemuc@ L1/W12 LWhite @flshemuri@ L1/W36 LWhite f200 @flshemuri@ L2/W15 LRed @flshemuro@ L1/W34 LRed f200 @flshemuro@ L2"
+  },
+  "81": {
+    "source": "ON White AT85  AH15 AFDEN20 AFMIN100 AFMAX160/ON Purple AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "ON LWhite AT85  AH15 AFDEN20 AFMIN100 AFMAX160/ON LPurple AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "85": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Purple AL0 AT0",
+    "dimmed": "ON LPurple AL0 AT0"
+  },
+  "117": {
+    "source": "ON White AT85  AH15 AFDEN20 AFMIN100 AFMAX160/ON Purple AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "ON LWhite AT85  AH15 AFDEN20 AFMIN100 AFMAX160/ON LPurple AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "23": {
+    "source": "W9 Red/W16 Red/W35 Red f200/W39 Yellow f200",
+    "dimmed": "W9 CRed/W16 CRed/W35 CRed f200/W39 CYellow f200"
+  },
+  "24": {
+    "source": "W13 White/W37 White f200",
+    "dimmed": "W13 CWhite/W37 CWhite f200"
+  },
+  "25": {
+    "source": "W14 White",
+    "dimmed": "W14 CWhite"
+  },
+  "26": {
+    "source": "W12 White/W36 White f200",
+    "dimmed": "W12 CWhite/W36 CWhite f200"
+  },
+  "27": {
+    "source": "W15 Red/W34 Red f200",
+    "dimmed": "W15 CRed/W34 CRed f200"
+  }
+}

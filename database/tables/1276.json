@@ -1,0 +1,28 @@
+{
+  "id": 1276,
+  "display": "Simpsons Kooky Carnival",
+  "xml": "Simpsons Kooky Carnival",
+  "rom": "scarn200",
+  "aliases": [],
+  "rules": {
+    "1": "ON m550 Blink fu500 fd550",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "9": "E102",
+    "13": "S3",
+    "15": "S1 600 I32",
+    "16": "S19",
+    "19": "E101",
+    "28": "ON Red",
+    "29": "ON",
+    "30": "E101 m5000",
+    "31": "ON Medium_violet_red",
+    "33": "E101",
+    "38": "S3",
+    "72": "ON Medium_violet_red",
+    "85": "ON Red AT0 AL0 AW100 AH100",
+    "96": "ON Medium_violet_red",
+    "106": "ON Amber Blink fu300 fd400"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Blue L6 AT0 APCMagenta/White L7 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "S5 Red AL0 AT0 AW100 AH15 L1/W50 Steel_blue f200 AL0 AT0 AW100 AH15 L2/E107 Magenta f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S5 LRed AL0 AT0 AW100 AH15 L1/W50 LSteel_blue f200 AL0 AT0 AW100 AH15 L2/E107 LMagenta f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S6 Steel_blue AL0 AT0 AW100 AH15 L1/W42 Gray f200 AL0 AT0 AW100 AH15 L2/W64 Magenta f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S6 LSteel_blue AL0 AT0 AW100 AH15 L1/W42 LGray f200 AL0 AT0 AW100 AH15 L2/W64 LMagenta f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S5 Red @flshemulo@ L1/W50 Steel_blue f200 @flshemulo@ L2/E107 Magenta f200 @flshemulo@ L3/W40 Steel_blue f200 @flshemuli@ L1/W53 Green f200 @flshemuli@ L2/W54 Magenta f200 @flshemuli@ L3/L15 Blue @flshemuli@ L4/E101 Red @flshemuli@ L5/E104 Yellow @flshemuli@ L6/E105 Royal_blue @flshemuli@ L7/W41 Steel_blue f200 @flshemuc@ L1/W63 Green f200 @flshemuc@ L2/W66 Red 60 fd800 @flshemuc@ L3/E103 Red @flshemuc@ L4/W43 Red 60 @flshemuri@ L1/W43 Blue w60 60 @flshemuri@ L2/W73 Green f200 @flshemuri@ L3/E102 Red @flshemuri@ L4/E106 Steel_blue @flshemuri@ L5/S6 Steel_blue @flshemuro@ L1/W42 Gray f200 @flshemuro@ L2/W64 Magenta f200 @flshemuro@ L3",
+    "dimmed": "S5 LRed @flshemulo@ L1/W50 LSteel_blue f200 @flshemulo@ L2/E107 LMagenta f200 @flshemulo@ L3/W40 LSteel_blue f200 @flshemuli@ L1/W53 LGreen f200 @flshemuli@ L2/W54 LMagenta f200 @flshemuli@ L3/L15 LBlue @flshemuli@ L4/E101 LRed @flshemuli@ L5/E104 LYellow @flshemuli@ L6/E105 LRoyal_blue @flshemuli@ L7/W41 LSteel_blue f200 @flshemuc@ L1/W63 LGreen f200 @flshemuc@ L2/W66 LRed 60 fd800 @flshemuc@ L3/E103 LRed @flshemuc@ L4/W43 LRed 60 @flshemuri@ L1/W43 LBlue w60 60 @flshemuri@ L2/W73 LGreen f200 @flshemuri@ L3/E102 LRed @flshemuri@ L4/E106 LSteel_blue @flshemuri@ L5/S6 LSteel_blue @flshemuro@ L1/W42 LGray f200 @flshemuro@ L2/W64 LMagenta f200 @flshemuro@ L3"
+  },
+  "80": {
+    "source": "W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "81": {
+    "source": "W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "85": {
+    "source": "ON Magenta AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMagenta AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "116": {
+    "source": "W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0/W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "117": {
+    "source": "W66 Red AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0",
+    "dimmed": "W66 LRed AT80 AH20 AL0 AW100 700 3 BPW20 FD60 ASDD ASS300 L0"
+  },
+  "23": {
+    "source": "S5 Red/W50 Steel_blue f200/E107 Magenta f200",
+    "dimmed": "S5 CRed/W50 CSteel_blue f200/E107 CMagenta f200"
+  },
+  "24": {
+    "source": "W40 Steel_blue f200/W53 Green f200/W54 Magenta f200/L15 Blue/E101 Red/E104 Yellow/E105 Royal_blue",
+    "dimmed": "W40 CSteel_blue f200/W53 CGreen f200/W54 CMagenta f200/L15 CBlue/E101 CRed/E104 CYellow/E105 CRoyal_blue"
+  },
+  "25": {
+    "source": "W41 Steel_blue f200/W63 Green f200/W66 Red 60 fd800/E103 Red",
+    "dimmed": "W41 CSteel_blue f200/W63 CGreen f200/W66 CRed 60 fd800/E103 CRed"
+  },
+  "26": {
+    "source": "W43 Red 60/W43 Blue w60 60/W73 Green f200/E102 Red/E106 Steel_blue",
+    "dimmed": "W43 CRed 60/W43 CBlue w60 60/W73 CGreen f200/E102 CRed/E106 CSteel_blue"
+  },
+  "27": {
+    "source": "S6 Steel_blue/W42 Gray f200/W64 Magenta f200",
+    "dimmed": "S6 CSteel_blue/W42 CGray f200/W64 CMagenta f200"
+  }
+}

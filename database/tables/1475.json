@@ -1,0 +1,13 @@
+{
+  "id": 1475,
+  "display": "Ozzy Osbourne",
+  "xml": "Ozzy Osbourne",
+  "rom": "ozzy",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 1645,
+  "display": "Grand Slam (Gottlieb 1972)",
+  "xml": "Grand Slam (Gottlieb 1972)",
+  "rom": "GrandSlam_1972",
+  "aliases": [],
+  "rules": {
+    "8": "E101",
+    "9": "E102",
+    "14": "E131",
+    "18": "E124",
+    "24": "E141 RED F200 M500",
+    "25": "E142 RED F200 M500",
+    "26": "E143 RED F200 M500",
+    "30": "E148 M2500 MAX2500",
+    "31": "ON Lawn_green",
+    "33": "E123",
+    "35": "E121",
+    "36": "E209",
+    "37": "E122",
+    "38": "E211",
+    "72": "ON Lawn_green",
+    "96": "ON Lawn_green"
+  }
+}

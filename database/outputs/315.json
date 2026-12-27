@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Lime L0 AT0 APCRed",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "74": {
+    "source": "E107 Cyan AL0 AT0 AW100 AH15 L1/E112 Red AL0 AT0 AW100 AH15 L2/E113 Green AL0 AT0 AW100 AH15 L3",
+    "dimmed": "E107 LCyan AL0 AT0 AW100 AH15 L1/E112 LRed AL0 AT0 AW100 AH15 L2/E113 LGreen AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "E108 Cyan AL0 AT0 AW100 AH15 L1",
+    "dimmed": "E108 LCyan AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "E107 Cyan @flshemulo@ L1/E112 Red @flshemulo@ L2/E113 Green @flshemulo@ L3/E105 Green @flshemuli@ L1/E107 Lime @flshemuli@ L2/E110 Red Blink 400 f200 @flshemuli@ L3/E103 Red @flshemuc@ L1/E106 Red @flshemuc@ L2/E109 White @flshemuc@ L3/E104 Green @flshemuri@ L1/E108 Lime @flshemuri@ L2/E111 Red Blink 400 f200 @flshemuri@ L3/E108 Cyan @flshemuro@ L1",
+    "dimmed": "E107 LCyan @flshemulo@ L1/E112 LRed @flshemulo@ L2/E113 LGreen @flshemulo@ L3/E105 LGreen @flshemuli@ L1/E107 LLime @flshemuli@ L2/E110 LRed Blink 400 f200 @flshemuli@ L3/E103 LRed @flshemuc@ L1/E106 LRed @flshemuc@ L2/E109 LWhite @flshemuc@ L3/E104 LGreen @flshemuri@ L1/E108 LLime @flshemuri@ L2/E111 LRed Blink 400 f200 @flshemuri@ L3/E108 LCyan @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Lime AT0 AL0 AW100 AH100",
+    "dimmed": "ON LLime AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Lime AL0 AT0",
+    "dimmed": "ON LLime AL0 AT0"
+  },
+  "23": {
+    "source": "E107 Cyan/E112 Red/E113 Green",
+    "dimmed": "E107 CCyan/E112 CRed/E113 CGreen"
+  },
+  "24": {
+    "source": "E105 Green/E107 Lime/E110 Red Blink 400 f200",
+    "dimmed": "E105 CGreen/E107 CLime/E110 CRed Blink 400 f200"
+  },
+  "25": {
+    "source": "E103 Red/E106 Red/E109 White",
+    "dimmed": "E103 CRed/E106 CRed/E109 CWhite"
+  },
+  "26": {
+    "source": "E104 Green/E108 Lime/E111 Red Blink 400 f200",
+    "dimmed": "E104 CGreen/E108 CLime/E111 CRed Blink 400 f200"
+  },
+  "27": {
+    "source": "E108 Cyan",
+    "dimmed": "E108 CCyan"
+  }
+}

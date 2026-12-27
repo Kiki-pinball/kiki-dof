@@ -1,0 +1,13 @@
+{
+  "id": 839,
+  "display": "FP: CSI",
+  "xml": "FP: CSI",
+  "rom": "fp_csi",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

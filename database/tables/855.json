@@ -1,0 +1,13 @@
+{
+  "id": 855,
+  "display": "FP: Jurassic Park (Ultimate)",
+  "xml": "FP: Jurassic Park (Ultimate)",
+  "rom": "fp_jp_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

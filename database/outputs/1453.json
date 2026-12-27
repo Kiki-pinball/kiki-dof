@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "E110",
+    "normalized": "E110 I60"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "E104 White/E115 Red/E120 Red/E132 White Blink 400 f200",
+    "dimmed": "E104 CWhite/E115 CRed/E120 CRed/E132 CWhite Blink 400 f200"
+  },
+  "24": {
+    "source": "E101 Red/E104 Red/E112 Orange/E120 White/E121 White/E125 Red/E131 Red",
+    "dimmed": "E101 CRed/E104 CRed/E112 COrange/E120 CWhite/E121 CWhite/E125 CRed/E131 CRed"
+  },
+  "25": {
+    "source": "E103 Red/E111 Orange/E120 Red/E122 White/E126 Red/E130 Red",
+    "dimmed": "E103 CRed/E111 COrange/E120 CRed/E122 CWhite/E126 CRed/E130 CRed"
+  },
+  "26": {
+    "source": "E102 Red/E105 Red/E113 Orange/E123 White/E127 Red/E129 Red",
+    "dimmed": "E102 CRed/E105 CRed/E113 COrange/E123 CWhite/E127 CRed/E129 CRed"
+  },
+  "27": {
+    "source": "E105 White/E114 Red/E128 Red",
+    "dimmed": "E105 CWhite/E114 CRed/E128 CRed"
+  }
+}

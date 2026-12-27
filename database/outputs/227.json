@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Turquoise L5 AT0/Blue L6 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "S3 White AL0 AT0 AW100 AH15 L1/W30 Brown f200 AL0 AT0 AW100 AH15 L2/W45 White f200 AL0 AT0 AW100 AH15 L3/E101 Cyan AL0 AT0 AW100 AH15 L4",
+    "dimmed": "S3 LWhite AL0 AT0 AW100 AH15 L1/W30 LBrown f200 AL0 AT0 AW100 AH15 L2/W45 LWhite f200 AL0 AT0 AW100 AH15 L3/E101 LCyan AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "S4 White AL0 AT0 AW100 AH15 L1/W75 Magenta f200 AL0 AT0 AW100 AH15 L2/E102 Cyan AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S4 LWhite AL0 AT0 AW100 AH15 L1/W75 LMagenta f200 AL0 AT0 AW100 AH15 L2/E102 LCyan AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S3 White @flshemulo@ L1/W30 Brown f200 @flshemulo@ L2/W45 White f200 @flshemulo@ L3/E101 Cyan @flshemulo@ L4/W53 Blue @flshemuli@ L1/W54 Magenta f200 @flshemuli@ L2/W55 Red f200 @flshemuli@ L3/W33 Blue @flshemuc@ L1/W64 Magenta f200 @flshemuc@ L2/S7 White @flshemuri@ L1/W43 Blue @flshemuri@ L2/W65 Red f200 @flshemuri@ L3/W74 Magenta f200 @flshemuri@ L4/S4 White @flshemuro@ L1/W75 Magenta f200 @flshemuro@ L2/E102 Cyan @flshemuro@ L3",
+    "dimmed": "S3 LWhite @flshemulo@ L1/W30 LBrown f200 @flshemulo@ L2/W45 LWhite f200 @flshemulo@ L3/E101 LCyan @flshemulo@ L4/W53 LBlue @flshemuli@ L1/W54 LMagenta f200 @flshemuli@ L2/W55 LRed f200 @flshemuli@ L3/W33 LBlue @flshemuc@ L1/W64 LMagenta f200 @flshemuc@ L2/S7 LWhite @flshemuri@ L1/W43 LBlue @flshemuri@ L2/W65 LRed f200 @flshemuri@ L3/W74 LMagenta f200 @flshemuri@ L4/S4 LWhite @flshemuro@ L1/W75 LMagenta f200 @flshemuro@ L2/E102 LCyan @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Turquoise AT0 AL0 AW100 AH100",
+    "dimmed": "ON LTurquoise AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "S3 White/W30 Brown f200/W45 White f200/E101 Cyan",
+    "dimmed": "S3 CWhite/W30 CBrown f200/W45 CWhite f200/E101 CCyan"
+  },
+  "24": {
+    "source": "W53 Blue/W54 Magenta f200/W55 Red f200",
+    "dimmed": "W53 CBlue/W54 CMagenta f200/W55 CRed f200"
+  },
+  "25": {
+    "source": "W33 Blue/W64 Magenta f200",
+    "dimmed": "W33 CBlue/W64 CMagenta f200"
+  },
+  "26": {
+    "source": "S7 White/W43 Blue/W65 Red f200/W74 Magenta f200",
+    "dimmed": "S7 CWhite/W43 CBlue/W65 CRed f200/W74 CMagenta f200"
+  },
+  "27": {
+    "source": "S4 White/W75 Magenta f200/E102 Cyan",
+    "dimmed": "S4 CWhite/W75 CMagenta f200/E102 CCyan"
+  }
+}

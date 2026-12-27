@@ -1,0 +1,26 @@
+{
+  "id": 1569,
+  "display": "Game Logic Framework Example Table",
+  "xml": "Game Logic Framework Example Table",
+  "rom": "VPXExampleGLF",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E106|E109",
+    "11": "E105",
+    "12": "E107",
+    "13": "E108|E111",
+    "14": "E112",
+    "17": "E103",
+    "18": "E104|E110",
+    "29": "ON",
+    "34": "E109|E111",
+    "35": "E108",
+    "36": "E105",
+    "37": "E106",
+    "38": "E107"
+  }
+}

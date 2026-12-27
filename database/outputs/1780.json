@@ -1,0 +1,19 @@
+{
+  "96": {
+    "source": "ON Lime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON Red AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2/",
+    "normalized": "ON Lime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON Red AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2",
+    "dimmed": "ON LLime AFDEN50 AFMIN75 AFMAX150 AFFADE150 L1/ON LRed AFDEN40 AFMIN75 AFMAX150 AFFADE150 L2"
+  },
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd650",
+    "normalized": "E200 Blink"
+  },
+  "112": {
+    "source": "E200 Lime Blink fu500 fd600 AT0 AL0",
+    "dimmed": "E200 LLime Blink fu500 fd600 AT0 AL0"
+  }
+}

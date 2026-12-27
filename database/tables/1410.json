@@ -1,0 +1,13 @@
+{
+  "id": 1410,
+  "display": "Kung Fu Panda",
+  "xml": "Kung Fu Panda",
+  "rom": "fx_panda",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

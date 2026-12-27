@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Pink AL0 AW19 FU200 FD150 SHPArrowRight L10/Blue AL20 AW19 FU200 FD150 SHPBox4 L10/Pink AL40 AW19 FU200 FD150 SHPArrowRight L10/Blue AL60 AW19 FU200 FD150 SHPBox4 L10/Pink AL80 AW19 FU200 FD150 SHPArrowRight L10",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S4",
+    "normalized": "S4 I60"
+  },
+  "74": {
+    "source": "S2 Steel_blue AL0 AT0 AW100 AH15 L1/W39 Green f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S2 LSteel_blue AL0 AT0 AW100 AH15 L1/W39 LGreen f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S3 Steel_blue AL0 AT0 AW100 AH15 L1",
+    "dimmed": "S3 LSteel_blue AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "S2 Steel_blue @flshemulo@ L1/W39 Green f200 @flshemulo@ L2/S9 White 60 @flshemuli@ L1/S9 Blue w60 60 @flshemuli@ L2/S9 Red w120 60 @flshemuli@ L3/W21 Red f200 @flshemuli@ L4/S22 White 60 @flshemuc@ L1/S22 Blue w60 60 @flshemuc@ L2/S22 Red w120 60 @flshemuc@ L3/S11 White 60 @flshemuri@ L1/S11 Blue w60 60 @flshemuri@ L2/S11 Red w120 60 @flshemuri@ L3/W22 Red f200 @flshemuri@ L4/S3 Steel_blue @flshemuro@ L1",
+    "dimmed": "S2 LSteel_blue @flshemulo@ L1/W39 LGreen f200 @flshemulo@ L2/S9 LWhite 60 @flshemuli@ L1/S9 LBlue w60 60 @flshemuli@ L2/S9 LRed w120 60 @flshemuli@ L3/W21 LRed f200 @flshemuli@ L4/S22 LWhite 60 @flshemuc@ L1/S22 LBlue w60 60 @flshemuc@ L2/S22 LRed w120 60 @flshemuc@ L3/S11 LWhite 60 @flshemuri@ L1/S11 LBlue w60 60 @flshemuri@ L2/S11 LRed w120 60 @flshemuri@ L3/W22 LRed f200 @flshemuri@ L4/S3 LSteel_blue @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Pink AL0 AT0",
+    "dimmed": "ON LPink AL0 AT0"
+  },
+  "23": {
+    "source": "S2 Steel_blue/W39 Green f200",
+    "dimmed": "S2 CSteel_blue/W39 CGreen f200"
+  },
+  "24": {
+    "source": "S9 White 60/S9 Blue w60 60/S9 Red w120 60/W21 Red f200",
+    "dimmed": "S9 CWhite 60/S9 CBlue w60 60/S9 CRed w120 60/W21 CRed f200"
+  },
+  "25": {
+    "source": "S22 White 60/S22 Blue w60 60/S22 Red w120 60",
+    "dimmed": "S22 CWhite 60/S22 CBlue w60 60/S22 CRed w120 60"
+  },
+  "26": {
+    "source": "S11 White 60/S11 Blue w60 60/S11 Red w120 60/W22 Red f200",
+    "dimmed": "S11 CWhite 60/S11 CBlue w60 60/S11 CRed w120 60/W22 CRed f200"
+  },
+  "27": {
+    "source": "S3 Steel_blue",
+    "dimmed": "S3 CSteel_blue"
+  }
+}

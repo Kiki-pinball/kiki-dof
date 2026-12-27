@@ -1,0 +1,22 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "E125 Blink fu500 fd600",
+    "normalized": "E125 Blink"
+  },
+  "85": {
+    "source": "ON Indigo AT0 AL0 AW100 AH100",
+    "dimmed": "ON LIndigo AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Indigo L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250",
+    "dimmed": "ON LIndigo L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250"
+  },
+  "112": {
+    "source": "E125 Indigo Blink fu500 fd600 AT0 AL0",
+    "dimmed": "E125 LIndigo Blink fu500 fd600 AT0 AL0"
+  }
+}

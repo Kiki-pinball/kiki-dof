@@ -1,0 +1,31 @@
+{
+  "id": 1089,
+  "display": "Bumper Pool",
+  "xml": "Bumper Pool",
+  "rom": "BumperPool_1969",
+  "aliases": [],
+  "rules": {
+    "1": "E129 Blink",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E105",
+    "14": "E130",
+    "17": "E103",
+    "18": "E104/E128",
+    "23": "E105 Red/E103 Green FD100/E104 Blue FD100/E131 Magenta/E132 Cyan FD500/E120 Yellow/E121 Blue/E122 Red/E123 Magenta",
+    "24": "E105 Red/E103 Green FD200/E104 Blue FD200/E131 Magenta/E132 Cyan FD400/E120 Yellow/E121 Blue/E122 Red/E123 Magenta",
+    "25": "E105 Red/E103 Green FD300/E104 Blue FD300/E131 Magenta/E132 Cyan FD300/E120 Yellow/E121 Blue/E122 Red/E123 Magenta/E124 Orange/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "26": "E105 Red/E103 Green FD200/E104 Blue FD200/E131 Magenta/E132 Cyan FD200/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "27": "E105 Red/E103 Green FD100/E104 Blue FD100/E131 Magenta/E132 Cyan FD100/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "28": "ON Silver",
+    "29": "ON",
+    "37": "E105",
+    "69": "E141",
+    "70": "E142",
+    "71": "E143",
+    "85": "ON Silver AT0 AL0 AW100 AH100"
+  }
+}

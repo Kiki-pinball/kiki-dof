@@ -1,0 +1,22 @@
+{
+  "id": 1158,
+  "display": "Nudge-It",
+  "xml": "Nudge-It",
+  "rom": "nudgeit",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "14": "S30",
+    "15": "S26 m2000",
+    "18": "S28",
+    "29": "ON",
+    "30": "S26 m2000",
+    "31": "ON Yellow",
+    "72": "ON Yellow",
+    "89": "L1 ",
+    "104": "S23",
+    "106": "L1 Orange "
+  }
+}

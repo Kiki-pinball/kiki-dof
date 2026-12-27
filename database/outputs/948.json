@@ -1,0 +1,41 @@
+{
+  "80": {
+    "source": "W72 Red 1000 250 FU300 AT65 AH20 ADU AS300 L6/",
+    "normalized": "W72 Red 1000 250 FU300 AT65 AH20 ADU AS300 L6",
+    "dimmed": "W72 LRed 1000 250 FU300 AT65 AH20 ADU AS300 L6"
+  },
+  "81": {
+    "source": "W71|S1|S3 Red 1000 250 FU300 AT65 AH20 ADU AS300 L6/",
+    "normalized": "W71|S1|S3 Red 1000 250 FU300 AT65 AH20 ADU AS300 L6",
+    "dimmed": "W71|S1|S3 LRed 1000 250 FU300 AT65 AH20 ADU AS300 L6"
+  },
+  "83": {
+    "source": "W12 Yellow @flshemulo@ L1/W22|W15 Red @flshemuli@ L1/W32 Red @flshemuli@ L1/W73 Orange 700 @flshemuc@ L2/S2|W5 Yellow @flshemuro@ L3/W42|W52|W62 Red @flshemuri@ L3/W25 Yellow @flshemuli@ L1/W35 Red @flshemuri@ L4/W3|W13|W23 Red @flshemuro@ L3/",
+    "normalized": "W12 Yellow @flshemulo@ L1/W22|W15 Red @flshemuli@ L1/W32 Red @flshemuli@ L1/W73 Orange 700 @flshemuc@ L2/S2|W5 Yellow @flshemuro@ L3/W42|W52|W62 Red @flshemuri@ L3/W25 Yellow @flshemuli@ L1/W35 Red @flshemuri@ L4/W3|W13|W23 Red @flshemuro@ L3",
+    "dimmed": "W12 LYellow @flshemulo@ L1/W22|W15 LRed @flshemuli@ L1/W32 LRed @flshemuli@ L1/W73 LOrange 700 @flshemuc@ L2/S2|W5 LYellow @flshemuro@ L3/W42|W52|W62 LRed @flshemuri@ L3/W25 LYellow @flshemuli@ L1/W35 LRed @flshemuri@ L4/W3|W13|W23 LRed @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S18 Red AL0 AT0",
+    "dimmed": "S18 LRed AL0 AT0"
+  },
+  "23": {
+    "source": "W15 Red/W24 Red f200/W33 Green f200/W51 White f200/W72 Orange",
+    "dimmed": "W15 CRed/W24 CRed f200/W33 CGreen f200/W51 CWhite f200/W72 COrange"
+  },
+  "24": {
+    "source": "W25 Red/W43 Green f200/W61 Yellow f200",
+    "dimmed": "W25 CRed/W43 CGreen f200/W61 CYellow f200"
+  },
+  "26": {
+    "source": "W5 Red/W41 White f200/W53 Green f200",
+    "dimmed": "W5 CRed/W41 CWhite f200/W53 CGreen f200"
+  },
+  "27": {
+    "source": "W31 Yellow f200/W35 Red/W63 Green f200/W71 Orange",
+    "dimmed": "W31 CYellow f200/W35 CRed/W63 CGreen f200/W71 COrange"
+  }
+}

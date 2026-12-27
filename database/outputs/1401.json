@@ -1,0 +1,10 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "112": {
+    "source": "ON Light_sea_green AT0 AL0",
+    "dimmed": "ON LLight_sea_green AT0 AL0"
+  }
+}

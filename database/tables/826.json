@@ -1,0 +1,13 @@
+{
+  "id": 826,
+  "display": "FP: Addam's Family (Ultimate)",
+  "xml": "FP: Addam's Family (Ultimate)",
+  "rom": "fp_adfam_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "87": {
+    "source": "Cyan L2 AT0 APCOrange",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E137",
+    "normalized": "E137 I60"
+  },
+  "1": {
+    "source": "E136 Blink fu500 fd550",
+    "normalized": "E136 Blink"
+  },
+  "74": {
+    "source": "E127 Orange AT0 AH12 L0/E131 Cyan fd800 AT0 AH12 L1",
+    "dimmed": "E127 LOrange AT0 AH12 L0/E131 LCyan fd800 AT0 AH12 L1"
+  },
+  "75": {
+    "source": "E127 Orange AT0 AH12 L0/E132 Cyan fd800 AT0 AH12 L1",
+    "dimmed": "E127 LOrange AT0 AH12 L0/E132 LCyan fd800 AT0 AH12 L1"
+  },
+  "76": {
+    "source": "E127 Orange @flshemulo@ L1/E131 Cyan fd800 @flshemulo@ L2/E101 Cyan @flshemuli@ L1/E105 Cyan @flshemuli@ L2/E119 Cyan f200 @flshemuli@ L3/E122 Cyan f200 @flshemuli@ L4/E128 Cyan fd800 @flshemuli@ L5/E133 Red fd800 @flshemuli@ L6/E103 Cyan @flshemuc@ L1/E104 Red @flshemuc@ L2/E121 Orange f200 @flshemuc@ L3/E124 Orange f200 @flshemuc@ L4/E125 Brown f200 @flshemuc@ L5/E126 Brown f200 @flshemuc@ L6/E135 Red fd800 @flshemuc@ L7/E102 Cyan @flshemuri@ L1/E106 Cyan @flshemuri@ L2/E120 Orange f200 @flshemuri@ L3/E123 Orange f200 @flshemuri@ L4/E129 Cyan fd800 @flshemuri@ L5/E134 Red fd800 @flshemuri@ L6/E127 Orange @flshemuro@ L1/E132 Cyan fd800 @flshemuro@ L2",
+    "dimmed": "E127 LOrange @flshemulo@ L1/E131 LCyan fd800 @flshemulo@ L2/E101 LCyan @flshemuli@ L1/E105 LCyan @flshemuli@ L2/E119 LCyan f200 @flshemuli@ L3/E122 LCyan f200 @flshemuli@ L4/E128 LCyan fd800 @flshemuli@ L5/E133 LRed fd800 @flshemuli@ L6/E103 LCyan @flshemuc@ L1/E104 LRed @flshemuc@ L2/E121 LOrange f200 @flshemuc@ L3/E124 LOrange f200 @flshemuc@ L4/E125 LBrown f200 @flshemuc@ L5/E126 LBrown f200 @flshemuc@ L6/E135 LRed fd800 @flshemuc@ L7/E102 LCyan @flshemuri@ L1/E106 LCyan @flshemuri@ L2/E120 LOrange f200 @flshemuri@ L3/E123 LOrange f200 @flshemuri@ L4/E129 LCyan fd800 @flshemuri@ L5/E134 LRed fd800 @flshemuri@ L6/E127 LOrange @flshemuro@ L1/E132 LCyan fd800 @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Cyan AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCyan AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Cyan AL0 AT0",
+    "dimmed": "ON LCyan AL0 AT0"
+  },
+  "23": {
+    "source": "E127 Orange/E131 Cyan fd800",
+    "dimmed": "E127 COrange/E131 CCyan fd800"
+  },
+  "24": {
+    "source": "E101 Cyan/E105 Cyan/E119 Cyan f200/E122 Cyan f200/E128 Cyan fd800/E133 Red fd800",
+    "dimmed": "E101 CCyan/E105 CCyan/E119 CCyan f200/E122 CCyan f200/E128 CCyan fd800/E133 CRed fd800"
+  },
+  "25": {
+    "source": "E103 Cyan/E104 Red/E121 Orange f200/E124 Orange f200/E125 Brown f200/E126 Brown f200/E135 Red fd800",
+    "dimmed": "E103 CCyan/E104 CRed/E121 COrange f200/E124 COrange f200/E125 CBrown f200/E126 CBrown f200/E135 CRed fd800"
+  },
+  "26": {
+    "source": "E102 Cyan/E106 Cyan/E120 Orange f200/E123 Orange f200/E129 Cyan fd800/E134 Red fd800",
+    "dimmed": "E102 CCyan/E106 CCyan/E120 COrange f200/E123 COrange f200/E129 CCyan fd800/E134 CRed fd800"
+  },
+  "27": {
+    "source": "E127 Orange/E132 Cyan fd800",
+    "dimmed": "E127 COrange/E132 CCyan fd800"
+  }
+}

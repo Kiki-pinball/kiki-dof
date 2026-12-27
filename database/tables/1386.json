@@ -1,0 +1,20 @@
+{
+  "id": 1386,
+  "display": "PinJuke music player",
+  "xml": "PinJuke music player",
+  "rom": "pinjuke",
+  "aliases": [],
+  "rules": {
+    "1": "ON I32/L19 100 I48",
+    "23": "L0 White BLINK 100 500 F20/L18 Blue 60 W0 I32/L17 Blue 60 W80 I32/L32 White 500 I48",
+    "24": "L0 White BLINK 100 500 F20/L18 Red 60 W20 I32/L17 Red 60 W60 I32/L33 White 500 I48",
+    "25": "L0 White BLINK 100 500 F20/L18 Green 60 W40 I32/L17 Green 60 W40 I32/L34 White 500 I48",
+    "26": "L0 White BLINK 100 500 F20/L18 Red 60 W60 I32/L17 Red 60 W20 I32/L35 White 500 I48",
+    "27": "L0 White BLINK 100 500 F20/L18 Blue 60 W80 I32/L17 Blue 60 W0 I32/L36 White 500 I48",
+    "28": "ON Red I32/L18 White 100 I48/L17 White 100 I48",
+    "29": "ON",
+    "43": "ON I32/L16 100 I48",
+    "73": "ON Red I32/L20 White 100 I48",
+    "90": "ON Red I32/L21 White 100 I48"
+  }
+}

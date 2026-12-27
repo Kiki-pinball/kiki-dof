@@ -1,0 +1,38 @@
+{
+  "14": {
+    "source": "E130",
+    "normalized": "E130 I60"
+  },
+  "1": {
+    "source": "E132 Blink fu500 fd600",
+    "normalized": "E132 Blink"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "E123 Blue AL0 AT0",
+    "dimmed": "E123 LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "E111 Blue/E114 Red f200/E118 Blue f200/E124 White",
+    "dimmed": "E111 CBlue/E114 CRed f200/E118 CBlue f200/E124 CWhite"
+  },
+  "24": {
+    "source": "E106 Blue/E115 Red f200/E119 Blue f200",
+    "dimmed": "E106 CBlue/E115 CRed f200/E119 CBlue f200"
+  },
+  "25": {
+    "source": "E104 Blue/E122 Aqua fd800",
+    "dimmed": "E104 CBlue/E122 CAqua fd800"
+  },
+  "26": {
+    "source": "E108 Blue/E116 Red f200/E120 Blue f200",
+    "dimmed": "E108 CBlue/E116 CRed f200/E120 CBlue f200"
+  },
+  "27": {
+    "source": "E113 Blue/E117 Red f200/E121 Blue f200/E128 Blue",
+    "dimmed": "E113 CBlue/E117 CRed f200/E121 CBlue f200/E128 CBlue"
+  }
+}

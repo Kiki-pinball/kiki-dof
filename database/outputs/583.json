@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPArrowLeft L8/Brown AL20 AW19 FU200 FD150 SHPDiamondPulse L8/Red AL40 AW19 FU200 FD150 SHPArrowLeft L8/Brown AL60 AW19 FU200 FD150 SHPDiamondPulse L8/Red AL80 AW19 FU200 FD150 SHPArrowLeft L8",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "S2 Pink AL0 AT0 AW100 AH15 L1/E104 Red f200 AL0 AT0 AW100 AH15 L2/E107 Lime f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S2 LPink AL0 AT0 AW100 AH15 L1/E104 LRed f200 AL0 AT0 AW100 AH15 L2/E107 LLime f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "S3 Pink AL0 AT0 AW100 AH15 L1/E103 Red f200 AL0 AT0 AW100 AH15 L2/E108 Lime f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "S3 LPink AL0 AT0 AW100 AH15 L1/E103 LRed f200 AL0 AT0 AW100 AH15 L2/E108 LLime f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "S2 Pink @flshemulo@ L1/E104 Red f200 @flshemulo@ L2/E107 Lime f200 @flshemulo@ L3/S4 Yellow @flshemuli@ L1/E105 Lime f200 @flshemuli@ L2/S5 Yellow @flshemuc@ L1/S6 Yellow @flshemuri@ L1/E106 Lime f200 @flshemuri@ L2/S3 Pink @flshemuro@ L1/E103 Red f200 @flshemuro@ L2/E108 Lime f200 @flshemuro@ L3",
+    "dimmed": "S2 LPink @flshemulo@ L1/E104 LRed f200 @flshemulo@ L2/E107 LLime f200 @flshemulo@ L3/S4 LYellow @flshemuli@ L1/E105 LLime f200 @flshemuli@ L2/S5 LYellow @flshemuc@ L1/S6 LYellow @flshemuri@ L1/E106 LLime f200 @flshemuri@ L2/S3 LPink @flshemuro@ L1/E103 LRed f200 @flshemuro@ L2/E108 LLime f200 @flshemuro@ L3"
+  },
+  "85": {
+    "source": "ON Brown AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBrown AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "23": {
+    "source": "S2 Pink/E104 Red f200/E107 Lime f200",
+    "dimmed": "S2 CPink/E104 CRed f200/E107 CLime f200"
+  },
+  "24": {
+    "source": "S4 Yellow/E105 Lime f200",
+    "dimmed": "S4 CYellow/E105 CLime f200"
+  },
+  "25": {
+    "source": "S5 Yellow",
+    "dimmed": "S5 CYellow"
+  },
+  "26": {
+    "source": "S6 Yellow/E106 Lime f200",
+    "dimmed": "S6 CYellow/E106 CLime f200"
+  },
+  "27": {
+    "source": "S3 Pink/E103 Red f200/E108 Lime f200",
+    "dimmed": "S3 CPink/E103 CRed f200/E108 CLime f200"
+  }
+}

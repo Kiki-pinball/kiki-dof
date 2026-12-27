@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Aqua L8 AT0/Brown L9 AT0 AL0 AW50 BLINK F500 ASDL/Brown L9 AT0 AL50 AW50 BLINK F500 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W26 Blue f200 AL0 AT0 AW100 AH15 L1/W50 Blue f200 AL0 AT0 AW100 AH15 L2/E102 White AL0 AT0 AW100 AH15 L3/E106 White AL0 AT0 AW100 AH15 L4",
+    "dimmed": "W26 LBlue f200 AL0 AT0 AW100 AH15 L1/W50 LBlue f200 AL0 AT0 AW100 AH15 L2/E102 LWhite AL0 AT0 AW100 AH15 L3/E106 LWhite AL0 AT0 AW100 AH15 L4"
+  },
+  "75": {
+    "source": "W51 Blue f200 AL0 AT0 AW100 AH15 L1/E104 White AL0 AT0 AW100 AH15 L2/E105 White AL0 AT0 AW100 AH15 L3/E107 White AL0 AT0 AW100 AH15 L4",
+    "dimmed": "W51 LBlue f200 AL0 AT0 AW100 AH15 L1/E104 LWhite AL0 AT0 AW100 AH15 L2/E105 LWhite AL0 AT0 AW100 AH15 L3/E107 LWhite AL0 AT0 AW100 AH15 L4"
+  },
+  "76": {
+    "source": "W26 Blue f200 @flshemulo@ L1/W50 Blue f200 @flshemulo@ L2/E102 White @flshemulo@ L3/E106 White @flshemulo@ L4/E103 White @flshemuli@ L1/E108 Brown @flshemuli@ L2/E101 White @flshemuc@ L1/E109 Brown @flshemuri@ L1/W51 Blue f200 @flshemuro@ L1/E104 White @flshemuro@ L2/E105 White @flshemuro@ L3/E107 White @flshemuro@ L4",
+    "dimmed": "W26 LBlue f200 @flshemulo@ L1/W50 LBlue f200 @flshemulo@ L2/E102 LWhite @flshemulo@ L3/E106 LWhite @flshemulo@ L4/E103 LWhite @flshemuli@ L1/E108 LBrown @flshemuli@ L2/E101 LWhite @flshemuc@ L1/E109 LBrown @flshemuri@ L1/W51 LBlue f200 @flshemuro@ L1/E104 LWhite @flshemuro@ L2/E105 LWhite @flshemuro@ L3/E107 LWhite @flshemuro@ L4"
+  },
+  "85": {
+    "source": "ON Brown AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBrown AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Aqua AL0 AT0",
+    "dimmed": "ON LAqua AL0 AT0"
+  },
+  "23": {
+    "source": "W26 Blue f200/W50 Blue f200/E102 White/E106 White",
+    "dimmed": "W26 CBlue f200/W50 CBlue f200/E102 CWhite/E106 CWhite"
+  },
+  "24": {
+    "source": "E103 White/E108 Brown",
+    "dimmed": "E103 CWhite/E108 CBrown"
+  },
+  "25": {
+    "source": "E101 White",
+    "dimmed": "E101 CWhite"
+  },
+  "26": {
+    "source": "E109 Brown",
+    "dimmed": "E109 CBrown"
+  },
+  "27": {
+    "source": "W51 Blue f200/E104 White/E105 White/E107 White",
+    "dimmed": "W51 CBlue f200/E104 CWhite/E105 CWhite/E107 CWhite"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "14": {
+    "source": "E130",
+    "normalized": "E130 I60"
+  },
+  "85": {
+    "source": "ON Silver AT0 AL0 AW100 AH100",
+    "dimmed": "ON LSilver AT0 AL0 AW100 AH100"
+  },
+  "23": {
+    "source": "E105 Red/E103 Green FD100/E104 Blue FD100/E131 Magenta/E132 Cyan FD500/E120 Yellow/E121 Blue/E122 Red/E123 Magenta",
+    "dimmed": "E105 CRed/E103 CGreen FD100/E104 CBlue FD100/E131 CMagenta/E132 CCyan FD500/E120 CYellow/E121 CBlue/E122 CRed/E123 CMagenta"
+  },
+  "24": {
+    "source": "E105 Red/E103 Green FD200/E104 Blue FD200/E131 Magenta/E132 Cyan FD400/E120 Yellow/E121 Blue/E122 Red/E123 Magenta",
+    "dimmed": "E105 CRed/E103 CGreen FD200/E104 CBlue FD200/E131 CMagenta/E132 CCyan FD400/E120 CYellow/E121 CBlue/E122 CRed/E123 CMagenta"
+  },
+  "25": {
+    "source": "E105 Red/E103 Green FD300/E104 Blue FD300/E131 Magenta/E132 Cyan FD300/E120 Yellow/E121 Blue/E122 Red/E123 Magenta/E124 Orange/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "dimmed": "E105 CRed/E103 CGreen FD300/E104 CBlue FD300/E131 CMagenta/E132 CCyan FD300/E120 CYellow/E121 CBlue/E122 CRed/E123 CMagenta/E124 COrange/E130 CRed/E131 CMagenta/E133 CGreen/E134 CBrown"
+  },
+  "26": {
+    "source": "E105 Red/E103 Green FD200/E104 Blue FD200/E131 Magenta/E132 Cyan FD200/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "dimmed": "E105 CRed/E103 CGreen FD200/E104 CBlue FD200/E131 CMagenta/E132 CCyan FD200/E130 CRed/E131 CMagenta/E133 CGreen/E134 CBrown"
+  },
+  "27": {
+    "source": "E105 Red/E103 Green FD100/E104 Blue FD100/E131 Magenta/E132 Cyan FD100/E130 Red/E131 Magenta/E133 Green/E134 Brown",
+    "dimmed": "E105 CRed/E103 CGreen FD100/E104 CBlue FD100/E131 CMagenta/E132 CCyan FD100/E130 CRed/E131 CMagenta/E133 CGreen/E134 CBrown"
+  }
+}

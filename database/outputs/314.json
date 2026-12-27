@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPBox4 L11/Green AL20 AW19 FU200 FD150 SHPFillTopBottom L11/Red AL40 AW19 FU200 FD150 SHPBox4 L11/Green AL60 AW19 FU200 FD150 SHPFillTopBottom L11/Red AL80 AW19 FU200 FD150 SHPBox4 L11",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "E103 Red AL0 AT0 AW100 AH15 L1/E105 Red AL0 AT0 AW100 AH15 L2/E111 Red AL0 AT0 AW100 AH15 L3/E116 Red AL0 AT0 AW100 AH15 L4/E121 Red AL0 AT0 AW100 AH15 L5/E123 Green AL0 AT0 AW100 AH15 L6",
+    "dimmed": "E103 LRed AL0 AT0 AW100 AH15 L1/E105 LRed AL0 AT0 AW100 AH15 L2/E111 LRed AL0 AT0 AW100 AH15 L3/E116 LRed AL0 AT0 AW100 AH15 L4/E121 LRed AL0 AT0 AW100 AH15 L5/E123 LGreen AL0 AT0 AW100 AH15 L6"
+  },
+  "75": {
+    "source": "E104 Red AL0 AT0 AW100 AH15 L1/E106 Red AL0 AT0 AW100 AH15 L2/E115 Red AL0 AT0 AW100 AH15 L3/E120 Red AL0 AT0 AW100 AH15 L4/E122 Red AL0 AT0 AW100 AH15 L5/E124 Green AL0 AT0 AW100 AH15 L6",
+    "dimmed": "E104 LRed AL0 AT0 AW100 AH15 L1/E106 LRed AL0 AT0 AW100 AH15 L2/E115 LRed AL0 AT0 AW100 AH15 L3/E120 LRed AL0 AT0 AW100 AH15 L4/E122 LRed AL0 AT0 AW100 AH15 L5/E124 LGreen AL0 AT0 AW100 AH15 L6"
+  },
+  "76": {
+    "source": "E103 Red @flshemulo@ L1/E105 Red @flshemulo@ L2/E111 Red @flshemulo@ L3/E116 Red @flshemulo@ L4/E121 Red @flshemulo@ L5/E123 Green @flshemulo@ L6/E103 Green @flshemuli@ L1/E105 Green @flshemuli@ L2/E112 Green @flshemuli@ L3/E117 Green @flshemuli@ L4/E129 Red @flshemuli@ L5/E113 Green @flshemuc@ L1/E118 Green @flshemuc@ L2/E128 Red @flshemuc@ L3/E104 Green @flshemuri@ L1/E106 Green @flshemuri@ L2/E114 Green @flshemuri@ L3/E119 Green @flshemuri@ L4/E127 Red @flshemuri@ L5/E104 Red @flshemuro@ L1/E106 Red @flshemuro@ L2/E115 Red @flshemuro@ L3/E120 Red @flshemuro@ L4/E122 Red @flshemuro@ L5/E124 Green @flshemuro@ L6",
+    "dimmed": "E103 LRed @flshemulo@ L1/E105 LRed @flshemulo@ L2/E111 LRed @flshemulo@ L3/E116 LRed @flshemulo@ L4/E121 LRed @flshemulo@ L5/E123 LGreen @flshemulo@ L6/E103 LGreen @flshemuli@ L1/E105 LGreen @flshemuli@ L2/E112 LGreen @flshemuli@ L3/E117 LGreen @flshemuli@ L4/E129 LRed @flshemuli@ L5/E113 LGreen @flshemuc@ L1/E118 LGreen @flshemuc@ L2/E128 LRed @flshemuc@ L3/E104 LGreen @flshemuri@ L1/E106 LGreen @flshemuri@ L2/E114 LGreen @flshemuri@ L3/E119 LGreen @flshemuri@ L4/E127 LRed @flshemuri@ L5/E104 LRed @flshemuro@ L1/E106 LRed @flshemuro@ L2/E115 LRed @flshemuro@ L3/E120 LRed @flshemuro@ L4/E122 LRed @flshemuro@ L5/E124 LGreen @flshemuro@ L6"
+  },
+  "85": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Green AL0 AT0",
+    "dimmed": "ON LGreen AL0 AT0"
+  },
+  "23": {
+    "source": "E103 Red/E105 Red/E111 Red/E116 Red/E121 Red/E123 Green",
+    "dimmed": "E103 CRed/E105 CRed/E111 CRed/E116 CRed/E121 CRed/E123 CGreen"
+  },
+  "24": {
+    "source": "E103 Green/E105 Green/E112 Green/E117 Green/E129 Red",
+    "dimmed": "E103 CGreen/E105 CGreen/E112 CGreen/E117 CGreen/E129 CRed"
+  },
+  "25": {
+    "source": "E113 Green/E118 Green/E128 Red",
+    "dimmed": "E113 CGreen/E118 CGreen/E128 CRed"
+  },
+  "26": {
+    "source": "E104 Green/E106 Green/E114 Green/E119 Green/E127 Red",
+    "dimmed": "E104 CGreen/E106 CGreen/E114 CGreen/E119 CGreen/E127 CRed"
+  },
+  "27": {
+    "source": "E104 Red/E106 Red/E115 Red/E120 Red/E122 Red/E124 Green",
+    "dimmed": "E104 CRed/E106 CRed/E115 CRed/E120 CRed/E122 CRed/E124 CGreen"
+  }
+}

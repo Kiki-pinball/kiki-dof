@@ -1,0 +1,30 @@
+{
+  "id": 635,
+  "display": "Bell Ringer",
+  "xml": "Bell Ringer",
+  "rom": "bellring",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "12": "S29",
+    "14": "S30",
+    "17": "S28",
+    "19": "S23 300/S30 300",
+    "28": "ON Blue",
+    "29": "ON",
+    "30": "W10 10000",
+    "31": "ON Yellow",
+    "35": "S29",
+    "62": "S23",
+    "72": "ON Yellow",
+    "82": "S23 @strblft@ 300 L0/S30 @strblft@ 300 L1/S23 @strbrgt@ 300 L0/S30 @strbrgt@ 300 L1",
+    "83": "W10 Blue AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/W10 Blue AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19",
+    "85": "ON Blue AT0 AL0 AW100 AH100",
+    "87": "Blue L7 AT0 APCYellow",
+    "96": "ON Yellow AL0 AT0",
+    "118": "W10 Blue AT0 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F100 L-19/W10 Blue AT85 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F100 L-19"
+  }
+}

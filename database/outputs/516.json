@@ -1,0 +1,68 @@
+{
+  "81": {
+    "source": "E304 #FFA500FF 1000 FU500 FD500 AS200 ADU L2/",
+    "normalized": "E304 #FFA500FF 1000 FU500 FD500 AS200 ADU L2",
+    "dimmed": "E304 #FFA50070 1000 FU500 FD500 AS200 ADU L2"
+  },
+  "87": {
+    "source": "Light_sea_green AL0 AW19 FU200 FD150 SHPFillLeftRight L7/Yellow AL20 AW19 FU200 FD150 SHPRoundAndRound L7/Light_sea_green AL40 AW19 FU200 FD150 SHPFillLeftRight L7/Yellow AL60 AW19 FU200 FD150 SHPRoundAndRound L7/Light_sea_green AL80 AW19 FU200 FD150 SHPFillLeftRight L7",
+    "normalized": "0,0,0"
+  },
+  "117": {
+    "source": "E304 #FFA500FF 1000 FU500 FD500 AS200 ADU L2/",
+    "normalized": "E304 #FFA500FF 1000 FU500 FD500 AS200 ADU L2",
+    "dimmed": "E304 #FFA50070 1000 FU500 FD500 AS200 ADU L2"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W42 Yellow f200 AL0 AT0 AW100 AH15 L1/W43 Yellow f200 AL0 AT0 AW100 AH15 L2/W74 Yellow f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W42 LYellow f200 AL0 AT0 AW100 AH15 L1/W43 LYellow f200 AL0 AT0 AW100 AH15 L2/W74 LYellow f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "W16 White AL0 AT0 AW100 AH15 L1/W53 Yellow f200 AL0 AT0 AW100 AH15 L2/W54 Yellow f200 AL0 AT0 AW100 AH15 L3/W72 Yellow f200 AL0 AT0 AW100 AH15 L4/E102 Yellow AL0 AT0 AW100 AH15 L5",
+    "dimmed": "W16 LWhite AL0 AT0 AW100 AH15 L1/W53 LYellow f200 AL0 AT0 AW100 AH15 L2/W54 LYellow f200 AL0 AT0 AW100 AH15 L3/W72 LYellow f200 AL0 AT0 AW100 AH15 L4/E102 LYellow AL0 AT0 AW100 AH15 L5"
+  },
+  "76": {
+    "source": "W42 Yellow f200 @flshemulo@ L1/W43 Yellow f200 @flshemulo@ L2/W74 Yellow f200 @flshemulo@ L3/W45 Yellow f200 @flshemuli@ L1/W75 Yellow f200 @flshemuli@ L2/E104 Yellow f200 @flshemuli@ L3/E101 Yellow @flshemuc@ L1/W44 Yellow f200 @flshemuri@ L1/W62 Yellow f200 @flshemuri@ L2/W64 Blue f200 @flshemuri@ L3/E103 Yellow @flshemuri@ L4/W16 White @flshemuro@ L1/W53 Yellow f200 @flshemuro@ L2/W54 Yellow f200 @flshemuro@ L3/W72 Yellow f200 @flshemuro@ L4/E102 Yellow @flshemuro@ L5",
+    "dimmed": "W42 LYellow f200 @flshemulo@ L1/W43 LYellow f200 @flshemulo@ L2/W74 LYellow f200 @flshemulo@ L3/W45 LYellow f200 @flshemuli@ L1/W75 LYellow f200 @flshemuli@ L2/E104 LYellow f200 @flshemuli@ L3/E101 LYellow @flshemuc@ L1/W44 LYellow f200 @flshemuri@ L1/W62 LYellow f200 @flshemuri@ L2/W64 LBlue f200 @flshemuri@ L3/E103 LYellow @flshemuri@ L4/W16 LWhite @flshemuro@ L1/W53 LYellow f200 @flshemuro@ L2/W54 LYellow f200 @flshemuro@ L3/W72 LYellow f200 @flshemuro@ L4/E102 LYellow @flshemuro@ L5"
+  },
+  "83": {
+    "source": "E303 #D2B48CFF 1000 FD300 AL05 AW10 SHPLetterR L1/E303 #D2B48CFF 1000 FD300 AL20 AW10 SHPLetterA L1/E303 #D2B48CFF 1000 FD300 AL35 AW10 SHPLetterC L1/E303 #D2B48CFF 1000 FD300 AL50 AW10 SHPLetterK L1/E303 #D2B48CFF 1000 FD300 AL65 AW10 SHPApostrophe L1/E303 #D2B48CFF 1000 FD300 AL70 AW10 SHPLetterE L1/E303 #D2B48CFF 1000 FD300 AL85 AW10 SHPLetterM L1/   ",
+    "dimmed": "E303 #D2B48C70 1000 FD300 AL05 AW10 SHPLetterR L1/E303 #D2B48C70 1000 FD300 AL20 AW10 SHPLetterA L1/E303 #D2B48C70 1000 FD300 AL35 AW10 SHPLetterC L1/E303 #D2B48C70 1000 FD300 AL50 AW10 SHPLetterK L1/E303 #D2B48C70 1000 FD300 AL65 AW10 SHPApostrophe L1/E303 #D2B48C70 1000 FD300 AL70 AW10 SHPLetterE L1/E303 #D2B48C70 1000 FD300 AL85 AW10 SHPLetterM L1/"
+  },
+  "85": {
+    "source": "ON Light_sea_green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LLight_sea_green AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "118": {
+    "source": "E303 #D2B48CFF 1000 FD300 AL05 AW10 SHPLetterR L1/E303 #D2B48CFF 1000 FD300 AL20 AW10 SHPLetterA L1/E303 #D2B48CFF 1000 FD300 AL35 AW10 SHPLetterC L1/E303 #D2B48CFF 1000 FD300 AL50 AW10 SHPLetterK L1/E303 #D2B48CFF 1000 FD300 AL65 AW10 SHPApostrophe L1/E303 #D2B48CFF 1000 FD300 AL70 AW10 SHPLetterE L1/E303 #D2B48CFF 1000 FD300 AL85 AW10 SHPLetterM L1/   ",
+    "dimmed": "E303 #D2B48C70 1000 FD300 AL05 AW10 SHPLetterR L1/E303 #D2B48C70 1000 FD300 AL20 AW10 SHPLetterA L1/E303 #D2B48C70 1000 FD300 AL35 AW10 SHPLetterC L1/E303 #D2B48C70 1000 FD300 AL50 AW10 SHPLetterK L1/E303 #D2B48C70 1000 FD300 AL65 AW10 SHPApostrophe L1/E303 #D2B48C70 1000 FD300 AL70 AW10 SHPLetterE L1/E303 #D2B48C70 1000 FD300 AL85 AW10 SHPLetterM L1/"
+  },
+  "23": {
+    "source": "W42 Yellow f200/W43 Yellow f200/W74 Yellow f200/E105 Light_sea_green",
+    "dimmed": "W42 CYellow f200/W43 CYellow f200/W74 CYellow f200/E105 CLight_sea_green"
+  },
+  "24": {
+    "source": "W45 Yellow f200/W75 Yellow f200/E104 Yellow f200/E101 Yellow",
+    "dimmed": "W45 CYellow f200/W75 CYellow f200/E104 CYellow f200/E101 CYellow"
+  },
+  "25": {
+    "source": "E102 Yellow",
+    "dimmed": "E102 CYellow"
+  },
+  "26": {
+    "source": "W44 Yellow f200/W62 Yellow f200/W64 Blue f200/E103 Yellow",
+    "dimmed": "W44 CYellow f200/W62 CYellow f200/W64 CBlue f200/E103 CYellow"
+  },
+  "27": {
+    "source": "W53 Yellow f200/W54 Yellow f200/W72 Yellow f200/E106 Light_sea_green",
+    "dimmed": "W53 CYellow f200/W54 CYellow f200/W72 CYellow f200/E106 CLight_sea_green"
+  }
+}

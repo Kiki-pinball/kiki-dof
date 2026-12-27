@@ -1,0 +1,13 @@
+{
+  "id": 1353,
+  "display": "Monte Carlo (Bally 1973)",
+  "xml": "Monte Carlo (Bally 1973)",
+  "rom": "montecarlo_1973",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "dof-studio-community",
+  "private": true,
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  },
+  "scripts": {
+    "check": "node build.mjs --check",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test.cjs && node migration.cjs && node database-test.mjs"
+  }
+}

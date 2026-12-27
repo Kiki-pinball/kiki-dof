@@ -1,0 +1,13 @@
+{
+  "id": 882,
+  "display": "FP: Strip Joker Poker (Ultimate)",
+  "xml": "FP: Strip Joker Poker (Ultimate)",
+  "rom": "fp_sjp_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

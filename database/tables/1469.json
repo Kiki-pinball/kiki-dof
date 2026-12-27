@@ -1,0 +1,13 @@
+{
+  "id": 1469,
+  "display": "Killer Klowns",
+  "xml": "Killer Klowns",
+  "rom": "KKlowns",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

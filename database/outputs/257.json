@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Orange L7 AT0/Green L8 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S2",
+    "normalized": "S2 I60"
+  },
+  "74": {
+    "source": "E101 Blue AL0 AT0 AW100 AH15 L1/E105 Green f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E101 LBlue AL0 AT0 AW100 AH15 L1/E105 LGreen f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "E102 Red AL0 AT0 AW100 AH15 L1/E106 Green f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E102 LRed AL0 AT0 AW100 AH15 L1/E106 LGreen f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "E101 Blue @flshemulo@ L1/E105 Green f200 @flshemulo@ L2/E103 Green @flshemuli@ L1/E107 Cyan f200 @flshemuli@ L2/E109 Orange f200 @flshemuli@ L3/W30 Orange f200 @flshemuc@ L1/E104 Green @flshemuri@ L1/E108 Cyan f200 @flshemuri@ L2/E110 Orange f200 @flshemuri@ L3/E102 Red @flshemuro@ L1/E106 Green f200 @flshemuro@ L2",
+    "dimmed": "E101 LBlue @flshemulo@ L1/E105 LGreen f200 @flshemulo@ L2/E103 LGreen @flshemuli@ L1/E107 LCyan f200 @flshemuli@ L2/E109 LOrange f200 @flshemuli@ L3/W30 LOrange f200 @flshemuc@ L1/E104 LGreen @flshemuri@ L1/E108 LCyan f200 @flshemuri@ L2/E110 LOrange f200 @flshemuri@ L3/E102 LRed @flshemuro@ L1/E106 LGreen f200 @flshemuro@ L2"
+  },
+  "85": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Green AL0 AT0",
+    "dimmed": "ON LGreen AL0 AT0"
+  },
+  "23": {
+    "source": "E101 Blue/E105 Green f200",
+    "dimmed": "E101 CBlue/E105 CGreen f200"
+  },
+  "24": {
+    "source": "E103 Green/E107 Cyan f200/E109 Orange f200",
+    "dimmed": "E103 CGreen/E107 CCyan f200/E109 COrange f200"
+  },
+  "25": {
+    "source": "W30 Orange f200",
+    "dimmed": "W30 COrange f200"
+  },
+  "26": {
+    "source": "E104 Green/E108 Cyan f200/E110 Orange f200",
+    "dimmed": "E104 CGreen/E108 CCyan f200/E110 COrange f200"
+  },
+  "27": {
+    "source": "E102 Red/E106 Green f200",
+    "dimmed": "E102 CRed/E106 CGreen f200"
+  }
+}

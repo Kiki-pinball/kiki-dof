@@ -1,0 +1,46 @@
+{
+  "devices": [
+    {
+      "name": "Ledwiz 1",
+      "outputs": 32,
+      "controller_id": 1,
+      "assignments": {
+        "1": 1,
+        "2": 2,
+        "3": 8,
+        "4": 9,
+        "5": 14,
+        "6": 15,
+        "7": 32,
+        "8": 33,
+        "9": 25,
+        "12": 19,
+        "13": 69,
+        "14": 62,
+        "16": 31,
+        "19": 16,
+        "32": 30
+      }
+    }
+  ],
+  "variables": {
+    "pwm": true,
+    "flashers": 2,
+    "contactors": 3,
+    "no_feedback": false,
+    "fan_min": 1,
+    "fan_max": 48,
+    "shaker_min": 1,
+    "shaker_max": 48,
+    "targets_duration": 60,
+    "targets_intensity": 48,
+    "drop_targets_duration": 60,
+    "drop_targets_intensity": 48,
+    "alpha_rgb_channel": "FF",
+    "alpha_rgb_mx_channel": "FF",
+    "alpha_strobe_mx_channel": "FF",
+    "front_no_blink": false,
+    "strobe_intensity": 48
+  },
+  "mx": []
+}

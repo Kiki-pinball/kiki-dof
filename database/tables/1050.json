@@ -1,0 +1,13 @@
+{
+  "id": 1050,
+  "display": "FP: Ever after High",
+  "xml": "FP: Ever after High",
+  "rom": "fp_everafterhigh",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

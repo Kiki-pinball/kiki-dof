@@ -1,0 +1,29 @@
+{
+  "id": 1601,
+  "display": "O Gaucho (LTD do Brasil 1975)",
+  "xml": "O Gaucho (LTD do Brasil 1975)",
+  "rom": "ogaucho",
+  "aliases": [],
+  "rules": {
+    "1": "E123 blink fu600 fd500",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E120",
+    "10": "E108",
+    "11": "E107",
+    "12": "E109",
+    "14": "E122",
+    "17": "E103",
+    "18": "E104",
+    "25": "E124 red",
+    "28": "ON Pale_turquoise",
+    "29": "ON",
+    "31": "ON Dark_red ",
+    "36": "E107",
+    "37": "E108",
+    "38": "E109",
+    "69": "E131",
+    "70": "E132",
+    "72": "ON Dark_red "
+  }
+}

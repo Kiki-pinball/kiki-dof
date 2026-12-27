@@ -1,0 +1,13 @@
+{
+  "id": 940,
+  "display": "Ghostbusters LE",
+  "xml": "Ghostbusters LE",
+  "rom": "spagb_100",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1420,
+  "display": "Borderlands Vault Hunter",
+  "xml": "Borderlands Vault Hunter",
+  "rom": "fx_vaulthunter",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

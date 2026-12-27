@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E128",
+    "normalized": "E128 I60"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "20": {
+    "source": "E103 Cyan W200/E124 Olive_drab W300/E121|E123 Royal_blue/E112|E113|E114 Olive_drab/E116 Light_sea_green FD400/E106 Pale_green/E108 Dodger_blue",
+    "dimmed": "E103 CCyan W200/E124 COlive_drab W300/E121|E123 CRoyal_blue/E112|E113|E114 COlive_drab/E116 CLight_sea_green FD400/E106 CPale_green/E108 CDodger_blue"
+  },
+  "21": {
+    "source": "E103 Cyan W100/E124 Olive_drab/E121|E123 Royal_blue W300/E112|E113|E114 Brown/E116|E117 Light_sea_green FD400/E106 Deep_sky_blue/E108 Spring_green",
+    "dimmed": "E103 CCyan W100/E124 COlive_drab/E121|E123 CRoyal_blue W300/E112|E113|E114 CBrown/E116|E117 CLight_sea_green FD400/E106 CDeep_sky_blue/E108 CSpring_green"
+  },
+  "22": {
+    "source": "E103 Cyan/E124 Olive_drab W300/E121|E123 Royal_blue/E112|E113|E114 Olive_drab/E117 Light_sea_green FD400/E106 Pale_green/E108 Dodger_blue",
+    "dimmed": "E103 CCyan/E124 COlive_drab W300/E121|E123 CRoyal_blue/E112|E113|E114 COlive_drab/E117 CLight_sea_green FD400/E106 CPale_green/E108 CDodger_blue"
+  },
+  "23": {
+    "source": "E103 Cyan W200/E124 Olive_drab/E121|E123 Royal_blue/E112|E113|E114 Olive_drab/E116 Light_sea_green FD400/E106 Pale_green/E108 Dodger_blue",
+    "dimmed": "E103 CCyan W200/E124 COlive_drab/E121|E123 CRoyal_blue/E112|E113|E114 COlive_drab/E116 CLight_sea_green FD400/E106 CPale_green/E108 CDodger_blue"
+  },
+  "24": {
+    "source": "E103 Cyan W150/E124 Olive_drab W200/E121|E123 Royal_blue W200/E112|E113|E114 Brown/E116 Light_sea_green FD400/E106 Deep_sky_blue/E108 Spring_green",
+    "dimmed": "E103 CCyan W150/E124 COlive_drab W200/E121|E123 CRoyal_blue W200/E112|E113|E114 CBrown/E116 CLight_sea_green FD400/E106 CDeep_sky_blue/E108 CSpring_green"
+  },
+  "25": {
+    "source": "E103 Cyan W100/E124 Olive_drab W400/E121|E123 Royal_blue W400/E112|E113|E114 Olive_drab/E116|E117 Light_sea_green FD400/E106 Pale_green/E108 Dodger_blue",
+    "dimmed": "E103 CCyan W100/E124 COlive_drab W400/E121|E123 CRoyal_blue W400/E112|E113|E114 COlive_drab/E116|E117 CLight_sea_green FD400/E106 CPale_green/E108 CDodger_blue"
+  },
+  "26": {
+    "source": "E103 Cyan W50/E124 Olive_drab W200/E121|E123 Royal_blue W200/E112|E113|E114 Brown/E117 Light_sea_green FD400/E106 Deep_sky_blue/E108 Spring_green",
+    "dimmed": "E103 CCyan W50/E124 COlive_drab W200/E121|E123 CRoyal_blue W200/E112|E113|E114 CBrown/E117 CLight_sea_green FD400/E106 CDeep_sky_blue/E108 CSpring_green"
+  },
+  "27": {
+    "source": "E103 Cyan/E124 Olive_drab/E121|E123 Royal_blue/E112|E113|E114 Olive_drab/E117 Light_sea_green FD400/E106 Pale_green/E108 Dodger_blue",
+    "dimmed": "E103 CCyan/E124 COlive_drab/E121|E123 CRoyal_blue/E112|E113|E114 COlive_drab/E117 CLight_sea_green FD400/E106 CPale_green/E108 CDodger_blue"
+  }
+}

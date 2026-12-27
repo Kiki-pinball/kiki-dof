@@ -1,0 +1,42 @@
+{
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "1": {
+    "source": "E323 Blink fu500 fd600",
+    "normalized": "E323 Blink"
+  },
+  "20": {
+    "source": "E378 Yellow 150/E379 Yellow 300/E380 Blue 150/E381 Blue 300",
+    "dimmed": "E378 CYellow 150/E379 CYellow 300/E380 CBlue 150/E381 CBlue 300"
+  },
+  "21": {
+    "source": "E397 Red 300/E372 Red 800/E366 Green 800/E387 Light_blue 800/E391 Orange 800",
+    "dimmed": "E397 CRed 300/E372 CRed 800/E366 CGreen 800/E387 CLight_blue 800/E391 COrange 800"
+  },
+  "22": {
+    "source": "E376 Yellow 150/E377 Yellow 300/E382 Blue 150/E383 Blue 300",
+    "dimmed": "E376 CYellow 150/E377 CYellow 300/E382 CBlue 150/E383 CBlue 300"
+  },
+  "23": {
+    "source": "E380 Blue 150/E381 Blue 300",
+    "dimmed": "E380 CBlue 150/E381 CBlue 300"
+  },
+  "24": {
+    "source": "E378 Yellow 150/E379 Yellow 300/E374 White 200",
+    "dimmed": "E378 CYellow 150/E379 CYellow 300/E374 CWhite 200"
+  },
+  "25": {
+    "source": "E397 Red 300/E372 Red 800/E366 Green 800/E387 Light_blue 800/E391 Orange 800",
+    "dimmed": "E397 CRed 300/E372 CRed 800/E366 CGreen 800/E387 CLight_blue 800/E391 COrange 800"
+  },
+  "26": {
+    "source": "E376 Yellow 150/E377 Yellow 300/E375 White 200",
+    "dimmed": "E376 CYellow 150/E377 CYellow 300/E375 CWhite 200"
+  },
+  "27": {
+    "source": "E382 Blue 150/E383 Blue 300",
+    "dimmed": "E382 CBlue 150/E383 CBlue 300"
+  }
+}

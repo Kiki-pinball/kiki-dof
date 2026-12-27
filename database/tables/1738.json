@@ -1,0 +1,30 @@
+{
+  "id": 1738,
+  "display": "Curling (Rally 1965)",
+  "xml": "Curling (Rally 1965)",
+  "rom": "Curling1965",
+  "aliases": [],
+  "rules": {
+    "1": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E109",
+    "11": "E108",
+    "12": "E110",
+    "14": "E111",
+    "17": "E103",
+    "18": "E104",
+    "23": "E201 Red/E250 Blue/E206 Blue",
+    "24": "E212 Yellow/E250 Cyan/E108 Blue/E207 Red/E103 Violet",
+    "25": "E204 Yellow/E203 Red/E250 Blue/E109 Red",
+    "26": "E213 Yellow/E250 Cyan/E110 Blue/E208 Yellow/E104 Violet",
+    "27": "E202 Red/E250 Blue/E209 Green",
+    "28": "ON Red",
+    "36": "E108",
+    "37": "E109",
+    "38": "E110",
+    "76": "E201 Red @flshemulo@ L0/E250 Blue @flshemulo@ L1/E206 Blue @flshemulo@ L2/E212 Yellow @flshemuli@ L3/E250 Cyan @flshemuli@ L4/E108 Blue @flshemuli@ L5/E207 Red @flshemuli@ L6/E103 Violet @flshemuli@ L7/E204 Yellow @flshemuc@ L8/E203 Red @flshemuc@ L9/E250 Blue @flshemuc@ L10/E109 Red @flshemuc@ L11/E213 Yellow @flshemuri@ L12/E250 Cyan @flshemuri@ L13/E110 Blue @flshemuri@ L14/E208 Yellow @flshemuri@ L15/E104 Violet @flshemuri@ L16/E202 Red @flshemuro@ L17/E250 Blue @flshemuro@ L18/E209 Green @flshemuro@ L19",
+    "85": "ON Red AT0 AL0 AW100 AH100",
+    "103": "E301"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "87": {
+    "source": "Yellow L9 AT0/Medium_orchid L10 AT0 AL0 AW50 BLINK F500 ASDL/Medium_orchid L10 AT0 AL50 AW50 BLINK F500 ASDR",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S15",
+    "normalized": "S15 I60"
+  },
+  "2": {
+    "source": "E105 Blink fu500 fd600",
+    "normalized": "E105 Blink"
+  },
+  "74": {
+    "source": "W5 Purple f200 AL0 AT0 AW100 AH15 L1/W17 Yellow f200 AL0 AT0 AW100 AH15 L2/W32 Purple f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W5 LPurple f200 AL0 AT0 AW100 AH15 L1/W17 LYellow f200 AL0 AT0 AW100 AH15 L2/W32 LPurple f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "75": {
+    "source": "E103 Yellow f200 AL0 AT0 AW100 AH15 L1/W24 Dark_blue f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "E103 LYellow f200 AL0 AT0 AW100 AH15 L1/W24 LDark_blue f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "W5 Purple f200 @flshemulo@ L1/W17 Yellow f200 @flshemulo@ L2/W32 Purple f200 @flshemulo@ L3/S12 Dark_red @flshemuli@ L1/W14 Purple f200 @flshemuli@ L2/E101 Magenta @flshemuli@ L3/E104 Yellow f200 @flshemuli@ L4/S13 Dark_red @flshemuc@ L1/W8 Medium_violet_red 60 fd800 @flshemuc@ L2/S14 Dark_red @flshemuri@ L1/W13 Yellow f200 @flshemuri@ L2/W28 Pink f200 @flshemuri@ L3/E102 Magenta @flshemuri@ L4/E103 Yellow f200 @flshemuro@ L1/W24 Dark_blue f200 @flshemuro@ L2",
+    "dimmed": "W5 LPurple f200 @flshemulo@ L1/W17 LYellow f200 @flshemulo@ L2/W32 LPurple f200 @flshemulo@ L3/S12 LDark_red @flshemuli@ L1/W14 LPurple f200 @flshemuli@ L2/E101 LMagenta @flshemuli@ L3/E104 LYellow f200 @flshemuli@ L4/S13 LDark_red @flshemuc@ L1/W8 LMedium_violet_red 60 fd800 @flshemuc@ L2/S14 LDark_red @flshemuri@ L1/W13 LYellow f200 @flshemuri@ L2/W28 LPink f200 @flshemuri@ L3/E102 LMagenta @flshemuri@ L4/E103 LYellow f200 @flshemuro@ L1/W24 LDark_blue f200 @flshemuro@ L2"
+  },
+  "80": {
+    "source": "W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5/W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5/W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5"
+  },
+  "81": {
+    "source": "E105 Medium_orchid L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E105 Yellow L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "E105 LMedium_orchid L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E105 LYellow L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Medium_orchid AL0 AT0",
+    "dimmed": "ON LMedium_orchid AL0 AT0"
+  },
+  "116": {
+    "source": "W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5/W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5/W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5"
+  },
+  "117": {
+    "source": "E105 Medium_orchid L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E105 Yellow L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/W8 Medium_violet_red AT80 AH20 AL0 AW100 700 5",
+    "dimmed": "E105 LMedium_orchid L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E105 LYellow L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/W8 LMedium_violet_red AT80 AH20 AL0 AW100 700 5"
+  },
+  "23": {
+    "source": "W5 Purple f200/W17 Yellow f200/W32 Purple f200",
+    "dimmed": "W5 CPurple f200/W17 CYellow f200/W32 CPurple f200"
+  },
+  "24": {
+    "source": "S12 Dark_red/W14 Purple f200/E101 Magenta/E104 Yellow f200",
+    "dimmed": "S12 CDark_red/W14 CPurple f200/E101 CMagenta/E104 CYellow f200"
+  },
+  "25": {
+    "source": "S13 Dark_red/W8 Medium_violet_red 60 fd800",
+    "dimmed": "S13 CDark_red/W8 CMedium_violet_red 60 fd800"
+  },
+  "26": {
+    "source": "S14 Dark_red/W13 Yellow f200/W28 Pink f200/E102 Magenta",
+    "dimmed": "S14 CDark_red/W13 CYellow f200/W28 CPink f200/E102 CMagenta"
+  },
+  "27": {
+    "source": "E103 Yellow f200/W24 Dark_blue f200",
+    "dimmed": "E103 CYellow f200/W24 CDark_blue f200"
+  }
+}

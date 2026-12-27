@@ -1,0 +1,38 @@
+{
+  "14": {
+    "source": "E313",
+    "normalized": "E313 I60"
+  },
+  "1": {
+    "source": "E235 Blink fu500 fd600",
+    "normalized": "E235 Blink"
+  },
+  "85": {
+    "source": "ON yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON Lyellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON yellow AL0 AT0",
+    "dimmed": "ON Lyellow AL0 AT0"
+  },
+  "23": {
+    "source": "E220 Yellow/E225 red/E234 white",
+    "dimmed": "E220 CYellow/E225 Cred/E234 Cwhite"
+  },
+  "24": {
+    "source": "E221 yellow/E226 red/E229 blue",
+    "dimmed": "E221 Cyellow/E226 Cred/E229 Cblue"
+  },
+  "25": {
+    "source": "E222 red/E230 blue/E232 white",
+    "dimmed": "E222 Cred/E230 Cblue/E232 Cwhite"
+  },
+  "26": {
+    "source": "E223 yellow/E227 red/E231 blue",
+    "dimmed": "E223 Cyellow/E227 Cred/E231 Cblue"
+  },
+  "27": {
+    "source": "E224 yellow/E228 red/E233 white",
+    "dimmed": "E224 Cyellow/E228 Cred/E233 Cwhite"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPFillTopBottom L0/Green AL20 AW19 FU200 FD150 SHPBox4 L0/Red AL40 AW19 FU200 FD150 SHPFillTopBottom L0/Green AL60 AW19 FU200 FD150 SHPBox4 L0/Red AL80 AW19 FU200 FD150 SHPFillTopBottom L0",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E111",
+    "normalized": "E111 I60"
+  },
+  "74": {
+    "source": "E115 Green 1500 AL0 AT0 AW100 AH15 L1 ASDD ASS400/E114 Red 1500 AL0 AT0 AW100 AH15 L2 ASDD ASS400/E116 Blue 1500 AL0 AT0 AW100 AH15 L3 ASDD ASS400",
+    "dimmed": "E115 LGreen 1500 AL0 AT0 AW100 AH15 L1 ASDD ASS400/E114 LRed 1500 AL0 AT0 AW100 AH15 L2 ASDD ASS400/E116 LBlue 1500 AL0 AT0 AW100 AH15 L3 ASDD ASS400"
+  },
+  "75": {
+    "source": "E115 Green 1500 AL0 AT0 AW100 AH15 L1 ASDD ASS400/E114 Red 1500 AL0 AT0 AW100 AH15 L2 ASDD ASS400/E116 Blue 1500 AL0 AT0 AW100 AH15 L3 ASDD ASS400",
+    "dimmed": "E115 LGreen 1500 AL0 AT0 AW100 AH15 L1 ASDD ASS400/E114 LRed 1500 AL0 AT0 AW100 AH15 L2 ASDD ASS400/E116 LBlue 1500 AL0 AT0 AW100 AH15 L3 ASDD ASS400"
+  },
+  "76": {
+    "source": "E115 Green 1500 @flshemulo@ L1/E114 Red 1500 @flshemulo@ L2/E116 Blue 1500 @flshemulo@ L3/E115 Green 1500 @flshemuli@ L1/E114 Red 1500 @flshemuli@ L2/E116 Blue 1500 @flshemuli@ L3/E115 Green 1500 @flshemuc@ L1/E114 Red 1500 @flshemuc@ L2/E116 Blue 1500 @flshemuc@ L3/E115 Green 1500 @flshemuri@ L1/E114 Red 1500 @flshemuri@ L2/E116 Blue 1500 @flshemuri@ L3/E115 Green 1500 @flshemuro@ L1/E114 Red 1500 @flshemuro@ L2/E116 Blue 1500 @flshemuro@ L3",
+    "dimmed": "E115 LGreen 1500 @flshemulo@ L1/E114 LRed 1500 @flshemulo@ L2/E116 LBlue 1500 @flshemulo@ L3/E115 LGreen 1500 @flshemuli@ L1/E114 LRed 1500 @flshemuli@ L2/E116 LBlue 1500 @flshemuli@ L3/E115 LGreen 1500 @flshemuc@ L1/E114 LRed 1500 @flshemuc@ L2/E116 LBlue 1500 @flshemuc@ L3/E115 LGreen 1500 @flshemuri@ L1/E114 LRed 1500 @flshemuri@ L2/E116 LBlue 1500 @flshemuri@ L3/E115 LGreen 1500 @flshemuro@ L1/E114 LRed 1500 @flshemuro@ L2/E116 LBlue 1500 @flshemuro@ L3"
+  },
+  "83": {
+    "source": "E117 Red AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E117 Red AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "E117 LRed AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E117 LRed AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 LGreen 1500/E114 LRed 1500/E116 LBlue 1500"
+  },
+  "96": {
+    "source": "E122 Green 1500 AL0 AT0/E120 Red 1500 AL0 AT0/E123 Blue 1500 AL0 AT0",
+    "dimmed": "E122 LGreen 1500 AL0 AT0/E120 LRed 1500 AL0 AT0/E123 LBlue 1500 AL0 AT0"
+  },
+  "118": {
+    "source": "E117 Red AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E117 Red AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19",
+    "dimmed": "E117 LRed AT0 AH15 AL0 AW100 ASDL ASS200 BLINK 490 BPW15 F50 L-19/E117 LRed AT85 AH15 AL0 AW100 ASDR ASS200 BLINK 490 BPW15 F50 L-19"
+  },
+  "20": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "21": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "22": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "23": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500 ",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "24": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "25": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "26": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  },
+  "27": {
+    "source": "E115 Green 1500/E114 Red 1500/E116 Blue 1500",
+    "dimmed": "E115 CGreen 1500/E114 CRed 1500/E116 CBlue 1500"
+  }
+}

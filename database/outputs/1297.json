@@ -1,0 +1,46 @@
+{
+  "14": {
+    "source": "E152",
+    "normalized": "E152 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd600",
+    "normalized": "E200 Blink"
+  },
+  "74": {
+    "source": "E204 Navy AT0 AL20 AW10 AH100",
+    "dimmed": "E204 LNavy AT0 AL20 AW10 AH100"
+  },
+  "75": {
+    "source": "E206 Navy AT0 AL20 AW10 AH100",
+    "dimmed": "E206 LNavy AT0 AL20 AW10 AH100"
+  },
+  "76": {
+    "source": "E149 Red w600 f200 @flshemulo@ L1/E121 Navy @flshemulo@ L2/E109 Red @flshemulo@ L3/E140 Navy f400 @flshemulo@ L4/E143 Navy f200 @flshemulo@ L5/E148 Yellow f200 @flshemulo@ L6/E149 White w450 f200 @flshemuli@ L7/E111 White @flshemuli@ L8/E141 Navy f200 @flshemuli@ L9/E142 Navy f200 @flshemuli@ L10/E147 Yellow f200 @flshemuli@ L11/E107 Navy fd800 @flshemuc@ L12/E149 Blue w300 f200 @flshemuc@ L13/E113 Blue @flshemuc@ L14/E128 Blue f200 @flshemuc@ L15/E146 Yellow f200 @flshemuc@ L16/E149 White w150 f200 @flshemuri@ L17/E116 White @flshemuri@ L18/E138 Navy f200 @flshemuri@ L19/E139 Navy f200 @flshemuri@ L20/E145 Yellow f200 @flshemuri@ L21/E149 Red f200 @flshemuro@ L22/E122 Navy @flshemuro@ L23/E118 Red @flshemuro@ L24/E136 Navy f400 @flshemuro@ L25/E137 Navy f200 @flshemuro@ L26/E144 Yellow f200 @flshemuro@ L27",
+    "dimmed": "E149 LRed w600 f200 @flshemulo@ L1/E121 LNavy @flshemulo@ L2/E109 LRed @flshemulo@ L3/E140 LNavy f400 @flshemulo@ L4/E143 LNavy f200 @flshemulo@ L5/E148 LYellow f200 @flshemulo@ L6/E149 LWhite w450 f200 @flshemuli@ L7/E111 LWhite @flshemuli@ L8/E141 LNavy f200 @flshemuli@ L9/E142 LNavy f200 @flshemuli@ L10/E147 LYellow f200 @flshemuli@ L11/E107 LNavy fd800 @flshemuc@ L12/E149 LBlue w300 f200 @flshemuc@ L13/E113 LBlue @flshemuc@ L14/E128 LBlue f200 @flshemuc@ L15/E146 LYellow f200 @flshemuc@ L16/E149 LWhite w150 f200 @flshemuri@ L17/E116 LWhite @flshemuri@ L18/E138 LNavy f200 @flshemuri@ L19/E139 LNavy f200 @flshemuri@ L20/E145 LYellow f200 @flshemuri@ L21/E149 LRed f200 @flshemuro@ L22/E122 LNavy @flshemuro@ L23/E118 LRed @flshemuro@ L24/E136 LNavy f400 @flshemuro@ L25/E137 LNavy f200 @flshemuro@ L26/E144 LYellow f200 @flshemuro@ L27"
+  },
+  "96": {
+    "source": "E202 Navy AL0 AT0 AW100 AH100/E201 White AL0 AT0 AW100 AH100",
+    "dimmed": "E202 LNavy AL0 AT0 AW100 AH100/E201 LWhite AL0 AT0 AW100 AH100"
+  },
+  "23": {
+    "source": "E149 Red w600 f200/E121 Navy/E109 Red/E140 Navy f400/E143 Navy f200/E148 Yellow f200",
+    "dimmed": "E149 CRed w600 f200/E121 CNavy/E109 CRed/E140 CNavy f400/E143 CNavy f200/E148 CYellow f200"
+  },
+  "24": {
+    "source": "E149 White w450 f200/E111 White/E141 Navy f200/E142 Navy f200/E147 Yellow f200",
+    "dimmed": "E149 CWhite w450 f200/E111 CWhite/E141 CNavy f200/E142 CNavy f200/E147 CYellow f200"
+  },
+  "25": {
+    "source": "E107 Navy fd800/E149 Blue w300 f200/E113 Blue/E128 Blue f200/E146 Yellow f200",
+    "dimmed": "E107 CNavy fd800/E149 CBlue w300 f200/E113 CBlue/E128 CBlue f200/E146 CYellow f200"
+  },
+  "26": {
+    "source": "E149 White w150 f200/E116 White/E138 Navy f200/E139 Navy f200/E145 Yellow f200",
+    "dimmed": "E149 CWhite w150 f200/E116 CWhite/E138 CNavy f200/E139 CNavy f200/E145 CYellow f200"
+  },
+  "27": {
+    "source": "E149 Red f200/E122 Navy/E118 Red/E136 Navy f400/E137 Navy f200/E144 Yellow f200",
+    "dimmed": "E149 CRed f200/E122 CNavy/E118 CRed/E136 CNavy f400/E137 CNavy f200/E144 CYellow f200"
+  }
+}

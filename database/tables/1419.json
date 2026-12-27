@@ -1,0 +1,13 @@
+{
+  "id": 1419,
+  "display": "Brothers in Arms",
+  "xml": "Brothers in Arms",
+  "rom": "fx_brothersarms",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

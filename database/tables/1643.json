@@ -1,0 +1,11 @@
+{
+  "id": 1643,
+  "display": "Prison Break",
+  "xml": "Prison Break",
+  "rom": "Prison_Break",
+  "aliases": [],
+  "rules": {
+    "8": "E101",
+    "9": "E102"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1153,
+  "display": "A Clock Work Orange",
+  "xml": "A Clock Work Orange",
+  "rom": "aclockworkorange",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

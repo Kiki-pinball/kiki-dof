@@ -1,0 +1,13 @@
+{
+  "id": 902,
+  "display": "FP: Underdog",
+  "xml": "FP: Underdog",
+  "rom": "fp_underdog",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

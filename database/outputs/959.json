@@ -1,0 +1,30 @@
+{
+  "76": {
+    "source": "W15 Blue @flshemulo@ L2/W22 Blue @flshemuli@ L3/W21 Blue @flshemuc@ L4/W33 Red @flshemuc@ L5/W23 Red @flshemuro@ L6/W24 Blue @flshemuro@ L7",
+    "dimmed": "W15 LBlue @flshemulo@ L2/W22 LBlue @flshemuli@ L3/W21 LBlue @flshemuc@ L4/W33 LRed @flshemuc@ L5/W23 LRed @flshemuro@ L6/W24 LBlue @flshemuro@ L7"
+  },
+  "85": {
+    "source": "ON Blue AT0 AL0 AW100 AH100",
+    "dimmed": "ON LBlue AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S16 Magenta AL0 AT0",
+    "dimmed": "S16 LMagenta AL0 AT0"
+  },
+  "23": {
+    "source": "W15 Blue",
+    "dimmed": "W15 CBlue"
+  },
+  "24": {
+    "source": "W22 Blue",
+    "dimmed": "W22 CBlue"
+  },
+  "25": {
+    "source": "W21 Blue/W33 Red",
+    "dimmed": "W21 CBlue/W33 CRed"
+  },
+  "27": {
+    "source": "W23 Red/W24 Blue",
+    "dimmed": "W23 CRed/W24 CBlue"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "85": {
+    "source": "ON Amber AT0 AL0 AW100 AH100",
+    "dimmed": "ON LAmber AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "108": {
+    "source": "ON Amber AT0 AL0 AW100 AH100 Blink FU500 FD550",
+    "dimmed": "ON LAmber AT0 AL0 AW100 AH100 Blink FU500 FD550"
+  }
+}

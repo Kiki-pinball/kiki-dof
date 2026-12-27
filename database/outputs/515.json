@@ -1,0 +1,66 @@
+{
+  "87": {
+    "source": "Red AL0 AW19 FU200 FD150 SHPDiamondBoxPulse L11/Orange AL20 AW19 FU200 FD150 SHPPointPlop L11/Red AL40 AW19 FU200 FD150 SHPDiamondBoxPulse L11/Orange AL60 AW19 FU200 FD150 SHPPointPlop L11/Red AL80 AW19 FU200 FD150 SHPDiamondBoxPulse L11",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W54 White AL0 AT0 AW100 AH15 L1/W60 Orange f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W54 LWhite AL0 AT0 AW100 AH15 L1/W60 LOrange f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W33 Red AL0 AT0 AW100 AH15 L1/W50 Orange f200 AL0 AT0 AW100 AH15 L2/W70 Orange f200 AL0 AT0 AW100 AH15 L3",
+    "dimmed": "W33 LRed AL0 AT0 AW100 AH15 L1/W50 LOrange f200 AL0 AT0 AW100 AH15 L2/W70 LOrange f200 AL0 AT0 AW100 AH15 L3"
+  },
+  "76": {
+    "source": "W54 White @flshemulo@ L1/W60 Orange f200 @flshemulo@ L2/W20 Orange f200 @flshemuli@ L1/W43 Red f200 @flshemuli@ L2/W72 Yellow f200 @flshemuli@ L3/E101 Orange f200 @flshemuli@ L4/W23 Red @flshemuc@ L1/W64 Orange 60 fd800 @flshemuc@ L2/E102 Orange f200 @flshemuc@ L3/W40 Orange f200 @flshemuri@ L1/W53 Red @flshemuri@ L2/W55 Orange f200 @flshemuri@ L3/W33 Red @flshemuro@ L1/W50 Orange f200 @flshemuro@ L2/W70 Orange f200 @flshemuro@ L3",
+    "dimmed": "W54 LWhite @flshemulo@ L1/W60 LOrange f200 @flshemulo@ L2/W20 LOrange f200 @flshemuli@ L1/W43 LRed f200 @flshemuli@ L2/W72 LYellow f200 @flshemuli@ L3/E101 LOrange f200 @flshemuli@ L4/W23 LRed @flshemuc@ L1/W64 LOrange 60 fd800 @flshemuc@ L2/E102 LOrange f200 @flshemuc@ L3/W40 LOrange f200 @flshemuri@ L1/W53 LRed @flshemuri@ L2/W55 LOrange f200 @flshemuri@ L3/W33 LRed @flshemuro@ L1/W50 LOrange f200 @flshemuro@ L2/W70 LOrange f200 @flshemuro@ L3"
+  },
+  "80": {
+    "source": "W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "81": {
+    "source": "W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Orange AL0 AT0",
+    "dimmed": "ON LOrange AL0 AT0"
+  },
+  "116": {
+    "source": "W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "117": {
+    "source": "W64 Orange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "W64 LOrange AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "23": {
+    "source": "W54 White/W60 Orange f200/(W64 = 0 and E105) Red f100",
+    "dimmed": "W54 CWhite/W60 COrange f200/(W64 = 0 and E105) Red f100"
+  },
+  "24": {
+    "source": "W20 Orange f200/W43 Red f200/W72 Yellow f200/E101 Orange f200/(W64 = 0 and E106) Red f100/(W64 = 0 and E107) Red f100",
+    "dimmed": "W20 COrange f200/W43 CRed f200/W72 CYellow f200/E101 COrange f200/(W64 = 0 and E106) Red f100/(W64 = 0 and E107) Red f100"
+  },
+  "25": {
+    "source": "W23 Red/W64 Orange 60 fd800/E102 Orange f200/(W64 = 0 and E107) Red f100/(W64 = 0 and E108) Red f100",
+    "dimmed": "W23 CRed/W64 COrange 60 fd800/E102 COrange f200/(W64 = 0 and E107) Red f100/(W64 = 0 and E108) Red f100"
+  },
+  "26": {
+    "source": "W40 Orange f200/W53 Red/W55 Orange f200/(W64 = 0 and E108) Red f100/(W64 = 0 and E109) Red f100",
+    "dimmed": "W40 COrange f200/W53 CRed/W55 COrange f200/(W64 = 0 and E108) Red f100/(W64 = 0 and E109) Red f100"
+  },
+  "27": {
+    "source": "W33 Red/W50 Orange f200/W70 Orange f200/(W64 = 0 and E110) Red f100",
+    "dimmed": "W33 CRed/W50 COrange f200/W70 COrange f200/(W64 = 0 and E110) Red f100"
+  }
+}

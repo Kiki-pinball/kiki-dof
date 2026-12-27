@@ -1,0 +1,30 @@
+{
+  "2": {
+    "source": "W74 Blink fu500 fd600",
+    "normalized": "W74 Blink"
+  },
+  "85": {
+    "source": "ON Orange AT0 AL0 AW100 AH100",
+    "dimmed": "ON LOrange AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "S14 Pink/W92 Red f200/W93 Magenta f200",
+    "dimmed": "S14 CPink/W92 CRed f200/W93 CMagenta f200"
+  },
+  "25": {
+    "source": "S15 Red/W80 Green f200",
+    "dimmed": "S15 CRed/W80 CGreen f200"
+  },
+  "26": {
+    "source": "S16 Red/W81 Green f200",
+    "dimmed": "S16 CRed/W81 CGreen f200"
+  },
+  "27": {
+    "source": "W82 Green f200",
+    "dimmed": "W82 CGreen f200"
+  }
+}

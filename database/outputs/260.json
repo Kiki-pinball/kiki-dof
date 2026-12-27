@@ -1,0 +1,58 @@
+{
+  "87": {
+    "source": "Blue L6 AT0/Yellow L7 AT0 AFDEN30 AFMIN250 AFMAX500 AFFADE250",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W0 Green f200 AL0 AT0 AW100 AH15 L1/W40 Orange f200 AL0 AT0 AW100 AH15 L2",
+    "dimmed": "W0 LGreen f200 AL0 AT0 AW100 AH15 L1/W40 LOrange f200 AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "W41 Turquoise f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W41 LTurquoise f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W0 Green f200 @flshemulo@ L1/W40 Orange f200 @flshemulo@ L2/W10 Green f200 @flshemuli@ L1/W42 Yellow @flshemuli@ L2/W50 Orange f200 @flshemuli@ L3/E101 Orange @flshemuli@ L4/W20 Green f20 @flshemuc@ L1/W51 Turquoise f200 @flshemuri@ L1/E102 Turquoise @flshemuri@ L2/W41 Turquoise f200 @flshemuro@ L1",
+    "dimmed": "W0 LGreen f200 @flshemulo@ L1/W40 LOrange f200 @flshemulo@ L2/W10 LGreen f200 @flshemuli@ L1/W42 LYellow @flshemuli@ L2/W50 LOrange f200 @flshemuli@ L3/E101 LOrange @flshemuli@ L4/W20 LGreen f20 @flshemuc@ L1/W51 LTurquoise f200 @flshemuri@ L1/E102 LTurquoise @flshemuri@ L2/W41 LTurquoise f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LRed AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Blue AL0 AT0",
+    "dimmed": "ON LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W0 Green f200/W40 Orange f200",
+    "dimmed": "W0 CGreen f200/W40 COrange f200"
+  },
+  "24": {
+    "source": "W10 Green f200/W42 Yellow/W50 Orange f200/E101 Orange",
+    "dimmed": "W10 CGreen f200/W42 CYellow/W50 COrange f200/E101 COrange"
+  },
+  "25": {
+    "source": "W20 Green f20",
+    "dimmed": "W20 CGreen f20"
+  },
+  "26": {
+    "source": "W51 Turquoise f200/E102 Turquoise",
+    "dimmed": "W51 CTurquoise f200/E102 CTurquoise"
+  },
+  "27": {
+    "source": "W41 Turquoise f200",
+    "dimmed": "W41 CTurquoise f200"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1060,
+  "display": "FP: Halloween (Ultimate Pro)",
+  "xml": "FP: Halloween (Ultimate Pro)",
+  "rom": "fp_hlwn_ult_pro",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

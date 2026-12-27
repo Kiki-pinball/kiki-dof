@@ -1,0 +1,23 @@
+{
+  "id": 1830,
+  "display": "Forrest Gump",
+  "xml": "Forrest Gump",
+  "rom": "ForrestGump",
+  "aliases": [],
+  "rules": {
+    "8": "E101",
+    "9": "E102",
+    "14": "E108",
+    "17": "E106",
+    "18": "E107",
+    "19": "E109",
+    "30": "E110",
+    "33": "E111",
+    "35": "E112",
+    "36": "E103",
+    "37": "E104",
+    "38": "E105",
+    "76": " @flshemulo@ L1/ @flshemuli@ L2/ @flshemuc@ L3/ @flshemuri@ L4/ @flshemuro@ L5",
+    "82": "E109 L0/E109 L0"
+  }
+}

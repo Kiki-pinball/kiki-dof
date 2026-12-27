@@ -1,0 +1,32 @@
+{
+  "id": 1609,
+  "display": "Warrior Sea (Eletromatic 1977)",
+  "xml": "Warrior Sea (Eletromatic 1977)",
+  "rom": "warriorsea",
+  "aliases": [],
+  "rules": {
+    "1": "E200 blink fu500 fd600",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "19": "E230",
+    "23": "E203 yellow",
+    "24": "E207 yellow",
+    "25": "E208 yellow",
+    "27": "E205 yellow",
+    "28": "ON Royal_blue",
+    "29": "ON",
+    "31": "ON Royal_blue",
+    "33": "E108",
+    "35": "E109",
+    "36": "E111",
+    "37": "E105/E106",
+    "38": "E112",
+    "69": "E131",
+    "70": "E132",
+    "72": "ON Royal_blue"
+  }
+}

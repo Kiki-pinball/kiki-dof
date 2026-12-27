@@ -1,0 +1,74 @@
+{
+  "87": {
+    "source": "Red L0 AT0 APCCyan/White L1 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "E134",
+    "normalized": "E134 I60"
+  },
+  "1": {
+    "source": "E135 Blink fu500 fd650",
+    "normalized": "E135 Blink"
+  },
+  "2": {
+    "source": "E136 Blink fu500 fd650",
+    "normalized": "E136 Blink"
+  },
+  "74": {
+    "source": "E105 Yellow AL0 AT0 AW100 AH15 L1/E112 Blue f200 AL0 AT0 AW100 AH15 L2/E114 Yellow f200 AL0 AT0 AW100 AH15 L3/E116 White f200 AL0 AT0 AW100 AH15 L4/E137 Yellow w400 f200 AL0 AT0 AW100 AH15 L5",
+    "dimmed": "E105 LYellow AL0 AT0 AW100 AH15 L1/E112 LBlue f200 AL0 AT0 AW100 AH15 L2/E114 LYellow f200 AL0 AT0 AW100 AH15 L3/E116 LWhite f200 AL0 AT0 AW100 AH15 L4/E137 LYellow w400 f200 AL0 AT0 AW100 AH15 L5"
+  },
+  "75": {
+    "source": "E106 Yellow AL0 AT0 AW100 AH15 L1/E113 Blue f200 AL0 AT0 AW100 AH15 L2/E115 Yellow f200 AL0 AT0 AW100 AH15 L3/E119 White f200 AL0 AT0 AW100 AH15 L4/E137 Yellow w400 f200 AL0 AT0 AW100 AH15 L5",
+    "dimmed": "E106 LYellow AL0 AT0 AW100 AH15 L1/E113 LBlue f200 AL0 AT0 AW100 AH15 L2/E115 LYellow f200 AL0 AT0 AW100 AH15 L3/E119 LWhite f200 AL0 AT0 AW100 AH15 L4/E137 LYellow w400 f200 AL0 AT0 AW100 AH15 L5"
+  },
+  "76": {
+    "source": "E105 Yellow @flshemulo@ L1/E112 Blue f200 @flshemulo@ L2/E114 Yellow f200 @flshemulo@ L3/E116 White f200 @flshemulo@ L4/E137 Yellow w400 f200 @flshemulo@ L5/E103 Pink @flshemuli@ L1/E110 Blue f200 @flshemuli@ L2/E117 Blue f200 @flshemuli@ L3/E137 Red w200 f200 @flshemuli@ L4/E107 Red @flshemuc@ L1/E109 Blue f200 @flshemuc@ L2/E120 White fd800 @flshemuc@ L3/E137 Cyan f200 @flshemuc@ L4/E104 Pink @flshemuri@ L1/E111 Blue f200 @flshemuri@ L2/E118 Blue f200 @flshemuri@ L3/E137 Red w200 f200 @flshemuri@ L4/E106 Yellow @flshemuro@ L1/E113 Blue f200 @flshemuro@ L2/E115 Yellow f200 @flshemuro@ L3/E119 White f200 @flshemuro@ L4/E137 Yellow w400 f200 @flshemuro@ L5",
+    "dimmed": "E105 LYellow @flshemulo@ L1/E112 LBlue f200 @flshemulo@ L2/E114 LYellow f200 @flshemulo@ L3/E116 LWhite f200 @flshemulo@ L4/E137 LYellow w400 f200 @flshemulo@ L5/E103 LPink @flshemuli@ L1/E110 LBlue f200 @flshemuli@ L2/E117 LBlue f200 @flshemuli@ L3/E137 LRed w200 f200 @flshemuli@ L4/E107 LRed @flshemuc@ L1/E109 LBlue f200 @flshemuc@ L2/E120 LWhite fd800 @flshemuc@ L3/E137 LCyan f200 @flshemuc@ L4/E104 LPink @flshemuri@ L1/E111 LBlue f200 @flshemuri@ L2/E118 LBlue f200 @flshemuri@ L3/E137 LRed w200 f200 @flshemuri@ L4/E106 LYellow @flshemuro@ L1/E113 LBlue f200 @flshemuro@ L2/E115 LYellow f200 @flshemuro@ L3/E119 LWhite f200 @flshemuro@ L4/E137 LYellow w400 f200 @flshemuro@ L5"
+  },
+  "80": {
+    "source": "E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "81": {
+    "source": "E136 Red L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E136 Cyan L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E136 LRed L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E136 LCyan L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "85": {
+    "source": "ON Cyan AT0 AL0 AW100 AH100",
+    "dimmed": "ON LCyan AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Red AL0 AT0",
+    "dimmed": "ON LRed AL0 AT0"
+  },
+  "116": {
+    "source": "E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0/E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "117": {
+    "source": "E136 Red L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E136 Cyan L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/E120 White AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0",
+    "dimmed": "E136 LRed L0 ADU AS250 BLINK 800 BPW9 AL0 AW100 AT85 AH15/E136 LCyan L1 ADD AS250 BLINK 800 BPW9 W400 AL0 AW100 AT85 AH15/E120 LWhite AT80 AH20 AL0 AW100 1500 AFDEN30 AFMIN100 AFMAX150 L0"
+  },
+  "23": {
+    "source": "E105 Yellow/E112 Blue f200/E114 Yellow f200/E116 White f200/E137 Yellow w400 f200",
+    "dimmed": "E105 CYellow/E112 CBlue f200/E114 CYellow f200/E116 CWhite f200/E137 CYellow w400 f200"
+  },
+  "24": {
+    "source": "E103 Pink/E110 Blue f200/E117 Blue f200/E137 Red w200 f200",
+    "dimmed": "E103 CPink/E110 CBlue f200/E117 CBlue f200/E137 CRed w200 f200"
+  },
+  "25": {
+    "source": "E107 Red/E109 Blue f200/E120 White fd800/E137 Cyan f200",
+    "dimmed": "E107 CRed/E109 CBlue f200/E120 CWhite fd800/E137 CCyan f200"
+  },
+  "26": {
+    "source": "E104 Pink/E111 Blue f200/E118 Blue f200/E137 Red w200 f200",
+    "dimmed": "E104 CPink/E111 CBlue f200/E118 CBlue f200/E137 CRed w200 f200"
+  },
+  "27": {
+    "source": "E106 Yellow/E113 Blue f200/E115 Yellow f200/E119 White f200/E137 Yellow w400 f200",
+    "dimmed": "E106 CYellow/E113 CBlue f200/E115 CYellow f200/E119 CWhite f200/E137 CYellow w400 f200"
+  }
+}

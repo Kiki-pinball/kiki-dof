@@ -1,0 +1,39 @@
+{
+  "id": 1640,
+  "display": "Carnival Games",
+  "xml": "Carnival Games",
+  "rom": "Carnival Games",
+  "aliases": [
+    "CarnivalGames"
+  ],
+  "rules": {
+    "8": "E101",
+    "9": "E102",
+    "10": "E143/E170/E171|E172 @dt@",
+    "11": "E161|E162|E163|E164|E165|E166 @dt@/E168",
+    "12": "E113/E142",
+    "13": "E111/E112",
+    "16": "E144|E145 I25 M500 MAX5000/E146 I25/E151 I15 MAX5000",
+    "17": "E103",
+    "18": "E104/E123/E141",
+    "20": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Blue f200 BL#50 blink 500 W250/E161|E162|E163|E164|E165|E166 Antique_White M250 I30/E167 Amber f200 BL#50 blink 500 W250/E171|E172 Amber f100 M250",
+    "21": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Cyan f200 BL#50 blink 500/E161|E162|E163|E164|E165|E166 Antique_White M250  I30/E167 Gold f200 BL#50 blink 500/E175 Amber f100 M250",
+    "22": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Blue f200 BL#50 blink 500 W250/E161|E162|E163|E164|E165|E166 Antique_White M250  I30/E167 Amber f200 BL#50 blink 500 W250/E173|E174 Amber f100 M250",
+    "23": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Cyan f200 BL#50 blink 500/E161|E162|E163|E164|E165|E166 Antique_White M250 I30/E167 Gold f200 BL#50 blink 500",
+    "24": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Blue f200 BL#50 blink 500 W250/E161|E162|E163|E164|E165|E166 Antique_White M250 I30/E167 Amber f200 BL#50 blink 500 W250/E171|E172 Amber f100 M250",
+    "25": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Cyan f200 BL#50 blink 500/E161|E162|E163|E164|E165|E166 Antique_White M250  I30/E167 Gold f200 BL#50 blink 500/E175 Amber f100 M250",
+    "26": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Blue f200 BL#50 blink 500 W250/E161|E162|E163|E164|E165|E166 Antique_White M250  I30/E167 Amber f200 BL#50 blink 500 W250/E173|E174 Amber f100 M250",
+    "27": "E127 White f200 M500 MAX500/E151|E152|E153|E154 Cyan f200 BL#50 blink 500/E161|E162|E163|E164|E165|E166 Antique_White M250  I30/E167 Gold f200 BL#50 blink 500",
+    "30": "E147 M1500 MAX1500/E167 MAX5000",
+    "31": "ON Crimson L1/E167 Gold f200 L2",
+    "32": "E151 MAX5000",
+    "33": "E161|E162|E163|E164|E165|E166 @dt@/E168",
+    "34": "E111/E143/E170/E171|E172 @dt@",
+    "35": "E113/E142",
+    "37": "E112",
+    "72": "ON Crimson L1/E167 Gold f200 L2",
+    "89": "E150 Blink",
+    "96": "ON Crimson L1/E167 Gold f200 L2",
+    "106": "E150 RED Blink"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1034,
+  "display": "FP: PinEvent",
+  "xml": "FP: PinEvent",
+  "rom": "fp_pinevent",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

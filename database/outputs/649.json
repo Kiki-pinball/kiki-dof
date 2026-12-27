@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Blue AL0 AW19 FU200 FD150 SHPSquarePlop L10/Blue_violet AL20 AW19 FU200 FD150 SHPRound2 L10/Blue AL40 AW19 FU200 FD150 SHPSquarePlop L10/Blue_violet AL60 AW19 FU200 FD150 SHPRound2 L10/Blue AL80 AW19 FU200 FD150 SHPSquarePlop L10",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S8",
+    "normalized": "S8 I60"
+  },
+  "74": {
+    "source": "W44 Blue f200 AL0 AT0 AW100 AH15 L0/W45 Yellow f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W44 LBlue f200 AL0 AT0 AW100 AH15 L0/W45 LYellow f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "W74 Blue f200 AL0 AT0 AW100 AH15 L0/W75 Yellow f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W74 LBlue f200 AL0 AT0 AW100 AH15 L0/W75 LYellow f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W44 Blue f200 @flshemulo@ L0/W45 Yellow f200 @flshemulo@ L1/W55 Yellow f200 @flshemuli@ L0/E101 Yellow @flshemuli@ L1/E102 Yellow @flshemuc@ L0/W65 Yellow f200 @flshemuri@ L0/E103 Yellow @flshemuri@ L1/W74 Blue f200 @flshemuro@ L0/W75 Yellow f200 @flshemuro@ L1",
+    "dimmed": "W44 LBlue f200 @flshemulo@ L0/W45 LYellow f200 @flshemulo@ L1/W55 LYellow f200 @flshemuli@ L0/E101 LYellow @flshemuli@ L1/E102 LYellow @flshemuc@ L0/W65 LYellow f200 @flshemuri@ L0/E103 LYellow @flshemuri@ L1/W74 LBlue f200 @flshemuro@ L0/W75 LYellow f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S10 Blue AL0 AT0",
+    "dimmed": "S10 LBlue AL0 AT0"
+  },
+  "23": {
+    "source": "W44 Blue f200/W45 Yellow f200",
+    "dimmed": "W44 CBlue f200/W45 CYellow f200"
+  },
+  "24": {
+    "source": "W55 Yellow f200/E101 Yellow",
+    "dimmed": "W55 CYellow f200/E101 CYellow"
+  },
+  "25": {
+    "source": "E102 Yellow",
+    "dimmed": "E102 CYellow"
+  },
+  "26": {
+    "source": "W65 Yellow f200/E103 Yellow",
+    "dimmed": "W65 CYellow f200/E103 CYellow"
+  },
+  "27": {
+    "source": "W74 Blue f200/W75 Yellow f200",
+    "dimmed": "W74 CBlue f200/W75 CYellow f200"
+  }
+}

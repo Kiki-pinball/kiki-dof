@@ -1,0 +1,13 @@
+{
+  "id": 908,
+  "display": "FP: X-Men",
+  "xml": "FP: X-Men",
+  "rom": "fp_x-men",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

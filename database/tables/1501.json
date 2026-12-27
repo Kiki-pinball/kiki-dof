@@ -1,0 +1,33 @@
+{
+  "id": 1501,
+  "display": "Big Lebowski",
+  "xml": "Big Lebowski",
+  "rom": "Big Lebowski",
+  "aliases": [
+    "BigLebowsky"
+  ],
+  "rules": {
+    "1": "E125 Blink fu500 fd600",
+    "2": "ON",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "10": "E109",
+    "11": "E110",
+    "14": "E122",
+    "15": "E124|E136",
+    "17": "E103",
+    "18": "E104",
+    "28": "ON Red",
+    "29": "ON",
+    "31": "ON Dodger_blue",
+    "34": "E121",
+    "36": "E110",
+    "37": "E109",
+    "72": "ON Dodger_blue",
+    "96": "ON Dodger_blue L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250",
+    "112": "E125 Dodger_blue Blink fu500 fd600 AT0 AL0"
+  }
+}

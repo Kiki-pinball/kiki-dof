@@ -1,0 +1,13 @@
+{
+  "id": 830,
+  "display": "FP: Back to the Future (SLAMT1LT)(Ultimate)",
+  "xml": "FP: Back to the Future (SLAMT1LT)(Ultimate)",
+  "rom": "fp_bttf_slam_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

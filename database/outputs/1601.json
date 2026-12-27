@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E122",
+    "normalized": "E122 I60"
+  },
+  "1": {
+    "source": "E123 blink fu600 fd500",
+    "normalized": "E123 blink"
+  },
+  "25": {
+    "source": "E124 red",
+    "dimmed": "E124 Cred"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 864,
+  "display": "FP: Phantom of the Opera (Ultimate)",
+  "xml": "FP: Phantom of the Opera (Ultimate)",
+  "rom": "fp_phantom_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

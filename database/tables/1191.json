@@ -1,0 +1,13 @@
+{
+  "id": 1191,
+  "display": "Aliens From Outer Space",
+  "xml": "Aliens From Outer Space",
+  "rom": "aliensfromouterspace",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

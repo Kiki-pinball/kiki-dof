@@ -1,0 +1,31 @@
+{
+  "id": 1605,
+  "display": "King Kong (LTD do Brasil 1974)",
+  "xml": "King Kong (LTD do Brasil 1974)",
+  "rom": "kingkongEM",
+  "aliases": [],
+  "rules": {
+    "1": "E200 blink fu500 fd600",
+    "4": "ON",
+    "8": "E101",
+    "9": "E102/E114",
+    "10": "E107",
+    "11": "E105/E111",
+    "12": "E106/E112",
+    "14": "E300",
+    "17": "E103",
+    "18": "E104",
+    "19": "E230",
+    "23": "E203 white",
+    "24": "E207 yellow",
+    "25": "E208 red",
+    "26": "E209 blue",
+    "27": "E205 white",
+    "28": "ON Sandy_brown",
+    "29": "ON",
+    "31": "ON Light_sky_blue",
+    "69": "E131",
+    "70": "E132",
+    "72": "ON Light_sky_blue"
+  }
+}

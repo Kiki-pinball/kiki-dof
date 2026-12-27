@@ -1,0 +1,56 @@
+{
+  "83": {
+    "source": "E106 Tomato @flshemuli@/E300|E105|E110|E113|E111 White @flshemuc@/E107 Amber @flshemuri@/E109 Tomato @flshemuri@/E108 Amber @flshemuli@/E103 Deep_pink @flshemulo@/E104|E112 Deep_pink @flshemuro@/E117 Deep_pink @flshemuc@/E201|E202 Cyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 Red @flshemuc@/E118 Orchid @flshemuc@/",
+    "normalized": "E106 Tomato @flshemuli@/E300|E105|E110|E113|E111 White @flshemuc@/E107 Amber @flshemuri@/E109 Tomato @flshemuri@/E108 Amber @flshemuli@/E103 Deep_pink @flshemulo@/E104|E112 Deep_pink @flshemuro@/E117 Deep_pink @flshemuc@/E201|E202 Cyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 Red @flshemuc@/E118 Orchid @flshemuc@",
+    "dimmed": "E106 LTomato @flshemuli@/E300|E105|E110|E113|E111 LWhite @flshemuc@/E107 LAmber @flshemuri@/E109 LTomato @flshemuri@/E108 LAmber @flshemuli@/E103 LDeep_pink @flshemulo@/E104|E112 LDeep_pink @flshemuro@/E117 LDeep_pink @flshemuc@/E201|E202 LCyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 LRed @flshemuc@/E118 LOrchid @flshemuc@"
+  },
+  "118": {
+    "source": "E106 Tomato @flshemuli@/E300|E105|E110|E113|E111 White @flshemuc@/E107 Amber @flshemuri@/E109 Tomato @flshemuri@/E108 Amber @flshemuli@/E103 Deep_pink @flshemulo@/E104|E112 Deep_pink @flshemuro@/E117 Deep_pink @flshemuc@/E201|E202 Cyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 Red @flshemuc@/E118 Orchid @flshemuc@/",
+    "normalized": "E106 Tomato @flshemuli@/E300|E105|E110|E113|E111 White @flshemuc@/E107 Amber @flshemuri@/E109 Tomato @flshemuri@/E108 Amber @flshemuli@/E103 Deep_pink @flshemulo@/E104|E112 Deep_pink @flshemuro@/E117 Deep_pink @flshemuc@/E201|E202 Cyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 Red @flshemuc@/E118 Orchid @flshemuc@",
+    "dimmed": "E106 LTomato @flshemuli@/E300|E105|E110|E113|E111 LWhite @flshemuc@/E107 LAmber @flshemuri@/E109 LTomato @flshemuri@/E108 LAmber @flshemuli@/E103 LDeep_pink @flshemulo@/E104|E112 LDeep_pink @flshemuro@/E117 LDeep_pink @flshemuc@/E201|E202 LCyan @flshemuc@/E200|E208|E209|E203|E206|E207|E204|E205 LRed @flshemuc@/E118 LOrchid @flshemuc@"
+  },
+  "14": {
+    "source": "E115",
+    "normalized": "E115 I60"
+  },
+  "85": {
+    "source": "ON Dark_red AT0 AL0 AW100 AH100",
+    "dimmed": "ON LDark_red AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Dark_red AL0 AT0",
+    "dimmed": "ON LDark_red AL0 AT0"
+  },
+  "20": {
+    "source": "E117 Deep_pink FD200/E103 Deep_pink/E104 Deep_pink W200/E201 Cyan/E202 Yellow W200/E203|E206|E207 Red/E200|E208|E209 Red W200/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W200/E300 Red",
+    "dimmed": "E117 CDeep_pink FD200/E103 CDeep_pink/E104 CDeep_pink W200/E201 CCyan/E202 CYellow W200/E203|E206|E207 CRed/E200|E208|E209 CRed W200/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W200/E300 CRed"
+  },
+  "21": {
+    "source": "E117 Deep_pink FD400/E103|E104 Deep_pink W100/E201 Yellow W100/E202 Cyan W100/E200|E208|E209|E203|E206|E207 Red W100/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W100/E300 White",
+    "dimmed": "E117 CDeep_pink FD400/E103|E104 CDeep_pink W100/E201 CYellow W100/E202 CCyan W100/E200|E208|E209|E203|E206|E207 CRed W100/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W100/E300 CWhite"
+  },
+  "22": {
+    "source": "E117 Deep_pink FD200/E103 Deep_pink W200/E104 Deep_pink/E201 Cyan W200/E202 Yellow/E203|E206|E207 Red W200/E200|E208|E209 Red/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid/E300 Red",
+    "dimmed": "E117 CDeep_pink FD200/E103 CDeep_pink W200/E104 CDeep_pink/E201 CCyan W200/E202 CYellow/E203|E206|E207 CRed W200/E200|E208|E209 CRed/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid/E300 CRed"
+  },
+  "23": {
+    "source": "E117 Deep_pink FD100/E103 Deep_pink/E104 Deep_pink W200/E201 Cyan/E202 Cyan W200/E203|E206|E207 Red/E200|E208|E209 Red W200/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W200",
+    "dimmed": "E117 CDeep_pink FD100/E103 CDeep_pink/E104 CDeep_pink W200/E201 CCyan/E202 CCyan W200/E203|E206|E207 CRed/E200|E208|E209 CRed W200/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W200"
+  },
+  "24": {
+    "source": "E117 Deep_pink FD200/E103 Deep_pink W50/E104 Deep_pink W150/E201 Yellow W50/E202 Yellow W150/E203|E206|E207 Red W50/E200|E208|E209 Red W150/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W150/E300 Red",
+    "dimmed": "E117 CDeep_pink FD200/E103 CDeep_pink W50/E104 CDeep_pink W150/E201 CYellow W50/E202 CYellow W150/E203|E206|E207 CRed W50/E200|E208|E209 CRed W150/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W150/E300 CRed"
+  },
+  "25": {
+    "source": "E117 Deep_pink FD400/E103|E104 Deep_pink W100/E201 Cyan W100/E202 Cyan W100/E200|E208|E209|E203|E206|E207 Red W100/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W100/E300 White",
+    "dimmed": "E117 CDeep_pink FD400/E103|E104 CDeep_pink W100/E201 CCyan W100/E202 CCyan W100/E200|E208|E209|E203|E206|E207 CRed W100/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W100/E300 CWhite"
+  },
+  "26": {
+    "source": "E117 Deep_pink FD200/E103 Deep_pink W150/E104 Deep_pink W50/E201 Yellow W150/E202 Yellow W50/E203|E206|E207 Red W150/E200|E208|E209 Red W50/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid W50/E300 Red",
+    "dimmed": "E117 CDeep_pink FD200/E103 CDeep_pink W150/E104 CDeep_pink W50/E201 CYellow W150/E202 CYellow W50/E203|E206|E207 CRed W150/E200|E208|E209 CRed W50/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid W50/E300 CRed"
+  },
+  "27": {
+    "source": "E117 Deep_pink FD100/E103 Deep_pink W200/E104 Deep_pink/E201 Cyan W200/E202 Cyan/E203|E206|E207 Red W200/E200|E208|E209 Red/E107|E108 Amber FD400/E106|E109 Tomato FD400/E110|E111 White/E204|E205 Red FD400/E105 White/E118 Orchid",
+    "dimmed": "E117 CDeep_pink FD100/E103 CDeep_pink W200/E104 CDeep_pink/E201 CCyan W200/E202 CCyan/E203|E206|E207 CRed W200/E200|E208|E209 CRed/E107|E108 CAmber FD400/E106|E109 CTomato FD400/E110|E111 CWhite/E204|E205 CRed FD400/E105 CWhite/E118 COrchid"
+  }
+}

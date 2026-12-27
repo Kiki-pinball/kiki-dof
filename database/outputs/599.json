@@ -1,0 +1,18 @@
+{
+  "14": {
+    "source": "E111",
+    "normalized": "E111 I60"
+  },
+  "1": {
+    "source": "Blink fu500 fd550",
+    "normalized": "Blink"
+  },
+  "2": {
+    "source": "Blink fu500 fd550",
+    "normalized": "Blink"
+  },
+  "3": {
+    "source": "Blink fu500 fd550",
+    "normalized": "Blink"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": 889,
+  "display": "FP: Three Angels (Ultimate)",
+  "xml": "FP: Three Angels (Ultimate)",
+  "rom": "fp_threeang_ultimate",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

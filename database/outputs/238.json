@@ -1,0 +1,70 @@
+{
+  "87": {
+    "source": "Yellow L7 AT0 APCRed/White L8 AT0 AFDEN8 AFMIN150 AFMAX250 AFFADE150",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S7",
+    "normalized": "S7 I60"
+  },
+  "2": {
+    "source": "W9 Blink fu500 fd600",
+    "normalized": "W9 Blink"
+  },
+  "74": {
+    "source": "S27 Red AL0 AT0 AW100 AH15 L1/S32 Blue AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S27 LRed AL0 AT0 AW100 AH15 L1/S32 LBlue AL0 AT0 AW100 AH15 L2"
+  },
+  "75": {
+    "source": "S29 Green AL0 AT0 AW100 AH15 L1/S9 Red AL0 AT0 AW100 AH15 L2",
+    "dimmed": "S29 LGreen AL0 AT0 AW100 AH15 L1/S9 LRed AL0 AT0 AW100 AH15 L2"
+  },
+  "76": {
+    "source": "S27 Red @flshemulo@ L0/S32 Blue @flshemulo@ L1/S25 Yellow @flshemuli@ L0/S30 Yellow @flshemuli@ L1/W27 Red f200 @flshemuli@ L2/S1 Yellow fd800 @flshemuc@ L0/S28 Red @flshemuc@ L1/W26 Red f200 @flshemuc@ L2/S26 Yellow @flshemuri@ L0/S31 White @flshemuri@ L1/W25 Red f200 @flshemuri@ L2/S29 Green @flshemuro@ L0/S9 Red @flshemuro@ L1",
+    "dimmed": "S27 LRed @flshemulo@ L0/S32 LBlue @flshemulo@ L1/S25 LYellow @flshemuli@ L0/S30 LYellow @flshemuli@ L1/W27 LRed f200 @flshemuli@ L2/S1 LYellow fd800 @flshemuc@ L0/S28 LRed @flshemuc@ L1/W26 LRed f200 @flshemuc@ L2/S26 LYellow @flshemuri@ L0/S31 LWhite @flshemuri@ L1/W25 LRed f200 @flshemuri@ L2/S29 LGreen @flshemuro@ L0/S9 LRed @flshemuro@ L1"
+  },
+  "81": {
+    "source": "W9 Red F150 AL0 AW100 AT85 AH15/W9 Yellow F500 BLINK 1000  AL0 AW100 AT85 AH15",
+    "dimmed": "W9 LRed F150 AL0 AW100 AT85 AH15/W9 LYellow F500 BLINK 1000  AL0 AW100 AT85 AH15"
+  },
+  "85": {
+    "source": "ON Orange AT0 AL0 AW100 AH100",
+    "dimmed": "ON LOrange AT0 AL0 AW100 AH100"
+  },
+  "91": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "92": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S10 Red AL0 AT0",
+    "dimmed": "S10 LRed AL0 AT0"
+  },
+  "117": {
+    "source": "W9 Red F150 AL0 AW100 AT85 AH15/W9 Yellow F500 BLINK 1000  AL0 AW100 AT85 AH15",
+    "dimmed": "W9 LRed F150 AL0 AW100 AT85 AH15/W9 LYellow F500 BLINK 1000  AL0 AW100 AT85 AH15"
+  },
+  "23": {
+    "source": "S27 Red/S32 Blue",
+    "dimmed": "S27 CRed/S32 CBlue"
+  },
+  "24": {
+    "source": "S25 Yellow/S30 Yellow/W27 Red f200",
+    "dimmed": "S25 CYellow/S30 CYellow/W27 CRed f200"
+  },
+  "25": {
+    "source": "S1 Yellow fd800/S28 Red/W26 Red f200",
+    "dimmed": "S1 CYellow fd800/S28 CRed/W26 CRed f200"
+  },
+  "26": {
+    "source": "S26 Yellow/S31 White/W25 Red f200",
+    "dimmed": "S26 CYellow/S31 CWhite/W25 CRed f200"
+  },
+  "27": {
+    "source": "S29 Green/S9 Red",
+    "dimmed": "S29 CGreen/S9 CRed"
+  }
+}

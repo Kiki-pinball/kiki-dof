@@ -1,0 +1,50 @@
+{
+  "87": {
+    "source": "Orange AL0 AW19 FU200 FD150 SHPArrowRight L1/Red AL20 AW19 FU200 FD150 SHPFillLeftRight L1/Orange AL40 AW19 FU200 FD150 SHPArrowRight L1/Red AL60 AW19 FU200 FD150 SHPFillLeftRight L1/Orange AL80 AW19 FU200 FD150 SHPArrowRight L1",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "74": {
+    "source": "W48 Orange f200 AL0 AT0 AW100 AH15 L0",
+    "dimmed": "W48 LOrange f200 AL0 AT0 AW100 AH15 L0"
+  },
+  "75": {
+    "source": "W18 Blue f200 AL0 AT0 AW100 AH15 L0/W32 Orange f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W18 LBlue f200 AL0 AT0 AW100 AH15 L0/W32 LOrange f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W48 Orange f200 @flshemulo@ L0/W17 Blue f200 @flshemuli@ L0/E103 White @flshemuli@ L1/E105 Orange f200 @flshemuli@ L2/S5 Red f800 @flshemuc@ L0/W25 White @flshemuc@ L1/E104 White @flshemuri@ L0/E106 Orange f200 @flshemuri@ L1/W18 Blue f200 @flshemuro@ L0/W32 Orange f200 @flshemuro@ L1",
+    "dimmed": "W48 LOrange f200 @flshemulo@ L0/W17 LBlue f200 @flshemuli@ L0/E103 LWhite @flshemuli@ L1/E105 LOrange f200 @flshemuli@ L2/S5 LRed f800 @flshemuc@ L0/W25 LWhite @flshemuc@ L1/E104 LWhite @flshemuri@ L0/E106 LOrange f200 @flshemuri@ L1/W18 LBlue f200 @flshemuro@ L0/W32 LOrange f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S8 Red AL0 AT0",
+    "dimmed": "S8 LRed AL0 AT0"
+  },
+  "23": {
+    "source": "W48 Orange f200",
+    "dimmed": "W48 COrange f200"
+  },
+  "24": {
+    "source": "W17 Blue f200/E101 White/E105 Orange f200",
+    "dimmed": "W17 CBlue f200/E101 CWhite/E105 COrange f200"
+  },
+  "25": {
+    "source": "S5 Red f800/W25 White",
+    "dimmed": "S5 CRed f800/W25 CWhite"
+  },
+  "26": {
+    "source": "E102 White/E106 Orange f200",
+    "dimmed": "E102 CWhite/E106 COrange f200"
+  },
+  "27": {
+    "source": "W18 Blue f200/W32 Orange f200",
+    "dimmed": "W18 CBlue f200/W32 COrange f200"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "14": {
+    "source": "E131",
+    "normalized": "E131 I60"
+  },
+  "96": {
+    "source": "ON Lawn_green",
+    "dimmed": "ON LLawn_green"
+  },
+  "24": {
+    "source": "E141 RED F200 M500",
+    "dimmed": "E141 CRED F200 M500"
+  },
+  "25": {
+    "source": "E142 RED F200 M500",
+    "dimmed": "E142 CRED F200 M500"
+  },
+  "26": {
+    "source": "E143 RED F200 M500",
+    "dimmed": "E143 CRED F200 M500"
+  }
+}

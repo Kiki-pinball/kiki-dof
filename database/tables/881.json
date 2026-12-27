@@ -1,0 +1,13 @@
+{
+  "id": 881,
+  "display": "FP: Steel Wheel - Special Edition",
+  "xml": "FP: Steel Wheel - Special Edition",
+  "rom": "fp_steelwheelse",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

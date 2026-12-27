@@ -1,0 +1,13 @@
+{
+  "id": 876,
+  "display": "FP: Star Trek (Stern)(Ultimate)",
+  "xml": "FP: Star Trek (Stern)(Ultimate)",
+  "rom": "fp_strek_stern_ult",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

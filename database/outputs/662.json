@@ -1,0 +1,54 @@
+{
+  "87": {
+    "source": "Yellow AL0 AW19 FU200 FD150 SHPSquare2 L5/Red AL20 AW19 FU200 FD150 SHPLeftRight L5/Yellow AL40 AW19 FU200 FD150 SHPSquare2 L5/Red AL60 AW19 FU200 FD150 SHPLeftRight L5/Yellow AL80 AW19 FU200 FD150 SHPSquare2 L5",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S1",
+    "normalized": "S1 I60"
+  },
+  "1": {
+    "source": "ON Blink fu500 fd600",
+    "normalized": "ON Blink"
+  },
+  "74": {
+    "source": "W11 Red f200 AL0 AT0 AW100 AH15 L0/W25 Green f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W11 LRed f200 AL0 AT0 AW100 AH15 L0/W25 LGreen f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "75": {
+    "source": "W48 Forest_green AL0 AT0 AW100 AH15 L0/E101 Red f200 AL0 AT0 AW100 AH15 L1",
+    "dimmed": "W48 LForest_green AL0 AT0 AW100 AH15 L0/E101 LRed f200 AL0 AT0 AW100 AH15 L1"
+  },
+  "76": {
+    "source": "W11 Red f200 @flshemulo@ L0/W25 Green f200 @flshemulo@ L1/W12 Red f200 @flshemuli@ L0/W16 Red @flshemuli@ L1/W13 Red f200 @flshemuc@ L0/W15 Green @flshemuc@ L1/W17 Yellow @flshemuri@ L0/W48 Forest_green @flshemuro@ L0/E101 Red f200 @flshemuro@ L1",
+    "dimmed": "W11 LRed f200 @flshemulo@ L0/W25 LGreen f200 @flshemulo@ L1/W12 LRed f200 @flshemuli@ L0/W16 LRed @flshemuli@ L1/W13 LRed f200 @flshemuc@ L0/W15 LGreen @flshemuc@ L1/W17 LYellow @flshemuri@ L0/W48 LForest_green @flshemuro@ L0/E101 LRed f200 @flshemuro@ L1"
+  },
+  "85": {
+    "source": "ON Green AT0 AL0 AW100 AH100",
+    "dimmed": "ON LGreen AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "S2 Red AL0 AT0",
+    "dimmed": "S2 LRed AL0 AT0"
+  },
+  "23": {
+    "source": "W11 Red f200",
+    "dimmed": "W11 CRed f200"
+  },
+  "24": {
+    "source": "W12 Red f200/W16 Red",
+    "dimmed": "W12 CRed f200/W16 CRed"
+  },
+  "25": {
+    "source": "W13 Red f200/W15 Green",
+    "dimmed": "W13 CRed f200/W15 CGreen"
+  },
+  "26": {
+    "source": "W17 Yellow",
+    "dimmed": "W17 CYellow"
+  },
+  "27": {
+    "source": "W48 Forest_green/E101 Red f200",
+    "dimmed": "W48 CForest_green/E101 CRed f200"
+  }
+}

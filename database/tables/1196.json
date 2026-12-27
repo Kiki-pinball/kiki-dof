@@ -1,0 +1,13 @@
+{
+  "id": 1196,
+  "display": "Hunter",
+  "xml": "Hunter",
+  "rom": "hunter",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

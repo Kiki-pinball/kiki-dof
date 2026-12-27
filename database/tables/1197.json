@@ -1,0 +1,13 @@
+{
+  "id": 1197,
+  "display": "FP: Bond 50",
+  "xml": "FP: Bond 50",
+  "rom": "fp_Bond 50",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

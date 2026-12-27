@@ -1,0 +1,30 @@
+{
+  "85": {
+    "source": "ON White AT0 AL0 AW100 AH100",
+    "dimmed": "ON LWhite AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Cyan AL0 AT0",
+    "dimmed": "ON LCyan AL0 AT0"
+  },
+  "23": {
+    "source": "E104 Red/E111 Blue/E120 Red f200/E134 Cyan w400 f200",
+    "dimmed": "E104 CRed/E111 CBlue/E120 CRed f200/E134 CCyan w400 f200"
+  },
+  "24": {
+    "source": "E134 Magenta w200 f200",
+    "dimmed": "E134 CMagenta w200 f200"
+  },
+  "25": {
+    "source": "E108 White/E112 Blue/E115 Yellow f200/E129 Cyan fd800/E134 Blue f200",
+    "dimmed": "E108 CWhite/E112 CBlue/E115 CYellow f200/E129 CCyan fd800/E134 CBlue f200"
+  },
+  "26": {
+    "source": "E134 Magenta w200 f200",
+    "dimmed": "E134 CMagenta w200 f200"
+  },
+  "27": {
+    "source": "E106 Red/E110 Blue/E121 Red f200/E134 Cyan w400 f200",
+    "dimmed": "E106 CRed/E110 CBlue/E121 CRed f200/E134 CCyan w400 f200"
+  }
+}

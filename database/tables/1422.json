@@ -1,0 +1,13 @@
+{
+  "id": 1422,
+  "display": "World War Z",
+  "xml": "World War Z",
+  "rom": "fx_wwz",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

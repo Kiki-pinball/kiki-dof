@@ -1,0 +1,14 @@
+{
+  "14": {
+    "source": "E300",
+    "normalized": "E300 I60"
+  },
+  "1": {
+    "source": "E200 Blink fu500 fd600",
+    "normalized": "E200 Blink"
+  },
+  "25": {
+    "source": "E229 Red/E230 Green",
+    "dimmed": "E229 CRed/E230 CGreen"
+  }
+}

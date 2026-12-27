@@ -1,0 +1,13 @@
+{
+  "id": 1433,
+  "display": "Williams Whirlwind",
+  "xml": "Williams Whirlwind",
+  "rom": "fx_wms_whirlwind",
+  "aliases": [],
+  "rules": {
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "29": "ON"
+  }
+}

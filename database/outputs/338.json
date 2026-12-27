@@ -1,0 +1,46 @@
+{
+  "87": {
+    "source": "White AL0 AW19 FU200 FD150 SHPFillLeftRight L1/Yellow AL20 AW19 FU200 FD150 SHPDiamond4 L1/White AL40 AW19 FU200 FD150 SHPFillLeftRight L1/Yellow AL60 AW19 FU200 FD150 SHPDiamond4 L1/White AL80 AW19 FU200 FD150 SHPFillLeftRight L1",
+    "normalized": "0,0,0"
+  },
+  "74": {
+    "source": "E103 Yellow AL0 AT0 AW100 AH15 L1/E111 Yellow AL0 AT0 AW100 AH15 L2/E120 White AL0 AT0 AW100 AH15 L3/E126 White AL0 AT0 AW100 AH15 L4/E129 Yellow AL0 AT0 AW100 AH15 L5/E131 Red Blink 400 f200 AL0 AT0 AW100 AH15 L6/E133 Yellow AL0 AT0 AW100 AH15 L7",
+    "dimmed": "E103 LYellow AL0 AT0 AW100 AH15 L1/E111 LYellow AL0 AT0 AW100 AH15 L2/E120 LWhite AL0 AT0 AW100 AH15 L3/E126 LWhite AL0 AT0 AW100 AH15 L4/E129 LYellow AL0 AT0 AW100 AH15 L5/E131 LRed Blink 400 f200 AL0 AT0 AW100 AH15 L6/E133 LYellow AL0 AT0 AW100 AH15 L7"
+  },
+  "75": {
+    "source": "E104 Blue AL0 AT0 AW100 AH15 L1/E114 Yellow AL0 AT0 AW100 AH15 L2/E125 White AL0 AT0 AW100 AH15 L3/E127 White AL0 AT0 AW100 AH15 L4/E130 Yellow AL0 AT0 AW100 AH15 L5/E132 Red Blink 400 f200 AL0 AT0 AW100 AH15 L6",
+    "dimmed": "E104 LBlue AL0 AT0 AW100 AH15 L1/E114 LYellow AL0 AT0 AW100 AH15 L2/E125 LWhite AL0 AT0 AW100 AH15 L3/E127 LWhite AL0 AT0 AW100 AH15 L4/E130 LYellow AL0 AT0 AW100 AH15 L5/E132 LRed Blink 400 f200 AL0 AT0 AW100 AH15 L6"
+  },
+  "76": {
+    "source": "E103 Yellow @flshemulo@ L1/E111 Yellow @flshemulo@ L2/E120 White @flshemulo@ L3/E126 White @flshemulo@ L4/E129 Yellow @flshemulo@ L5/E131 Red Blink 400 f200 @flshemulo@ L6/E133 Yellow @flshemulo@ L7/E105 Red @flshemuli@ L1/E107 Green @flshemuli@ L2/E112 Yellow @flshemuli@ L3/E118 White @flshemuli@ L4/E122 White @flshemuli@ L5/E124 White @flshemuli@ L6/E129 Cyan @flshemuli@ L7/E134 Yellow @flshemuli@ L8/E117 White @flshemuc@ L1/E135 Blue @flshemuc@ L2/E137 Yellow @flshemuc@ L3/E138 Yellow @flshemuc@ L4/E106 Green @flshemuri@ L1/E108 Red @flshemuri@ L2/E113 Blue @flshemuri@ L3/E119 White @flshemuri@ L4/E130 Cyan @flshemuri@ L5/E136 Red @flshemuri@ L6/E104 Blue @flshemuro@ L1/E114 Yellow @flshemuro@ L2/E125 White @flshemuro@ L3/E127 White @flshemuro@ L4/E130 Yellow @flshemuro@ L5/E132 Red Blink 400 f200 @flshemuro@ L6",
+    "dimmed": "E103 LYellow @flshemulo@ L1/E111 LYellow @flshemulo@ L2/E120 LWhite @flshemulo@ L3/E126 LWhite @flshemulo@ L4/E129 LYellow @flshemulo@ L5/E131 LRed Blink 400 f200 @flshemulo@ L6/E133 LYellow @flshemulo@ L7/E105 LRed @flshemuli@ L1/E107 LGreen @flshemuli@ L2/E112 LYellow @flshemuli@ L3/E118 LWhite @flshemuli@ L4/E122 LWhite @flshemuli@ L5/E124 LWhite @flshemuli@ L6/E129 LCyan @flshemuli@ L7/E134 LYellow @flshemuli@ L8/E117 LWhite @flshemuc@ L1/E135 LBlue @flshemuc@ L2/E137 LYellow @flshemuc@ L3/E138 LYellow @flshemuc@ L4/E106 LGreen @flshemuri@ L1/E108 LRed @flshemuri@ L2/E113 LBlue @flshemuri@ L3/E119 LWhite @flshemuri@ L4/E130 LCyan @flshemuri@ L5/E136 LRed @flshemuri@ L6/E104 LBlue @flshemuro@ L1/E114 LYellow @flshemuro@ L2/E125 LWhite @flshemuro@ L3/E127 LWhite @flshemuro@ L4/E130 LYellow @flshemuro@ L5/E132 LRed Blink 400 f200 @flshemuro@ L6"
+  },
+  "85": {
+    "source": "ON Yellow AT0 AL0 AW100 AH100",
+    "dimmed": "ON LYellow AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Yellow AL0 AT0",
+    "dimmed": "ON LYellow AL0 AT0"
+  },
+  "23": {
+    "source": "E103 Yellow/E111 Yellow/E120 White/E126 White/E129 Yellow/E131 Red Blink 400 f200/E133 Yellow",
+    "dimmed": "E103 CYellow/E111 CYellow/E120 CWhite/E126 CWhite/E129 CYellow/E131 CRed Blink 400 f200/E133 CYellow"
+  },
+  "24": {
+    "source": "E105 Red/E107 Green/E112 Yellow/E118 White/E122 White/E124 White/E129 Cyan/E134 Yellow",
+    "dimmed": "E105 CRed/E107 CGreen/E112 CYellow/E118 CWhite/E122 CWhite/E124 CWhite/E129 CCyan/E134 CYellow"
+  },
+  "25": {
+    "source": "E117 White/E135 Blue/E137 Yellow/E138 Yellow",
+    "dimmed": "E117 CWhite/E135 CBlue/E137 CYellow/E138 CYellow"
+  },
+  "26": {
+    "source": "E106 Green/E108 Red/E113 Blue/E119 White/E130 Cyan/E136 Red",
+    "dimmed": "E106 CGreen/E108 CRed/E113 CBlue/E119 CWhite/E130 CCyan/E136 CRed"
+  },
+  "27": {
+    "source": "E104 Blue/E114 Yellow/E125 White/E127 White/E130 Yellow/E132 Red Blink 400 f200",
+    "dimmed": "E104 CBlue/E114 CYellow/E125 CWhite/E127 CWhite/E130 CYellow/E132 CRed Blink 400 f200"
+  }
+}

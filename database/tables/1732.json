@@ -1,0 +1,30 @@
+{
+  "id": 1732,
+  "display": "Borderlands (Original 2026)",
+  "xml": "Borderlands (Original 2026)",
+  "rom": "borderlands",
+  "aliases": [],
+  "rules": {
+    "1": "E125 Blink fu500 fd600",
+    "4": "ON",
+    "5": "ON",
+    "6": "ON",
+    "8": "E101",
+    "9": "E102",
+    "14": "E122",
+    "15": "E124/E136",
+    "17": "E103",
+    "18": "E104",
+    "19": "E127",
+    "28": "ON Indigo",
+    "29": "ON",
+    "30": "E139",
+    "31": "ON Indigo",
+    "36": "E109",
+    "62": "E126",
+    "72": "ON Indigo",
+    "85": "ON Indigo AT0 AL0 AW100 AH100",
+    "96": "ON Indigo L13 AT0 AFDEN40 AFMIN75 AFMAX250 AFFADE250",
+    "112": "E125 Indigo Blink fu500 fd600 AT0 AL0"
+  }
+}

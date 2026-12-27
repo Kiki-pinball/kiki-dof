@@ -1,0 +1,58 @@
+{
+  "87": {
+    "source": "Orange L0 AT0 APCMagenta",
+    "normalized": "0,0,0"
+  },
+  "14": {
+    "source": "S6",
+    "normalized": "S6 I60"
+  },
+  "2": {
+    "source": "E106 Blink fu500 fd550",
+    "normalized": "E106 Blink"
+  },
+  "74": {
+    "source": "W34 Magenta f200 AT0 AH12 L0/W43 Yellow f200 AT0 AH12 L1",
+    "dimmed": "W34 LMagenta f200 AT0 AH12 L0/W43 LYellow f200 AT0 AH12 L1"
+  },
+  "75": {
+    "source": "W24 Yellow f50 AT0 AH12 L0/W28 Yellow f200 AT0 AH12 L1/W35 Red AT0 AH12 L2",
+    "dimmed": "W24 LYellow f50 AT0 AH12 L0/W28 LYellow f200 AT0 AH12 L1/W35 LRed AT0 AH12 L2"
+  },
+  "76": {
+    "source": "W34 Magenta f200 @flshemulo@ L1/W43 Yellow f200 @flshemulo@ L2/W25 Red f50 @flshemuli@ L1/W42 Green f200 @flshemuli@ L2/W26 Red f50 @flshemuc@ L1/W23 Blue f50 @flshemuri@ L1/W27 Red f50 @flshemuri@ L2/W31 Red Blink 600 f300 @flshemuri@ L3/W33 White @flshemuri@ L4/W41 Green f200 @flshemuri@ L5/W24 Yellow f50 @flshemuro@ L1/W28 Yellow f200 @flshemuro@ L2/W35 Red @flshemuro@ L3",
+    "dimmed": "W34 LMagenta f200 @flshemulo@ L1/W43 LYellow f200 @flshemulo@ L2/W25 LRed f50 @flshemuli@ L1/W42 LGreen f200 @flshemuli@ L2/W26 LRed f50 @flshemuc@ L1/W23 LBlue f50 @flshemuri@ L1/W27 LRed f50 @flshemuri@ L2/W31 LRed Blink 600 f300 @flshemuri@ L3/W33 LWhite @flshemuri@ L4/W41 LGreen f200 @flshemuri@ L5/W24 LYellow f50 @flshemuro@ L1/W28 LYellow f200 @flshemuro@ L2/W35 LRed @flshemuro@ L3"
+  },
+  "81": {
+    "source": "E106 Magenta AT85  AH15 AFDEN20 AFMIN100 AFMAX160/E106 Orange AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "E106 LMagenta AT85  AH15 AFDEN20 AFMIN100 AFMAX160/E106 LOrange AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "85": {
+    "source": "ON Magenta AT0 AL0 AW100 AH100",
+    "dimmed": "ON LMagenta AT0 AL0 AW100 AH100"
+  },
+  "96": {
+    "source": "ON Orange AL0 AT0",
+    "dimmed": "ON LOrange AL0 AT0"
+  },
+  "117": {
+    "source": "E106 Magenta AT85  AH15 AFDEN20 AFMIN100 AFMAX160/E106 Orange AT85  AH15 AFDEN20 AFMIN100 AFMAX160",
+    "dimmed": "E106 LMagenta AT85  AH15 AFDEN20 AFMIN100 AFMAX160/E106 LOrange AT85  AH15 AFDEN20 AFMIN100 AFMAX160"
+  },
+  "23": {
+    "source": "W34 Magenta f200/W43 Yellow f200",
+    "dimmed": "W34 CMagenta f200/W43 CYellow f200"
+  },
+  "24": {
+    "source": "W42 Green f200",
+    "dimmed": "W42 CGreen f200"
+  },
+  "26": {
+    "source": "W33 White/W41 Green f200",
+    "dimmed": "W33 CWhite/W41 CGreen f200"
+  },
+  "27": {
+    "source": "W28 Yellow f200/W35 Red",
+    "dimmed": "W28 CYellow f200/W35 CRed"
+  }
+}
