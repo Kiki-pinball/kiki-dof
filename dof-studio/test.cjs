@@ -30,7 +30,15 @@ async function wait(fn){
 }
 (async()=>{
  await w.eval(doc.scripts[1].textContent);
- A(one('#main h1'),one('#main').textContent);
+ A(!one('#welcome').hidden&&one('#layout').hidden);
+ const words=[...one('#welcome').querySelectorAll('.logo,h1,button')].flatMap(el=>el.textContent.trim().split(/\s+/));
+ A(words.length<20,words.join(' '));
+ click('explore');
+ A(one('#lookup')&&one('#layout').hidden);
+ one('#lookup').value='acd_168';one('#lookup').dispatchEvent(new w.Event('input'));
+ click('guide','item0');A.equal(one('#welcomeTitle').textContent,'ACDC');
+ click('guide','item0');A(one('#paths details'));A.equal(w.localStorage.length,0);
+ one('#stepBack').click();one('#stepBack').click();one('#stepBack').click();
  click('about');
  A.match(one('#engineCode').textContent,/function createEngine/);
  one('#historyQuery').value='Out Of Sight';
@@ -38,6 +46,8 @@ async function wait(fn){
  A.match(one('#historyRows').textContent,/Phil_/);
  click('history');A.deepEqual(JSON.parse(await downloaded.text()),db.history);
  click('close');
+ click('explore');click('advanced','tables');
+ click('cab');click('demo');click('accept');click('nav','tables');
  one('#q').value='acd_168';one('#q').dispatchEvent(new w.Event('input',{bubbles:true}));
  click('table',208);
  function chooseToy(k){

@@ -1,0 +1,160 @@
+[
+  {
+    "file": "pinone-main.webp",
+    "ids": [11],
+    "label": "PinOne Main (CSD)",
+    "maker": "Cleveland Software Design",
+    "credit": "Cleveland Software Design",
+    "alt": "Square black board with green terminals across the top and down the right.",
+    "source": "https://www.clevelandsoftwaredesign.com/pinball-parts/p/pinone-main-virtual-pinball-connection-board"
+  },
+  {
+    "file": "pinone-mini.webp",
+    "ids": [11],
+    "label": "PinOne Mini (CSD)",
+    "maker": "Cleveland Software Design",
+    "credit": "Cleveland Software Design",
+    "alt": "Black board with white button sockets and two blue dials on the left.",
+    "source": "https://www.clevelandsoftwaredesign.com/pinball-parts/p/pinone-mini-virtual-pinball-connection-board"
+  },
+  {
+    "file": "csd-led.webp",
+    "ids": [30, 31],
+    "label": "Addressable LED (CSD)",
+    "maker": "Cleveland Software Design",
+    "credit": "Cleveland Software Design",
+    "alt": "Two columns of green connectors above a purple module.",
+    "note": "Match the WS2811 number to your DOF setup.",
+    "source": "https://www.clevelandsoftwaredesign.com/pinball-parts/p/addressable-led-controller"
+  },
+  {
+    "file": "sainsmart.jpeg",
+    "ids": [40],
+    "label": "SainSmart USB relay",
+    "maker": "SainSmart",
+    "aliases": "Cleveland Software Design CSD starter kit",
+    "credit": "SainSmart",
+    "alt": "Eight blue relays in two rows on a white board.",
+    "note": "Some Cleveland Software Design starter kits use this USB relay board.",
+    "source": "https://www.sainsmart.com/products/8-channel-12v-usb-relay-module"
+  },
+  {
+    "file": "kl25z.png",
+    "ids": [8, 51],
+    "label": "FRDM-KL25Z",
+    "maker": "NXP Semiconductors (formerly Freescale)",
+    "makerSource": "https://www.nxp.com/part/FRDM-KL25Z",
+    "aliases": "Cleveland Software Design CSD Pinscape",
+    "credit": "MJR",
+    "alt": "Small dark board with two USB sockets at one end and a white QR code.",
+    "note": "Running Pinscape firmware? Choose Pinscape 1. Check the firmware if you’re unsure.",
+    "source": "https://github.com/mjrgh/PinscapeConfigTool/blob/master/PinscapeConfigTool/html/kl25z.png"
+  },
+  {
+    "file": "pinscape.png",
+    "ids": [51],
+    "label": "Pinscape expansion",
+    "maker": "DIY design by Michael J. Roberts (MJR)",
+    "makerSource": "https://github.com/mjrgh/Pinscape_Controller",
+    "credit": "MJR",
+    "alt": "Stack of blue, green and red boards marked PINSCAPE.",
+    "source": "https://github.com/mjrgh/PinscapeConfigTool/blob/master/PinscapeConfigTool/html/expansionStack.png"
+  },
+  {
+    "file": "pico.jpeg",
+    "ids": [120],
+    "label": "Pinscape Pico",
+    "maker": "Raspberry Pi",
+    "makerSource": "https://github.com/mjrgh/PinscapePico",
+    "credit": "Adafruit",
+    "alt": "Narrow green Raspberry Pi Pico with a USB connector at one end.",
+    "note": "Check that your Pico runs Pinscape Pico firmware by Michael J. Roberts (MJR).",
+    "source": "https://www.adafruit.com/product/4864"
+  },
+  {
+    "file": "ledwiz.jpeg",
+    "ids": [1, 2],
+    "label": "LED-Wiz",
+    "maker": "Groovy Game Gear",
+    "makerSource": "https://groovygamegear.com/webstore/index.php?main_page=product_info&products_id=239",
+    "credit": "ArcadeWinkel",
+    "alt": "Green board with blue screw terminals along both sides and silver heat sinks.",
+    "note": "Match the device number to your DOF setup.",
+    "source": "https://www.arcadewinkel.nl/de/platinen/led-controller/led-wiz-tm-usb-kompatibler-32-port-beleuchtungs-und-ausgangscontroller-mit-kuehlkoerpern"
+  },
+  {
+    "file": "pac-drive.jpeg",
+    "ids": [19],
+    "label": "PAC Drive",
+    "maker": "Ultimarc",
+    "credit": "Ultimarc",
+    "alt": "Green board with two rows of gray screw terminals and a square USB socket.",
+    "source": "https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/"
+  },
+  {
+    "file": "pacled64.jpeg",
+    "ids": [20],
+    "label": "PacLED64",
+    "maker": "Ultimarc",
+    "credit": "Ultimarc",
+    "alt": "Green board with two black heat sinks and rows of pins.",
+    "source": "https://www.ultimarc.com/output/led-and-output-controllers/pacled64/"
+  },
+  {
+    "file": "ultimate-io.jpeg",
+    "ids": [27],
+    "label": "I-PAC Ultimate I/O",
+    "maker": "Ultimarc",
+    "credit": "Ultimarc",
+    "alt": "Wide green board marked ULTIMATE I/O with pins on three sides.",
+    "source": "https://www.ultimarc.com/control-interfaces/i-pacs/i-pac-ultimate-i-o/"
+  },
+  {
+    "file": "hue-bridge.jpeg",
+    "ids": [70],
+    "label": "Hue Bridge",
+    "maker": "Signify (Philips Hue)",
+    "makerSource": "https://www.assets.signify.com/is/content/PhilipsLighting/Assets/signify/global/20211013-Philips-Hue-bridge.pdf",
+    "credit": "Philips Hue",
+    "alt": "White square hub with rounded corners and a circular button.",
+    "source": "https://www.philips-hue.com/en-gb/p/hue-bridge/8719514342583"
+  },
+  {
+    "file": "pincontrol-1.jpeg",
+    "ids": [80],
+    "label": "PinControl 1",
+    "maker": "VPIN-SHOP",
+    "credit": "VPIN-SHOP",
+    "alt": "Black boards with rows of chips and a blue module on each.",
+    "source": "https://www.vpin-shop.com/home/vpinshop/toys/controller/pincontrol1/"
+  },
+  {
+    "file": "pincontrol-2.jpeg",
+    "ids": [85],
+    "label": "PinControl 2",
+    "maker": "VPIN-SHOP",
+    "credit": "VPIN-SHOP",
+    "alt": "Black board marked PinControl 2 with a red socket and black heat sinks.",
+    "source": "https://www.vpin-shop.com/home/vpinshop/toys/controller/pincontrol-2/"
+  },
+  {
+    "file": "dudes-cab.jpeg",
+    "ids": [90],
+    "label": "Dude’s Cab V1",
+    "maker": "L’Atelier d’Arnoz",
+    "credit": "L’Atelier d’Arnoz",
+    "alt": "Black board with green terminals and a white DUDE’S CAB logo.",
+    "source": "https://dude.arnoz.com/dude_Cab_English_guide.pdf#page=2"
+  },
+  {
+    "file": "dmx-an2.jpeg",
+    "ids": [100],
+    "label": "Art-Net example",
+    "maker": "Chauvet DJ",
+    "aliases": "DMX-AN2",
+    "credit": "Chauvet DJ",
+    "alt": "Silver DMX-AN2 box with an Ethernet socket.",
+    "note": "Art-Net sends lighting commands over a network. The DMX-AN2 shown here is one compatible device.",
+    "source": "https://www.chauvetdj.com/products/dmx-an2/"
+  }
+]

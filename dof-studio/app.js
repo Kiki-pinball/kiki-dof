@@ -5,6 +5,7 @@ const zipData=Uint8Array.from(atob(el('dataset').textContent.trim()),c=>c.charCo
 const base=await new Response(new Blob([zipData]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
 let db=base,engine,tables;const importer=dofImporter(base),{toys,devices}=base;
 const paths={community:'M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5',
+ camera:'M3 7h4l2-3h6l2 3h4v13H3z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
  ports:'M5 4h14v16H5z M9 8h6v8H9z M2 7h3M2 12h3M2 17h3M19 7h3M19 12h3M19 17h3',
  tables:'M3 4h18v16H3z M3 10h18M3 15h18M10 10v10',
  variables:'M4 5h6m4 0h6M4 12h11m4 0h1M4 19h2m4 0h10M10 3h4v4h-4zM15 10h4v4h-4zM6 17h4v4H6z',
@@ -34,10 +35,11 @@ function fresh(name='My cabinet'){
  return {name,variables:{...db.defaults},mx:[],combos:{},devices:[],templates:[],overrides:{},warnings:[]};
 }
 function demo(){return {...fresh(),...structuredClone(db.demo),combos:{},name:'Example cabinet',example:true}}
-let p=demo(),saved=false;
+let p=fresh(),saved=false;
 try{const x=localStorage.getItem(key);if(x){p=JSON.parse(x);saved=true}}catch{}
 /*LIBRARY*/
 function say(message){
+ if(!welcome.hidden&&!modal.open){el('stepError').textContent=message;return}
  if(modal.open){el('msg').textContent=message;return}
  const t=el('toast');t.textContent=message;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,4400);
 }
@@ -85,7 +87,12 @@ function render(){
  el('actions').innerHTML=btn('import','Import','import')+btn('save','Save project','save')+btn('nav','Generate ZIP','export','primary','export');
  ({ports:wiring,community,tables:library,variables:settings,combos:combinations,templates:templatePage,export:output})[page]();
 }
-function go(k){page=k;index=0;filter='All';modal.close();render();window.scrollTo(0,0)}
+function go(k){
+ const entering=!welcome.hidden;
+ started=true;welcome.hidden=true;layout.hidden=false;
+ page=k;index=0;filter='All';modal.close();render();window.scrollTo(0,0);
+ if(entering){main.tabIndex=-1;main.focus()}
+}
 function pager(items,fn,limit=16){
  const pages=Math.max(1,Math.ceil(items.length/limit));index=Math.max(0,Math.min(index,pages-1));
  return fn(items.slice(index*limit,(index+1)*limit))+`<div class="between pages"><span>${items.length?index*limit+1:0}–${Math.min((index+1)*limit,items.length)} of ${items.length.toLocaleString()}</span><div class="flex">${btn('page','Previous','','',-1,index===0)}${btn('page','Next','','',1,index>=pages-1)}</div></div>`;
@@ -96,6 +103,7 @@ function wiring(){
  (!d?`<div class="panel empty">Add a controller or import an existing cabinet to begin.${btn('import','Import setup','import')}</div>`:
  `<div class="tabs">${p.devices.map((x,i)=>btn('device',x.name,'ports',i===device?'active':'',i)).join('')}</div>
  <div class="device"><div><span class="overline">${p.example?'Example setup · ':''}Controller ${d.controller_id}</span><h2>${esc(d.name)}</h2><small class="mono">${engine.file(d.controller_id)}</small><div class="flex"><span><strong>${count(d)}</strong> toys</span><span><strong>${slots(d).filter(o=>o.k||o.owner).length} / ${d.outputs}</strong> ports used</span></div></div>${board(d)}</div>
+ ${portHelp(d.controller_id)}
  <div class="panel"><div class="tools">${search('Search port or toy')}<div class="tabs" id="filters"></div></div><div id="rows"></div></div><div class="end">${btn('removeDevice','Remove controller','','flat danger')}</div>`);
  if(d)portRows();
 }
@@ -206,23 +214,39 @@ function preview(){
 function newDevice(){
  const available=Object.entries(devices).filter(([id])=>!p.devices.some(d=>d.controller_id==id));
  if(!available.length)return say('All supported controller IDs are in use.');
- dialog('Add controller',select('Controller and output count','dev',available.map(([id,[n,c]])=>[id,n+' · '+c+' outputs · #'+id]),available[0][0])+'<p>Only controller IDs in this catalog are offered.</p>'+end('add','Add controller'));
+ dialog('Add controller',select('Controller and output count','dev',available.map(([id,[,c]])=>[id,controllerLabel(id)+' · '+c+' outputs · #'+id]),available[0][0])+'<p>Only controller IDs in this catalog are offered.</p>'+end('add','Add controller'));
 }
 function cabDialog(){
- dialog('Cabinet workspace',input('name','Cabinet name',p.name)+`<p>One active cabinet is stored locally. Save a project file to keep a separate copy before switching.</p><div class="end">${btn('rename','Rename','edit')}${btn('save','Save project','save','primary')}</div><div class="panel">${btn('new','Start a blank cabinet','add','row')}${btn('import','Import an existing setup','import','row')}${btn('demo','Open example cabinet','ports','row')}</div>`);
+ dialog('Cabinet workspace',input('name','Cabinet name',p.name)+`<p>One active cabinet is stored locally. Save a project file to keep a separate copy before switching.</p><div class="end">${btn('rename','Rename','edit')}${btn('save','Save project','save','primary')}</div><div class="panel">${btn('new','Set up a cabinet','add','row')}${btn('import','Import an existing setup','import','row')}${btn('demo','Open example cabinet','ports','row')}</div>`);
 }
-function review(x,notes=[]){
+function review(x,notes=[],originals=new Map()){
  if(typeof x.name!=='string'||!Array.isArray(x.mx)||!Array.isArray(x.warnings)||!x.devices.every(d=>Number.isSafeInteger(d.controller_id)&&d.controller_id>0&&Number.isInteger(d.outputs)&&d.outputs>0&&d.outputs<=512&&typeof d.name==='string'&&Object.entries(d.assignments).every(([k,v])=>/^[1-9]\d*$/.test(k)&&+k<=d.outputs&&Number.isSafeInteger(v)&&v>=0)))throw Error('Invalid controller data. Inspect the original files.');
  if(!Object.keys(x.combos).every(k=>/^[1-9]\d*$/.test(k)&&typeof x.combos[k].name==='string'&&Array.isArray(x.combos[k].toys)&&x.combos[k].toys.every(i=>Number.isSafeInteger(i)&&toys[i])))throw Error('Invalid combination data.');
+ const comparison=compareInputs(x,originals);
  candidate=x;
- dialog('Review import',`<h3>${esc(x.name)}</h3><p>${x.devices.length} controllers · ${x.devices.reduce((s,d)=>s+count(d),0)} toy assignments · ${Object.keys(x.overrides).length} edited tables · ${x.templates.length} templates</p>`+[...new Set([...notes,...x.warnings,...engine.validate(x)])].map(warn).join('')+warn('This replaces the active workspace. Save the current project first if you need it.')+end('accept','Use this setup',btn('save','Save current','save')));
+ const quantity=(n,noun)=>n+' '+noun+(n===1?'':'s');
+ const summary=[quantity(x.devices.length,'controller'),quantity(x.devices.reduce((s,d)=>s+count(d),0),'toy assignment'),
+  quantity(Object.keys(x.overrides).length,'edited table'),quantity(x.templates.length,'template')];
+ const issues=[...new Set([...notes,...x.warnings,...engine.validate(x)])];
+ if(!welcome.hidden){
+  modal.close();
+  const alerts=issues.length?'<details class="notice"><summary>Check '+issues.length+(issues.length===1?' item':' items')+'</summary>'+issues.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':'';
+  step('Review your setup',comparison+
+   '<details><summary>Setup details</summary><p>'+esc(x.name)+'</p><p>'+summary.join(' · ')+'</p></details>'+
+   alerts+replacementNotice()+backupButton()+btn('accept','Use this setup','check','primary'),importGuide);
+  return;
+ }
+ dialog('Review import',`<h3>${esc(x.name)}</h3><p>${summary.join(' · ')}</p>`+
+  comparison+issues.map(warn).join('')+
+  replacementNotice()+end('accept','Use this setup',backupButton()));
 }
-async function importFiles(files){
+async function importFiles(files,current){
  if(!files.length)return;
  if(files.length>256||files.reduce((a,f)=>a+f.size,0)>96*1024**2)throw Error('Select at most 256 files totaling 96 MiB.');
- const items=[],templates=[];
+ const items=[],templates=[],originals=new Map();
  for(const file of files){
   const bytes=new Uint8Array(await file.arrayBuffer());
+  if(!current())return;
   if(file.name.toLowerCase().endsWith('.json')){
     const obj=JSON.parse(new TextDecoder().decode(bytes));
     if(['dof-game-1','dof-profile-1'].includes(obj.format)){if(files.length!==1)throw Error('Import one contribution at a time.');return inspectRecord(obj,'add')}
@@ -236,7 +260,8 @@ async function importFiles(files){
   }
   items.push({name:file.name,bytes});
  }
- const result=items.length?await importer.read(items):{devices:[],tables:[],warnings:[]};
+ const result=items.length?await importer.read(items,(id,muted,bytes)=>originals.set(engine.file(id,muted),bytes)):{devices:[],tables:[],warnings:[]};
+ if(!current())return;
  const c=result.cabinet;
  const x=c||result.devices.length?fresh(c?.name||'Imported cabinet'):structuredClone(p);
  if(c){
@@ -259,13 +284,18 @@ async function importFiles(files){
  }
  x.templates.push(...templates.map(t=>({...t,is_active:false})));
  if(templates.length)x.warnings.push('Imported templates start inactive. Review their order and conditions before activation.');
- review(x);
+ review(x,[],originals);
 }
 
 
 async function action(a,v){
  const n=Number(v),d=active(),value=id=>el(id).value.trim(),on=id=>el(id).checked;
  switch(a){
+ case 'home':home();break;
+ case 'begin':connectionGuide('new');break;
+ case 'explore':if(started)cabinetMenu();else browseGames(home);break;
+ case 'guide':guideActions.get(v)?.();break;
+ case 'advanced':go(v||'ports');break;
  case 'close':modal.close();break;
  case 'newGame':case 'draftGame':case 'profileForm':case 'draftProfile':case 'addRecord':case 'share':case 'downloadRecord':case 'loadWiring':recordAction(a,n);break;
  case 'nav':go(v);break;
@@ -274,10 +304,11 @@ async function action(a,v){
  case 'cab':cabDialog();break;
  case 'save':profile();break;
  case 'rename':if(!value('name'))throw Error('Give your cabinet a name.');p.name=value('name');commit();break;
- case 'new':review(fresh());break;
+ case 'new':modal.close();connectionGuide('new',()=>go(page));break;
  case 'demo':review(demo());break;
- case 'accept':rebuild(candidate);p=candidate;candidate=null;device=0;persist();go('ports');if(!active())newDevice();else if(!saved)say('Browser storage is unavailable. Save a project file before closing.');break;
- case 'import':modal.close();el('files').click();break;
+ case 'accept':useProject(candidate);break;
+ case 'import':importGuide();break;
+ case 'chooseFiles':el('files').click();break;
  case 'device':device=n;go('ports');break;
  case 'addDevice':newDevice();break;
  case 'add':{
@@ -350,7 +381,7 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
  const b=e.target;
- if(b.id==='files'){importFiles([...b.files]).catch(e=>say(e.message));b.value='';return}
+ if(b.id==='files'){readSelection([...b.files]);b.value='';return}
  if(page!=='variables'||modal.open)return;
  if(b.dataset.control){const k=b.dataset.control;p.variables[k]=typeof db.defaults[k]==='number'?Number(b.value):b.value}
  else if(b.dataset.mx){
@@ -361,6 +392,10 @@ document.addEventListener('change',e=>{
  else return;
  persist();el('saved').textContent=saved?'Saved in this browser':'Use Save project for a copy';
 });
-render();
+if(saved)cabinetMenu();else home();
 
-})().catch(error=>{document.getElementById('main').textContent='Cannot open Kiki DOF. Use a current browser. '+error.message});
+})().catch(error=>{
+ document.getElementById('welcome').hidden=true;
+ document.getElementById('layout').hidden=false;
+ document.getElementById('main').textContent='Cannot open Kiki DOF. Use a current browser. '+error.message;
+});

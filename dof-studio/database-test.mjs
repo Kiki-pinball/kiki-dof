@@ -22,6 +22,17 @@ for (const t of catalog.tables) {
 }
 console.log('PASS offline page, history, ROM ordering and alias outputs');
 
+// A board's number determines its file even if the user starts with board 2.
+const pair = [1,2].map(id => ({
+  controller_id:id, name:db.devices[id][0], outputs:db.devices[id][1],
+  assignments:{1:id === 1 ? 8 : 14}
+}));
+const normal = await engine.generate({...cabinet,devices:pair});
+const reverse = await engine.generate({...cabinet,devices:[...pair].reverse()});
+assert.ok(normal.has('directoutputconfig.ini') && normal.has('directoutputconfig2.ini'));
+assert.deepEqual(reverse,normal);
+console.log('PASS identical generated files in both controller orders');
+
 // The reference check is separate so contributors can intentionally change game rules.
 if (process.argv.includes('--reference')) {
   assert.equal(db.tables.length,1612);

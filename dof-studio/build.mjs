@@ -91,13 +91,27 @@ export function database() {
   return db;
 }
 
+function controllerPhotos(devices) {
+  const dir = 'dof-studio/controllers/';
+  return json(dir + 'photos.json').map(({file, ...photo}) => {
+    if (!/^[a-z0-9-]+\.(jpeg|png|webp)$/.test(file) || !photo.alt || !photo.label || !photo.credit || !photo.maker ||
+        new URL(photo.source).protocol !== 'https:' || !photo.ids.length ||
+        !photo.ids.every(id => Number.isInteger(id) && Object.hasOwn(devices, id)))
+      fail('Check controller photo ' + file);
+    const data = fs.readFileSync(path.join(root, dir, file)).toString('base64');
+    return {...photo, src: 'data:image/' + file.split('.')[1] + ';base64,' + data};
+  });
+}
+
 export function page(db) {
   const source = name => read('dof-studio/' + name);
+  // Photos belong to the offline editor, never to the cabinet's output files.
+  const snapshot = {...db, controllerPhotos: controllerPhotos(db.devices)};
   const scripts = ['import-core.js','engine.js','records.js','app.js'].map(source).join('\n')
-    .replace('/*LIBRARY*/', () => source('library.inc') + '\n' + source('inspect.inc'));
-  return source('index.html').replace('/*STYLE*/', () => source('style.css'))
+    .replace('/*LIBRARY*/', () => ['library.inc','inspect.inc','welcome.inc','guide.inc','game-guide.inc','cabinet-model.inc','cabinet-devices.inc','cabinet.inc'].map(source).join('\n'));
+  return source('index.html').replace('/*STYLE*/', () => source('style.css')+'\n'+source('cabinet.css'))
     .replace('/*SCRIPTS*/', () => scripts)
-    .replace('__SNAPSHOT__', gzipSync(JSON.stringify(db), {level: 6}).toString('base64'));
+    .replace('__SNAPSHOT__', gzipSync(JSON.stringify(snapshot), {level: 6}).toString('base64'));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -106,6 +120,18 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
               'history entries,', db.records.length, 'additional records');
   if (!process.argv.includes('--check')) {
     fs.mkdirSync(path.join(root,'dist'), {recursive:true});
-    fs.writeFileSync(path.join(root,'dist/index.html'), page(db));
+    const file = path.join(root,'dist/index.html');
+    fs.writeFileSync(file, page(db));
+    if (process.argv.includes('--site')) {
+      const site = path.join(root,'dist/site');
+      fs.mkdirSync(site, {recursive:true});
+      for (const entry of fs.readdirSync(site, {withFileTypes:true})) {
+        if (!entry.isFile() || !['index.html','_headers'].includes(entry.name)) {
+          fail('Unexpected site file: ' + entry.name);
+        }
+      }
+      fs.copyFileSync(file, path.join(site,'index.html'));
+      fs.copyFileSync(path.join(root,'dof-studio/_headers'), path.join(site,'_headers'));
+    }
   }
 }

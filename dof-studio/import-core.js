@@ -80,7 +80,7 @@ function dofImporter(catalog) {
     if(obj.type==='table_config_all'&&obj.configs&&typeof obj.configs==='object')return {type:'tables',devices:[],tables:obj.configs};
     throw Error('Select a cabinet, device, or table export.');
   }
-  async function read(files){
+  async function read(files,onIni){
     let size=0,expanded=0;
     const result={format:'kiki-dof-import-v1',sources:[],devices:[],tables:[],warnings:[]};
     const warnings=new Set(),byId=new Map(),inis=new Map(),native=[];
@@ -129,6 +129,7 @@ function dofImporter(catalog) {
         const pair=inis.get(ini.id)||{},k=ini.noFeedback?'muted':'normal';
         requireOK(!pair[k],'Duplicate INI for controller '+ini.id+'. Select one setup.');
         pair[k]=ini;inis.set(ini.id,pair);
+        onIni?.(ini.id,ini.noFeedback,item.bytes);
       }
     }
     requireOK(native.filter(x=>x.type==='cabinet').length<=1,'Select only one cabinet.');

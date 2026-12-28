@@ -6,12 +6,44 @@ Edit DirectOutput rules, map cabinet ports and generate configuration files. The
 
 Use Node.js 22 or newer. From the repository root, run `node dof-studio/build.mjs` and open `dist/index.html`. The same file runs offline or on a static web server. No package installation or account is needed to build it.
 
+## Prepare the DOF website
+
+Run `npm test --prefix dof-studio` after installing the test dependencies. Run `node dof-studio/build.mjs --site` and `wrangler deploy --dry-run` from the repository root to check the upload. Only the standalone editor and its HTTP headers belong in `dist/site`. The dedicated Worker route covers `dof.kiki-pinball.com/*` and leaves the other hosts alone.
+
+## Set up a cabinet
+
+Choose **Set up a cabinet**. Start with any controller. **Identify by photo** lets you compare boards offline. Check the firmware and controller number before choosing. Review the connection before saving. **Back** lets you change the previous answer.
+
+After choosing a controller, drag the cabinet to rotate or tilt it. **Top** and **Front** give straight views. **3D** restores the starting angle. **Devices** hides or shows the hardware drawings. Each drawing shows one possible device for a DOF effect.
+
+Drag a device from the **Toolkit** onto a cabinet surface. You can also select it and tap a destination or use the arrow keys. Search by effect or hardware name. **Mine** shows placed and connected devices. **Save layout** stores positions in your project. Reopen them in **Cabinet view**.
+
+**Guides** traces the mounting point from the lower front-left corner of the cabinet box. X runs right, Y runs toward the back, and Z runs up. The estimates are in millimeters, with the legs excluded from the height.
+
+The drawing uses estimated dimensions. Positions are visual notes, one per DOF toy. Older flat layouts are projected onto the nearest corresponding panel. Moving a device never changes a port, trigger or LED matrix configuration. Use **Connect** to assign ports.
+
+The [photo catalog](dof-studio/controllers/photos.json) lists sources and matching DOF controller IDs. Redistribution permission has been confirmed for the 16 included photos.
+
+Select a controller and open **What is…?** to see what its port number means. **Where do I look?** points to the board, output settings or lighting configuration. See the [DOF controller reference](https://directoutput.github.io/DirectOutput/outputcontrollers_builtin.html) for lighting channel examples and [Cleveland Software Design’s setup guide](https://pinball-docs.clevelandsoftwaredesign.com/docs/DOF/configuring/) for PinOne.
+
+Under **My connections**, choose **Add a connection** for a board already in the project or **Add another controller** for a different board. Match the controller number to your DOF configuration. You can add Ledwiz 2 before Ledwiz 1.
+
+Use **Save files** to download your project. **Full editor** opens the complete workspace.
+
+## Connect a VPX game
+
+Choose **Browse games** and search for the game ID. **How VPX connects** shows which IDs share rules. For example, Flipper Left is toy 8 in the catalog. The AC/DC rule for `acd_170` uses coil `S15`, while Medieval Madness uses `S48`. Both use the same cabinet port you assigned to toy 8.
+
+Use **Add a game** for a missing ID or **Add an effect** for an existing game. Paste a literal `cGameName` assignment or a `LoadKiki` line to identify a game. The guide accepts one signal for an unused single-channel effect. Use the full editor for RGB or more complex rules.
+
+For example, `LoadKiki "MYGAME_LE/1.15.0"` selects `kiki_mygame_le-1.15.0`. Kiki forwards machine signals automatically. For custom left slingshot feedback, first check the existing hit handler. If it already calls `KikiDOF 103, DOFPulse`, map Slingshot Left to `E103`. Otherwise verify the number is free and add the call once in that handler if needed. The guide reads pasted text and saves local rules. It never runs code or changes the VPX file. Keep Kiki rows local.
+
 ## Bring an existing setup
 
-1. Keep a copy of your working configuration. Select **Import** and choose a cabinet JSON and its matching output ZIP together, a saved Studio project, or labeled INI files with their original names.
-2. Check the controller numbers, assignments, combinations and warnings. INI headers alone cannot recover every setting or custom rule.
-3. Use **Games** to search by title, ROM or alias. Pick a toy and open **Output and wiring** to see the generated expression. **Save rule** changes your cabinet. **Restore** removes that override.
-4. **Save project** downloads your private working copy. **Generate ZIP** previews and downloads the output. Check wiring and limits before using it. The editor never installs files.
+1. Keep a copy of your working configuration. Select **Import my setup** on the start page or **Import** in the editor. Choose a cabinet JSON and its matching output ZIP together, a saved Studio project, or labeled INI files with their original names.
+2. Review the comparison before accepting. It checks each supplied INI against the generated bytes. Include separate table and template exports for personal edits. Templates start inactive. INI headers alone cannot recover every setting or custom rule.
+3. Select **Browse games** to search by title, ROM or alias. Pick an effect, then expand **Rule and output**. Choose **Edit in full editor** to change a rule. **Save rule** changes your cabinet. **Restore** removes that override.
+4. Under **Save files**, use **Save my project** for a private copy or **Generate a ZIP** for the output. Check wiring and limits before using it. The editor never installs files.
 
 ## Source
 
