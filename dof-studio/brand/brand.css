@@ -1,0 +1,7 @@
+/* Kiki brand tokens, v1 draft. Keep the neon artwork separate from UI text. */
+:root { color-scheme: dark; --kiki-bg:#05020f; --kiki-surface:#160d26; --kiki-purple:#550099; --kiki-magenta:#ec009c; --kiki-violet:#a020ff; --kiki-accent:#ff67e7; --kiki-text:#ffffff; --kiki-muted:#d4cbe8; --kiki-silver:#d9dce3; --kiki-border:#594170; --kiki-font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --kiki-radius:12px; }
+.kiki-brand { display:inline-flex; align-items:center; gap:.75rem; color:var(--kiki-text); font:800 1.25rem/1 var(--kiki-font); text-decoration:none; }
+.kiki-brand img { width:48px; height:48px; object-fit:contain; border-radius:50%; }
+.kiki-button { display:inline-block; font:700 1rem/1.3 var(--kiki-font); padding:.75rem 1.1rem; border-radius:var(--kiki-radius); background:var(--kiki-purple); color:#fff; border:1px solid var(--kiki-accent); text-decoration:none; }
+.kiki-button:hover { background:#7200b7; } .kiki-button:focus-visible,.kiki-brand:focus-visible { outline:3px solid var(--kiki-accent); outline-offset:4px; }
+.kiki-note { color:var(--kiki-muted); font:400 .85rem/1.5 var(--kiki-font); }

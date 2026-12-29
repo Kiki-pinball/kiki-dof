@@ -149,7 +149,7 @@ The checks have different scope and importance. Counts describe coverage and car
 | R07 | Search past decisions and contributor credit | Verified | All 5,589 captured entries match. Search and history download passed the editor test. | [DOM] |
 | R08 | Link history to tables and users | Partial | Search covers game, submitter, reviewer and comment. Rows do not open linked tables or user profiles. | [Notes] |
 | R09 | Record new approvals and distribute updates | Missing | The bundled history is static. No process connects an accepted edit to a new public database version and client updates. | [Contribute] |
-| R10 | User accounts and private workspaces | Partial | Projects stay on the device. There is no sign-in, account recovery or cross-device private workspace. | [Home] |
+| R10 | User accounts and private workspaces | Partial | The connected build uses IC sessions and private project revisions. Tested with simulated accounts only. The standalone build uses local storage. | [Home] |
 | R11 | Support and feedback form | Missing | The original site offers a feedback form. The local app links to the repository. | [Home] |
 
 </details>

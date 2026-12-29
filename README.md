@@ -1,6 +1,6 @@
 # Kiki DOF
 
-Edit DirectOutput rules, map cabinet ports and generate configuration files. The editor runs in a browser and keeps cabinet settings on the device.
+Edit DirectOutput rules, map cabinet ports and generate configuration files. By default the editor keeps cabinet settings in the browser. The connected build offers a separate Kiki IC workspace.
 
 ## Run locally
 
@@ -8,17 +8,21 @@ Use Node.js 22 or newer. From the repository root, run `node dof-studio/build.mj
 
 ## Prepare the DOF website
 
-Run `npm test --prefix dof-studio` after installing the test dependencies. Run `node dof-studio/build.mjs --site` and `wrangler deploy --dry-run` from the repository root to check the upload. Only the standalone editor and its HTTP headers belong in `dist/site`. The dedicated Worker route covers `dof.kiki-pinball.com/*` and leaves the other hosts alone.
+Run `npm test --prefix dof-studio` with the test dependencies installed. For the connected site, follow the [IC-first rollout plan](ROLLOUT.md) and use `node dof-studio/build.mjs --ic-site`. The resulting `dist/wrangler.ic.json` targets only `dist/ic-site` on `dof.kiki-pinball.com/*`. The separate `--site` build and root Wrangler configuration serve the standalone editor without IC.
 
 ## Set up a cabinet
 
-Choose **Set up a cabinet**. Start with any controller. **Identify by photo** lets you compare boards offline. Check the firmware and controller number before choosing. Review the connection before saving. **Back** lets you change the previous answer.
+Choose **Set up a cabinet**. Select a picture and press **Continue**. With a keyboard, Tab into the grid, use the arrow keys to choose a controller, then Tab to **Continue**. **Identify by photo** lets you search by name or maker and inspect larger pictures offline. Check the firmware and controller number before choosing. Review the connection before saving. **Back** lets you change the previous answer.
 
 After choosing a controller, drag the cabinet to rotate or tilt it. **Top** and **Front** give straight views. **3D** restores the starting angle. **Devices** hides or shows the hardware drawings. Each drawing shows one possible device for a DOF effect.
+
+Hold the middle mouse button and drag to pan, even over a device. Use the wheel over the cabinet or **+** and **−** below the drawing to zoom. **Reset view** centers the cabinet and restores the starting angle and 100% zoom without moving devices. Three- and five-flasher sets start on the backbox roof unless they already have saved positions.
 
 Drag a device from the **Toolkit** onto a cabinet surface. You can also select it and tap a destination or use the arrow keys. Search by effect or hardware name. **Mine** shows placed and connected devices. **Save layout** stores positions in your project. Reopen them in **Cabinet view**.
 
 **Guides** traces the mounting point from the lower front-left corner of the cabinet box. X runs right, Y runs toward the back, and Z runs up. The estimates are in millimeters, with the legs excluded from the height.
+
+Drag for rough placement. Use **−** or **+** beside an axis to move 1 mm, or type a whole number and press Enter. Escape cancels an unfinished edit. **Undo** reverses the last move. **Reset position** returns only the selected device to its suggested location.
 
 The drawing uses estimated dimensions. Positions are visual notes, one per DOF toy. Older flat layouts are projected onto the nearest corresponding panel. Moving a device never changes a port, trigger or LED matrix configuration. Use **Connect** to assign ports.
 
@@ -28,9 +32,13 @@ Select a controller and open **What is…?** to see what its port number means. 
 
 Under **My connections**, choose **Add a connection** for a board already in the project or **Add another controller** for a different board. Match the controller number to your DOF configuration. You can add Ledwiz 2 before Ledwiz 1.
 
-Use **Save files** to download your project. **Full editor** opens the complete workspace.
+Use **Save files** to download your project. **Full editor** opens the complete workspace in dark mode by default. Choose **Light mode** or **Dark mode** in the header. This preference stays in your browser.
 
 ## Connect a VPX game
+
+Select **Browse games → Inspect a VPX table** or use the same button in **Games** in the full editor. Choose a local `.vpx` file. Expand a group to see the handler, line, statement, event and state, or choose **Save text report**. The first 100 entries per group appear on screen. The report includes all matches, with each statement shortened to 320 characters.
+
+The reader follows the compound file directory to `GameStg/GameData` and reads the embedded [VPX script record](https://github.com/vpinball/vpinball/blob/master/src/parts/pintable.cpp). It reads plain text only and never runs or saves the table. It looks for `DOF`, `DOFALT`, `KikiDOF`, `SoundFXDOF` and `SoundFXDOFALT`. It lists `B2SSetData` separately as indirect. Literal calls suggest possible events. The reader cannot establish which paths run, resolve variables, infer custom helper behavior or see ROM events and external scripts. Unsupported containers, protected or missing scripts and oversized streams may be unreadable. Limits include 16 MiB of GameData and 4 MiB of script.
 
 Choose **Browse games** and search for the game ID. **How VPX connects** shows which IDs share rules. For example, Flipper Left is toy 8 in the catalog. The AC/DC rule for `acd_170` uses coil `S15`, while Medieval Madness uses `S48`. Both use the same cabinet port you assigned to toy 8.
 
@@ -44,6 +52,14 @@ For example, `LoadKiki "MYGAME_LE/1.15.0"` selects `kiki_mygame_le-1.15.0`. Kiki
 2. Review the comparison before accepting. It checks each supplied INI against the generated bytes. Include separate table and template exports for personal edits. Templates start inactive. INI headers alone cannot recover every setting or custom rule.
 3. Select **Browse games** to search by title, ROM or alias. Pick an effect, then expand **Rule and output**. Choose **Edit in full editor** to change a rule. **Save rule** changes your cabinet. **Restore** removes that override.
 4. Under **Save files**, use **Save my project** for a private copy or **Generate a ZIP** for the output. Check wiring and limits before using it. The editor never installs files.
+
+## Try account saves locally
+
+Run `node dof-studio/build.mjs --mock-ic` and open `dist/ic-preview.html`. Use synthetic files. Select Sky or River, choose **Use Kiki IC ? Open IC setup**, review an import, and confirm **Use and save**. Switch players and switch back to check restoration. This simulation stores each demo player's setup in browser storage, separate from the normal offline project. It offers no authentication or privacy on a shared computer. The standalone editor and simulations have no IC network transport.
+
+With both repositories side by side, run `node dof-studio/account-test.mjs --ic` on Node 24 to exercise the client and IC handler together in memory. Run `node --test tests/dof.test.mjs` in kiki-ic for endpoint tests. Only the reviewed project and subsequent saved edits belong in the private workspace. Raw source files and VPX reports stay out of the project.
+
+See the [rollout plan](ROLLOUT.md) for the connected build, IC prerequisites, deployment order and rollback.
 
 ## Source
 

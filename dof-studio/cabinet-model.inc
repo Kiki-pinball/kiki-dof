@@ -156,6 +156,7 @@ function cabinetModel(yaw,pitch){
  wall(rightNear?1:-1);endWall(frontNear);
  const shelf=rect(-307,1060,614,240);
  face(shelf.map(flat(1084)),edge);
+ surface(shelf.map(flat(1084)));
  face(rect(-307,1038,614,46).map(across(1060)),paper);
  face([[1060,rise(1060)],[1300,rise(1300)],[1300,1084],[1060,1084]].map(side(307*(rightNear?1:-1))),edge);
  // Backbox, from the back panel through the monitor brace to the speaker baffle.

@@ -32,7 +32,7 @@ function cabinetMenu(){
   advanced(),home,{
    cabinet:cabinetEditor,wiring:connections,games:()=>browseGames(cabinetMenu),files:saveMenu
   });
- if(!saved)el('stepError').textContent='Save your project before closing.';
+ if(!saved&&!writing)el('stepError').textContent='Save your project before closing.';
 }
 function saveMenu(){
  const issues=engine.validate(p);
@@ -140,7 +140,7 @@ function portHelp(id,width){
  const rgb=width===3?' Enter the first of the three consecutive '+(isArtNet(id)?'DMX channels':'DOF ports')+' for red, green and blue.':'';
  return controllerHelp(id)+detail('Where do I look?',guide.where+rgb);
 }
-function controllerLabel(id){
+function controllerMaker(id){
  // A firmware or protocol can work with hardware from multiple makers.
  const photo=base.controllerPhotos.find(x=>x.ids.includes(Number(id)));
  const profile={
@@ -150,8 +150,57 @@ function controllerLabel(id){
   100:'Multiple makers, including Chauvet DJ',
   120:'Raspberry Pi · Firmware by Michael J. Roberts'
  }[id];
- const maker=profile||photo?.maker;
+ return profile||photo?.maker;
+}
+function controllerLabel(id){
+ const maker=controllerMaker(id);
  return controllerName(id)+(maker?' · '+maker:'');
+}
+function controllerGrid(available,chosen){
+ const names={
+  1:'LED-Wiz 1',2:'LED-Wiz 2',11:'PinOne 1 · Main or Mini',19:'PAC Drive 1',20:'PacLED64 1',
+  27:'I-PAC Ultimate I/O 1',40:'SainSmart USB relay 1',51:'Pinscape 1 · KL25Z',
+  70:'Philips Hue Bridge 1',80:'PinControl 1 · Unit 1',85:'PinControl 2 · Unit 1',
+  90:'Dude’s Cab 1',120:'Pinscape Pico 1'
+ };
+ return '<div id="firstController" class="controller-grid" role="radiogroup" aria-label="Controller" aria-describedby="controllerHint">'+
+  available.map(([id])=>{
+   const maker=({30:'Example · Cleveland Software Design',31:'Example · Cleveland Software Design',
+    100:'Example · Chauvet DJ DMX-AN2'})[id]||controllerMaker(id);
+   return '<label class="controller-card">'+
+    '<input type="radio" name="controller" value="'+id+'" aria-labelledby="controllerName'+id+'"'+(chosen===id?' checked':'')+'>'+
+    '<span class="controller-images"></span>'+
+    '<span id="controllerName'+id+'"><strong>'+esc(names[id]||controllerName(id))+'</strong>'+
+    (maker?'<small>'+esc(maker)+'</small>':'')+'</span></label>';
+  }).join('')+'</div>';
+}
+function setupControllerGrid(grid){
+ const radios=Array.from(grid.querySelectorAll('input'));
+ for(const radio of radios){
+  const pictures=radio.nextElementSibling;
+  const photos=base.controllerPhotos.filter(photo=>photo.ids.includes(Number(radio.value)));
+  if(!photos.length)pictures.textContent='Photo unavailable';
+  for(const photo of photos){
+   const img=document.createElement('img');
+   img.alt=photo.label+' · '+photo.alt;
+   const unavailable=()=>{
+    const label=document.createElement('span');
+    label.textContent=photo.label+' · Photo unavailable';
+    img.replaceWith(label);
+   };
+   pictures.append(img);
+   img.onerror=unavailable;
+   if(photo.src)img.src=photo.src;else unavailable();
+  }
+ }
+ // Keep native Tab, Space and arrow-key behavior. Enter selects without advancing.
+ grid.onkeydown=e=>{
+  if(!['Enter','Home','End'].includes(e.key)||!radios.includes(e.target))return;
+  e.preventDefault();
+  const next=e.key==='Home'?radios[0]:e.key==='End'?radios.at(-1):e.target;
+  next.focus();next.click();
+ };
+ grid.querySelector(':checked')?.closest('label').scrollIntoView({block:'nearest'});
 }
 function controllerChoices(project,existing){
  return controllers.filter(([id])=>project.devices.some(d=>d.controller_id===Number(id))===existing);
@@ -216,13 +265,15 @@ function connectionGuide(mode,back=home,fromMap){
  let controller,selected=fromMap?.item,port='',chosen='';
  function controllerStep(){
   const available=choicesForStep();
-  const options=available.map(([id])=>option(id,controllerLabel(id),chosen));
+  const useGrid=replace&&!changing;
   const title=changing?'Change controller':replace?'Start with any controller':existing||fromMap?'Which controller?':'Add a controller';
   const hint=fromMap||changing?esc(selected.label):replace?'Add more later.':existing?'Choose one you’ve already added.':'Only unused controllers are listed.';
   const placeholder=existing&&!changing?'Your controllers':'Choose controller';
   const cancel=()=>{chosen=String(controller.controller_id);changing=false;portStep()};
-  step(title,'<p id="controllerHint">'+hint+'</p>'+
-   '<select id="firstController" aria-label="Controller" aria-describedby="controllerHint"><option value="">'+placeholder+'</option>'+options.join('')+'</select>'+
+  const chooser=useGrid?controllerGrid(available,chosen):
+   '<select id="firstController" aria-label="Controller" aria-describedby="controllerHint"><option value="">'+placeholder+'</option>'+
+   available.map(([id])=>option(id,controllerLabel(id),chosen)).join('')+'</select>';
+  step(title,'<p id="controllerHint">'+hint+'</p>'+chooser+
    '<div id="controllerHelp"'+(chosen?'':' hidden')+'>'+controllerHelp(chosen)+'</div>'+
    btn('guide','Continue','right','primary','continue',!chosen)+
    choice('photos','Identify by photo','camera')+
@@ -243,9 +294,10 @@ function connectionGuide(mode,back=home,fromMap){
       'Check the name in your existing DOF setup. If it’s missing here, don’t guess. You can still browse games.')+
      choice('browse','Browse games','tables','quiet'),controllerStep,{browse:()=>browseGames(controllerStep)})
    });
-  const select=el('firstController');
-  select.onchange=()=>{
-   chosen=select.value;
+  const selector=el('firstController');
+  if(useGrid)setupControllerGrid(selector);
+  selector.onchange=e=>{
+   chosen=e.target.value;
    el('controllerHelp').innerHTML=controllerHelp(chosen);
    el('controllerHelp').hidden=!chosen;
    el('paths').querySelector('[data-v="continue"]').disabled=!chosen;
@@ -257,7 +309,7 @@ function connectionGuide(mode,back=home,fromMap){
    const ids=photo.ids.filter(id=>available.some(([key])=>Number(key)===id));
    const terms=[photo.label,photo.maker,photo.credit,photo.aliases,...ids.map(controllerLabel)].join(' ').toLowerCase();
    return {...photo,ids,search:terms+' '+terms.replace(/[^a-z0-9 ]/g,'')};
-  }).filter(photo=>photo.ids.length);
+  }).filter(photo=>photo.ids.length&&photo.src);
   picker('Identify by photo','Search by name or maker',items,controllerStep,(photo,q,index)=>{
    const actions={};
    const choices=photo.ids.map(id=>{
@@ -332,6 +384,6 @@ function browseGames(back,query='',offset=0){
   .sort((a,b)=>a.label.localeCompare(b.label));
  const position=picker('Find a game','Game name or ROM',items,back,(game,q,start)=>{
   gameEffects(game.table,()=>browseGames(back,q,start));
- },query,offset,choice('addGame','Add a game','add')+advanced('tables'));
+ },query,offset,btn('vpx','Inspect a VPX table','search')+choice('addGame','Add a game','add')+advanced('tables'));
  guideActions.set('addGame',()=>addGameGuide(()=>browseGames(back,...position())));
 }

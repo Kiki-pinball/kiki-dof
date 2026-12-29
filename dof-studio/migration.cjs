@@ -29,13 +29,46 @@ async function load(files,accept=true){
  A(!one('#welcome').hidden,one('#main').textContent);
  const back=()=>one('#stepBack').click();
  click('begin');A(one('[data-v="continue"]').disabled);
- const controllerNames=Array.from(one('#firstController').options).filter(x=>x.value).map(x=>x.textContent);
- A(controllerNames.every(x=>x.includes(' · ')));
- A(controllerNames.some(x=>x.includes('Ledwiz 1 · Groovy Game Gear')));
- A(controllerNames.some(x=>x.includes('Pinscape 1 · Firmware by Michael J. Roberts')));
+ const selectedController=()=>one('#firstController :checked')?.value;
+ const radio=id=>one('#firstController input[value="'+id+'"]');
+ const chooseController=id=>{
+  if(one('select#firstController'))input('#firstController',id,'change');
+  else radio(id).click();
+  A.equal(selectedController(),id);
+ };
+ const catalog=require('./controllers/photos.json');
+ const group=one('#firstController[role="radiogroup"]');
+ A(group);A(!one('select#firstController'));A.equal(selectedController(),undefined);
+ const radios=Array.from(group.querySelectorAll('input[type="radio"][name="controller"]'));
+ A.equal(radios.length,Object.keys(require('../database/catalog.json').devices).length);
+ for(const r of radios){
+  const card=r.closest('label'),title=doc.getElementById(r.getAttribute('aria-labelledby'));
+  A(title.querySelector('strong').textContent);A(title.querySelector('small').textContent);
+  const photos=catalog.filter(photo=>photo.ids.includes(+r.value));
+  const images=card.querySelectorAll('img');
+  A.equal(images.length,photos.length);
+  photos.forEach((photo,i)=>{
+   A(images[i].alt.includes(photo.label));
+   A(images[i].getAttribute('src').endsWith(get('dof-studio/controllers/'+photo.file).toString('base64')));
+  });
+ }
+ A.match(radio(1).closest('label').textContent,/LED-Wiz 1.*Groovy Game Gear/);
+ A.match(radio(51).closest('label').textContent,/Pinscape 1.*Firmware by Michael J. Roberts/);
+ A.match(radio(100).closest('label').textContent,/Art-Net 1.*Example.*DMX-AN2/);
+ radio(11).closest('label').querySelector('img').click();
+ A.equal(selectedController(),'11');A(!one('[data-v="continue"]').disabled);
+ const press=(r,key)=>r.dispatchEvent(new w.KeyboardEvent('keydown',{key,bubbles:true,cancelable:true}));
+ radio(2).focus();press(radio(2),'Enter');A.equal(selectedController(),'2');
+ press(radio(2),'End');A.equal(doc.activeElement,radios.at(-1));A(radios.at(-1).checked);
+ press(doc.activeElement,'Home');A.equal(doc.activeElement,radios[0]);A(radios[0].checked);
+ A.equal(group.querySelectorAll(':checked').length,1);A.equal(project(),null);
+ const missing=radio(19).closest('label');
+ missing.querySelector('img').dispatchEvent(new w.Event('error'));
+ A.match(missing.textContent,/Photo unavailable.*PAC Drive 1/);
+ missing.click();A.equal(selectedController(),'19');A(one('#controllerHelp summary'));
+ console.log('PASS controller grid labels, photo mapping, keyboard selection, continue gating and unavailable image fallback');
  click('guide','photos');
  const cards=()=>Array.from(doc.querySelectorAll('.photo-card'),b=>b.textContent);
- const catalog=require('./controllers/photos.json');
  A(catalog.every(x=>x.maker));
  A.deepEqual(new Set(catalog.flatMap(x=>x.ids)),new Set(Object.keys(require('../database/catalog.json').devices).map(Number)));
  for(let i=0;i<catalog.length;i+=4){
@@ -62,11 +95,11 @@ async function load(files,accept=true){
  back();A.equal(one('#lookup').value,'Cleveland Software Design PinOne');
  click('guide','item1');A.equal(one('.board-maker').textContent,'Cleveland Software Design');
  A.match(one('#paths details p').textContent,/two blue dials/);click('guide','select11');
- A.match(one('#firstController option:checked').textContent,/Cleveland Software Design \(CSD\)/);
- A.equal(one('#firstController').value,'11');A.equal(project(),null);
+ A.match(one('#firstController :checked').closest('label').textContent,/Cleveland Software Design \(CSD\)/);
+ A.equal(selectedController(),'11');A.equal(project(),null);
  click('guide','photos');input('#lookup','ws2811');click('guide','item0');
  A(one('[data-v="select30"]'));click('guide','select31');
- A.equal(one('#firstController').value,'31');A.equal(project(),null);
+ A.equal(selectedController(),'31');A.equal(project(),null);
  console.log('PASS offline controller photos, search, backtracking and explicit device selection');
  click('guide','help');back();back();A.equal(project(),null);
  const pickDevice=toy=>{input('#lookup',toy);one('[data-result]').click();one('#mapConnect').click()};
@@ -78,7 +111,7 @@ async function load(files,accept=true){
   90:/Dude’s Cab/,100:/universe/,120:/GPIO/
  };
  for(const [id,[,outputs]] of Object.entries(require('../database/catalog.json').devices)){
-  input('#firstController',id,'change');
+  chooseController(id);
   A(!one('#controllerHelp').hidden);A(!one('#controllerHelp details').open);
   const title=one('#controllerHelp summary').textContent;
   A.match(title,/^What is /);A.match(one('#controllerHelp p').textContent,/port\b|ports\b/i);
@@ -86,10 +119,11 @@ async function load(files,accept=true){
   A.equal(one('#portNumber').max,String(outputs));A.equal(one('#paths summary').textContent,title);
   A.match(one('#paths details + details p').textContent,hints[id]);
   back();back();A.equal(one('#controllerHelp summary').textContent,title);
+  A.equal(selectedController(),id);A(!one('[data-v="continue"]').disabled);
  }
- input('#firstController','','change');A(one('#controllerHelp').hidden);A.equal(project(),null);
+ back();click('begin');A(one('#controllerHelp').hidden);A.equal(project(),null);
  console.log('PASS controller help, lookup hints and port ranges for all controller choices');
- input('#firstController','100','change');click('guide','continue');
+ chooseController('100');click('guide','continue');
  pickDevice('Start Button');
  A.equal(one('#welcomeTitle').textContent,'Which DMX channel?');
  A.match(one('#paths').textContent,/Art-Net 1 · Start button light/);
@@ -97,18 +131,18 @@ async function load(files,accept=true){
  A.match(one('#paths').textContent,/network.*PinOne/);
  input('#portNumber','513');click('guide','review');A.match(one('#stepError').textContent,/DMX channel/);
  input('#portNumber','512');click('guide','review');A.match(one('.connection').textContent,/DMX channel 512/);back();
- click('guide','changeController');input('#firstController','11','change');back();
+ click('guide','changeController');chooseController('11');back();
  A.equal(one('#portNumber').value,'512');
- click('guide','changeController');input('#firstController','11','change');A.match(one('#controllerHelp summary').textContent,/PinOne/);
+ click('guide','changeController');chooseController('11');A.match(one('#controllerHelp summary').textContent,/PinOne/);
  click('guide','continue');A.equal(one('#welcomeTitle').textContent,'Which port?');
  A.match(one('#paths').textContent,/PinOne 1 · Start button light/);A.doesNotMatch(one('#paths').textContent,/Art-Net/);
  A.equal(one('#portNumber').value,'');A.equal(project(),null);
- back();back();input('#firstController','100','change');click('guide','continue');pickDevice('5 Flasher Center');
+ back();back();chooseController('100');click('guide','continue');pickDevice('5 Flasher Center');
  A.equal(one('#portNumber').max,'510');input('#portNumber','510');click('guide','review');
  A.match(one('.connection').textContent,/DMX channels 510–512/);back();back();back();back();
  A.equal(project(),null);
  console.log('PASS Art-Net help, DMX channel ranges and controller changes without losing the selected light');
- click('begin');input('#firstController','1','change');click('guide','continue');
+ click('begin');chooseController('1');click('guide','continue');
  pickDevice('5 Flasher Center');
  A.match(one('#paths').textContent,/first of the three consecutive DOF ports/);
  input('#portNumber','32');click('guide','review');A(one('#stepError').textContent);
@@ -119,11 +153,28 @@ async function load(files,accept=true){
  click('guide','files');click('guide','generate');click('build');await wait(()=>downloaded);
  A.equal(downloaded.type,'application/zip');downloaded=null;
  back();back();
- click('guide','wiring');click('guide','add');input('#firstController','1','change');click('guide','continue');
+ click('guide','wiring');click('guide','add');chooseController('1');click('guide','continue');
  pickDevice('knocker');input('#portNumber','2');click('guide','review');
  A.match(one('#stepError').textContent,/in use/);
  back();back();back();click('advanced','ports');
  A(!one('#layout').hidden&&one('#welcome').hidden);
+ const theme=one('#themeToggle'),beforeTheme=project();
+ A.equal(doc.documentElement.dataset.theme,'dark');A.equal(theme.textContent,'Light mode');
+ theme.click();A.equal(doc.documentElement.dataset.theme,'light');A.equal(theme.textContent,'Dark mode');
+ A.equal(w.localStorage.getItem('kiki-dof.editor-theme'),'light');
+ const reopened=new JSDOM(html,{url:w.location.href,runScripts:'outside-only'});
+ const freshWindow=reopened.window;
+ Object.assign(freshWindow,{Response,Blob,TextEncoder,TextDecoder,DecompressionStream,structuredClone,scrollTo(){}});
+ freshWindow.HTMLDialogElement.prototype.close=function(){this.open=false};
+ freshWindow.localStorage.setItem('kiki-dof.editor-theme',w.localStorage.getItem('kiki-dof.editor-theme'));
+ await freshWindow.eval(freshWindow.document.scripts[1].textContent);
+ A.equal(freshWindow.document.documentElement.dataset.theme,'light');
+ A.equal(freshWindow.document.getElementById('themeToggle').textContent,'Dark mode');
+ reopened.window.close();
+ click('nav','tables');click('nav','ports');A.equal(doc.documentElement.dataset.theme,'light');
+ theme.click();A.equal(doc.documentElement.dataset.theme,'dark');
+ A.equal(w.localStorage.getItem('kiki-dof.editor-theme'),'dark');A.deepEqual(project(),beforeTheme);
+ console.log('PASS advanced editor default dark mode and separate light mode preference');
  A.match(one('#main').textContent,/What is a LedWiz\?/);
  A.equal(one('tbody tr:nth-child(2) .muted'),null);
  click('assign',4);click('choose',14);
@@ -156,30 +207,71 @@ async function load(files,accept=true){
  back();A.deepEqual(project(),prev);
  await load([['backup.zip',backup]]);
  A.equal(project().devices[0].assignments[1],25);
+ const coords=()=>Array.from(doc.querySelectorAll('.map-coords input'),x=>x.valueAsNumber);
+ const imported=project();
+ click('guide','cabinet');one('[data-toy="25"]').dispatchEvent(new w.MouseEvent('click',{bubbles:true}));
+ A.deepEqual(coords(),[307,1290,1215]);A(one('#mapSave').disabled);
+ const xField=one('#coord0');
+ input('#coord0','105');xField.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape'}));
+ A.deepEqual(coords(),[307,1290,1215]);A(one('#mapSave').disabled);
+ input('#coord0','105');xField.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter'}));
+ A.deepEqual(coords(),[105,1290,1215]);one('#mapUndo').click();A(one('#mapSave').disabled);
+ const guideStart=one('#dimensionGuides').innerHTML;
+ for(let i=0;i<3;i++){
+  const before=coords(),after=before.slice();after[i]--;
+  one('#minus'+i).click();A.deepEqual(coords(),after);A.notEqual(one('#dimensionGuides').innerHTML,guideStart);
+  one('#plus'+i).click();A.deepEqual(coords(),before);
+  one('#mapUndo').click();A.deepEqual(coords(),after);one('#mapUndo').click();
+ }
+ A(one('#mapSave').disabled);
+ for(const [i,bad] of [[0,'-69'],[0,'683'],[1,'1341'],[1,''],[2,'-1'],[2,'1216'],[1,'0.5']]){
+  input('#coord'+i,bad,'change');A.match(one('#coordError').textContent,/whole number/);
+  A.deepEqual(coords(),[307,1290,1215]);A(one('#mapSave').disabled);
+ }
+ input('#coord0','-68','change');A(one('#minus0').disabled);
+ input('#coord1','1340','change');A(one('#plus1').disabled);
+ input('#coord2','1215','change');A(one('#plus2').disabled);
+ A.deepEqual(coords(),[-68,1340,1215]);one('#mapReset').click();
+ A.deepEqual(coords(),[307,1290,1215]);one('#mapUndo').click();
+ for(const [i,v] of [215,850,379].entries())input('#coord'+i,String(v),'change');
+ one('#zoomIn').click();one('#angleTop').click();one('#resetView').click();
+ A.deepEqual(coords(),[215,850,379]);A.deepEqual(project(),imported);
+ one('#mapSave').click();A.deepEqual(project(),{...imported,positions:{25:[-92,850,934]}});
+ click('guide','cabinet');A.deepEqual(coords(),[215,850,379]);A(one('#mapSave').disabled);
+ one('#plus0').click();one('#mapUndo').click();A.deepEqual(coords(),[215,850,379]);back();
+ const flashers={...project(),devices:[{...project().devices[0],assignments:{1:20,4:21,7:22,10:23,13:24,16:25,19:26,22:27}}]};
+ await load([['flashers.json',Buffer.from(JSON.stringify({format:'dof-studio-1',project:flashers}))]]);
+ click('guide','cabinet');
+ for(const [i,x] of [157,307,457,77,192,215,422,537].entries()){
+  one('[data-toy="'+(20+i)+'"]').dispatchEvent(new w.MouseEvent('click',{bubbles:true}));
+  A.deepEqual(coords(),i===5?[215,850,379]:[x,1290,1215]);
+ }
+ one('#minus2').click();one('#mapSave').click();A.deepEqual(project().positions,{25:[-92,850,934],27:[230,1290,1769]});
+ console.log('PASS imported flashers, saved placement priority, independent millimeter controls, bounds and undo');
  await load([['project.json',Buffer.from(file)]]);A.deepEqual(project(),prev);
  A(one('#layout').hidden);A.equal(one('#welcomeTitle').textContent,prev.name);
- back();click('begin');input('#firstController','1','change');click('guide','continue');
+ back();click('begin');chooseController('1');click('guide','continue');
  pickDevice('knocker');input('#portNumber','5');click('guide','review');
  A.match(one('#paths').textContent,/replaces your current setup/);
  back();back();back();back();A.deepEqual(project(),prev);
- const controllerIds=()=>Array.from(one('#firstController').options,o=>o.value).filter(Boolean);
+ const controllerIds=()=>Array.from(doc.querySelectorAll('#firstController :is(input,option)'),o=>o.value).filter(Boolean);
  const connect=(id,toy)=>{
-  input('#firstController',id,'change');click('guide','continue');
+  chooseController(id);click('guide','continue');
   pickDevice(toy);input('#portNumber','1');
   click('guide','review');click('guide','confirm');
  };
  click('begin');
  const ids=Object.keys(require('../database/catalog.json').devices);
  A.deepEqual(new Set(controllerIds()),new Set(ids));
- input('#firstController','2','change');click('guide','help');back();
- A.equal(one('#firstController').value,'2');
+ chooseController('2');click('guide','help');back();
+ A.equal(selectedController(),'2');
  connect('2','Knocker');
  const first=project().devices[0];
  A.equal(first.controller_id,2);
  click('guide','wiring');click('guide','another');
  A(!controllerIds().includes('2'));A(controllerIds().includes('1'));
  click('guide','photos');input('#lookup','ledwiz');click('guide','item0');
- A(!one('[data-v="select2"]'));click('guide','select1');A.equal(one('#firstController').value,'1');
+ A(!one('[data-v="select2"]'));click('guide','select1');A.equal(selectedController(),'1');
  connect('1','Flipper Left');
  A.deepEqual(project().devices[0],first);
  A.deepEqual(project().devices[1].assignments,{1:8});
@@ -229,7 +321,6 @@ async function load(files,accept=true){
  svg.setPointerCapture=()=>{};
  const point=(x,y,target=svg)=>({target,button:0,pointerId:7,clientX:x/2,clientY:y/2});
  const pin=id=>one('[data-toy="'+id+'"]').getAttribute('transform').slice(10,-1).split(' ').map(Number);
- const coords=()=>Array.from(doc.querySelectorAll('.map-coords output'),x=>parseInt(x.textContent,10));
  const tools=one('#toolShelf');tools.setPointerCapture=()=>{};
  A.equal(one('[data-toy="8"]').dataset.hardware,'solenoid');
  A(one('[data-toy="8"] .hardware path'));A(one('#dimensionGuides'));
@@ -249,6 +340,65 @@ async function load(files,accept=true){
  one('#angleTop').click();
  one('[data-layer="Mechanics"]').click();
  A.deepEqual(coords(),[146,212,290]);A.equal(tools.querySelectorAll('button').length,4);
+ const view=()=>svg.getAttribute('viewBox').split(' ').map(Number);
+ const wheel=(target,deltaY,ctrlKey=false)=>target.dispatchEvent(new w.WheelEvent('wheel',{bubbles:true,cancelable:true,deltaY,ctrlKey}));
+ function pan(target,dx,dy,finish='onpointerup'){
+  const drawing=one('#cabinetDrawing'),before=drawing.innerHTML,position=coords(),saved=project();
+  const [left,top,width,height]=drawing.getAttribute('viewBox').split(' ').map(Number);
+  const bounds=drawing.getBoundingClientRect();
+  const start={...point(260,300,target),button:1,preventDefault(){this.prevented=true}};
+  const end={...start,clientX:start.clientX+dx,clientY:start.clientY+dy};
+  let captured;
+  drawing.setPointerCapture=id=>{captured=id};
+  drawing.onpointerdown(start);A(start.prevented);A.equal(captured,start.pointerId);
+  if(dx||dy){
+   drawing.onpointermove({...end,clientX:start.clientX+dx/2});
+   drawing.onpointermove(end);
+  }
+  drawing[finish](end);
+  drawing.onpointermove(start);
+  const [x,y,w,h]=drawing.getAttribute('viewBox').split(' ').map(Number);
+  A.deepEqual([w,h],[width,height]);
+  A(Math.abs((left-x)*bounds.width/w-dx)<1e-8&&Math.abs((top-y)*bounds.height/h-dy)<1e-8);
+  A.equal(drawing.innerHTML,before);A.deepEqual(coords(),position);A.deepEqual(project(),saved);
+  A(one('#mapSave').disabled&&one('#mapUndo').disabled);
+ }
+ for(const type of ['mousedown','auxclick']){
+  const mouse=(target,button)=>target.dispatchEvent(new w.MouseEvent(type,{button,bubbles:true,cancelable:true}));
+  A(!mouse(one('[data-toy="9"] .map-ring'),1));A(mouse(svg,0));A(mouse(tools,1));
+ }
+ pan(svg,0,0);
+ pan(one('[data-toy="9"] .map-ring'),24,-15);
+ A.deepEqual(view(),[-48,30,520,600]);
+ wheel(svg,-100);A.deepEqual(view(),[4,90,416,480]);
+ pan(svg,-24,15,'onpointercancel');
+ one('#resetView').click();A.deepEqual(view(),[0,0,520,600]);
+ one('#angleTop').click();
+ A(wheel(tools,100));A(wheel(svg,-100,true));A(wheel(svg,0));A.equal(view()[2],520);
+ A(!wheel(one('#cabShell path'),-100));A.equal(one('#zoomLevel').textContent,'125%');
+ A(!wheel(svg,100));A.equal(view()[2],520);A(one('#mapSave').disabled);
+ one('#zoomOut').click();A(view()[2]>520);one('#zoomOut').click();A(one('#zoomOut').disabled);
+ pan(svg,-17,38,'onlostpointercapture');
+ one('#resetView').click();one('#angleTop').click();one('#zoomOut').click();one('#zoomOut').click();
+ for(let i=0;i<8;i++)one('#zoomIn').click();
+ A(one('#zoomIn').disabled);A.equal(one('#zoomLevel').textContent,'400%');
+ A(!wheel(svg,-100));A(wheel(one('#mapSave'),100));A.equal(one('#zoomLevel').textContent,'400%');
+ A.equal(view()[2],130);A(one('#mapSave').disabled);
+ pan(one('[data-toy="8"] .map-ring'),20,-10);
+ const [px,py]=pin(8);
+ svg.onpointerdown(point(300,280,one('[data-toy="8"] .map-ring')));
+ svg.onpointermove(point(340,240));svg.onpointerup(point(340,240));
+ A(Math.abs(pin(8)[0]-px-10)<.25&&Math.abs(pin(8)[1]-py+10)<.25);
+ one('#mapUndo').click();A.deepEqual(coords(),[146,212,290]);
+ tools.onpointerdown(point(600,130,one('[data-result="32"] span')));
+ tools.onpointermove(point(600,300));tools.onpointerup(point(600,300));A(one('#mapSave').disabled);
+ tools.onpointerdown(point(600,130,one('[data-result="32"] span')));
+ tools.onpointermove(point(300,280));tools.onpointerup(point(300,280));
+ A.deepEqual(coords(),[146,212,290]);one('#mapUndo').click();
+ one('#resetView').click();A.deepEqual(view(),[0,0,520,600]);
+ A.equal(one('#angleHome').getAttribute('aria-pressed'),'true');A(one('#mapSave').disabled);
+ one('#angleTop').click();one('[data-layer="Mechanics"]').click();
+ console.log('PASS zoom limits, scaled device and toolkit drag, off-screen cancel and view reset');
  const allTools=new Set();
  for(const layer of ['Lighting','Buttons','Mechanics']){
   one('[data-layer="'+layer+'"]').click();
@@ -305,11 +455,19 @@ async function load(files,accept=true){
  A.deepEqual(moved,outputs);
  back();back();back();click('import');await load([['layout.json',Buffer.from(savedMap)]]);
  click('guide','cabinet');A.deepEqual(pin(83),backboxPin);
+ const reopenedDrawing=one('#cabinetDrawing');
+ reopenedDrawing.getBoundingClientRect=svg.getBoundingClientRect;
+ pan(one('[data-toy="83"] .map-ring'),-39,26);
+ back();click('guide','files');click('guide','generate');downloaded=null;click('build');await wait(()=>downloaded);
+ A.deepEqual(await importer.unzip(new Uint8Array(await downloaded.arrayBuffer())),outputs);
+ A.deepEqual(project().positions,positions);
+ back();back();click('guide','cabinet');
+ console.log('PASS middle-drag pan at 50%, 100%, 125% and 400%, reset, autoscroll suppression and unchanged saved positions and output');
  one('[data-layer="Buttons"]').click();one('#mapConnect').click();
- input('#firstController','1','change');click('guide','continue');input('#portNumber','2');
+ chooseController('1');click('guide','continue');input('#portNumber','2');
  click('guide','review');click('guide','confirm');
  A.deepEqual(project().devices[1].assignments,{1:8,2:1});A.deepEqual(project().positions,positions);
- const previousSetup=project();back();click('begin');input('#firstController','11','change');click('guide','continue');
+ const previousSetup=project();back();click('begin');chooseController('11');click('guide','continue');
  one('#mapPin').click();one('#mapSave').click();A.deepEqual(project(),previousSetup);
  back();back();click('guide','discard');A.deepEqual(project(),previousSetup);
  click('guide','continue');one('#mapPin').click();one('#mapSave').click();click('guide','replace');

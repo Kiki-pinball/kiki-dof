@@ -14,7 +14,7 @@ function useProject(next){
  if(!welcome.hidden){cabinetMenu();return}
  go('ports');
  if(!active())newDevice();
- else if(!saved)say('Browser storage is unavailable. Save a project file before closing.');
+ else if(!saved&&!writing)say('Save a project file before closing.');
 }
 function importGuide(){
  const html='<div class="stack">'+
@@ -25,7 +25,7 @@ function importGuide(){
   '<p><b>Existing cabinet</b> — Include separate table and template exports for personal edits. Imported templates start off.</p>'+
   '<p><b>ZIP or INI only</b> — Labeled files recover port assignments. Check combinations, settings and rules manually.</p>'+
   '<p><b>Saved Kiki project</b> — Open the project JSON by itself.</p></details>'+
-  '<small>Files stay local.</small></div>';
+  '<small>'+(player?'Only the confirmed setup saves for '+esc(player.username)+'.':'Files stay local.')+'</small></div>';
  if(welcome.hidden)dialog('Import my setup',html);
  else step('Import setup',html,home);
  const drop=el('dropFiles');

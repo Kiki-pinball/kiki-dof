@@ -7,6 +7,6 @@
   "scripts": {
     "check": "node build.mjs --check",
     "build": "node build.mjs",
-    "test": "node build.mjs && node test.cjs && node migration.cjs && node database-test.mjs"
+    "test": "node build.mjs && node test.cjs && node migration.cjs && node database-test.mjs && node account-test.mjs && node vpx-test.cjs && node navigation-test.mjs"
   }
 }

@@ -1,4 +1,4 @@
-(async function start(){
+(async function start(account,hosted){
 'use strict';
 const el=id=>document.getElementById(id),main=el('main'),modal=el('modal');
 const zipData=Uint8Array.from(atob(el('dataset').textContent.trim()),c=>c.charCodeAt(0));
@@ -31,19 +31,84 @@ const warn=s=>`<div class="notice">${esc(s)}</div>`;
 const pages={tables:'Games',ports:'Port assignments',community:'Contribute',variables:'Variables',combos:'Combinations',templates:'Templates',export:'Generate files'};
 let page='tables',device=0,index=0,filter='All',candidate=null,focusTable=208,toastTimer;
 const key='kiki-dof.project.1';
+const themeKey='kiki-dof.editor-theme';
+function setEditorTheme(theme){
+ document.documentElement.dataset.theme=theme;
+ el('themeToggle').textContent=theme==='dark'?'Light mode':'Dark mode';
+}
+function preferredTheme(){
+ try{if(localStorage.getItem(themeKey)==='light')return 'light'}catch{}
+ return 'dark';
+}
+setEditorTheme(preferredTheme());
+el('themeToggle').onclick=()=>{
+ const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+ setEditorTheme(next);
+ try{localStorage.setItem(themeKey,next)}catch{}
+};
 function fresh(name='My cabinet'){
  return {name,variables:{...db.defaults},mx:[],combos:{},devices:[],templates:[],overrides:{},warnings:[]};
 }
 function demo(){return {...fresh(),...structuredClone(db.demo),combos:{},name:'Example cabinet',example:true}}
-let p=fresh(),saved=false;
-try{const x=localStorage.getItem(key);if(x){p=JSON.parse(x);saved=true}}catch{}
+let p=fresh(),saved=false,player=null,writing=false,queued=null;
+let saveFailed=false,afterSave=()=>{};
+if(account&&!hosted){
+ player=await account();
+ if(player.setup){
+  if(player.setup.format!=='dof-studio-1')throw Error('Unknown setup format.');
+  p=player.setup.project;saved=true;
+ }
+}else{
+ try{const x=localStorage.getItem(key);if(x){p=JSON.parse(x);saved=true}}catch{}
+}
 /*LIBRARY*/
 function say(message){
  if(!welcome.hidden&&!modal.open){el('stepError').textContent=message;return}
  if(modal.open){el('msg').textContent=message;return}
  const t=el('toast');t.textContent=message;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,4400);
 }
+function saveStatus(){
+ if(writing)return 'Saving setup…';
+ if(saveFailed)return 'Unsaved changes. Download a copy before reopening IC.';
+ if(player&&!started)return 'New IC setup';
+ if(!saved)return 'Save a project file to keep a copy.';
+ return player?'Saved for '+player.username:'Saved in this browser';
+}
+function updateSaveStatus(){
+ el('saved').textContent=saveStatus();
+ if(!hosted||!player)return;
+ for(const button of document.querySelectorAll('[data-ic]')){
+  button.textContent=writing?'Saving…':saveFailed?'IC · Unsaved':'IC · '+player.username;
+  button.title=saveStatus();
+ }
+}
+async function saveForPlayer(){
+ writing=true;saved=false;saveFailed=false;updateSaveStatus();
+ try{
+  while(queued){
+   const setup=queued;queued=null;
+   const body={revision:player.revision,setup};
+   if(new TextEncoder().encode(JSON.stringify(body)).length>1024*1024)throw Error('Setup too large');
+   if(hosted&&(await account()).revision!==player.revision)throw Error('Player or setup changed');
+   const result=await account(body);
+   if(!result?.revision)throw Error('Save rejected');
+   player.revision=result.revision;
+  }
+  saved=true;
+ }catch{
+  queued=null;saveFailed=true;
+ }finally{
+  writing=false;
+  updateSaveStatus();afterSave();
+  if(!saved)say('Could not save for this player. Save a project file before reloading.');
+ }
+}
 function persist(){
+ if(player){
+  queued={format:'dof-studio-1',project:structuredClone(p)};
+  if(!writing)saveForPlayer();
+  return;
+ }
  try{localStorage.setItem(key,JSON.stringify(p));saved=true}catch{saved=false}
 }
 function dialog(title,html){
@@ -80,9 +145,10 @@ function board(d){
  return `<svg class="board" role="img" aria-label="${selected} occupied channels among the first ${pins.length}" viewBox="0 0 349 126"><rect x="1" y="1" width="347" height="124" fill="#14283f" stroke="#507192" rx="12"/>${pins.map(one).join('')}<rect x="95" y="44" width="159" height="38" rx="6" fill="#101b33" stroke="#6881a3"/><text x="174" y="68" text-anchor="middle" fill="#bed3e9" font-family="monospace" font-size="13" letter-spacing="1.5">OUT ${String(d.controller_id).padStart(3,'0')}</text><circle cx="32" cy="63" r="4" fill="#83f7b1"/><circle cx="48" cy="63" r="4" fill="#ffd889"/><text x="315" y="67" text-anchor="end" fill="#a7c3dd" font-family="monospace" font-size="10">1–${pins.length}</text></svg>`;
 }
 function render(){
- el('saved').textContent=saved?'Saved in this browser':'Use Save project for a copy';
+ el('saved').textContent=saveStatus();
  el('cab').innerHTML=`<div class="overline">Cabinet</div><button data-a="cab">${icon('cab')}<span>${esc(p.name)}</span>${icon('down')}</button>`;
  el('nav').innerHTML='<div class="overline">Workspace</div>'+Object.entries(pages).map(([k,v])=>btn('nav',v,k,k===page?'current':'',k)).join('');
+ el('nav').querySelector('.current').setAttribute('aria-current','page');
  el('crumb').innerHTML='Workspace<span>/</span><b>'+pages[page]+'</b>';
  el('actions').innerHTML=btn('import','Import','import')+btn('save','Save project','save')+btn('nav','Generate ZIP','export','primary','export');
  ({ports:wiring,community,tables:library,variables:settings,combos:combinations,templates:templatePage,export:output})[page]();
@@ -129,7 +195,7 @@ function assign(n){
 
 
 function library(){
- main.innerHTML=section('Games',tables.length.toLocaleString()+' tables · '+db.order.length.toLocaleString()+' ROM names. Local edits only.',btn('newGame','New game','add','primary'))+
+ main.innerHTML=section('Games',tables.length.toLocaleString()+' tables · '+db.order.length.toLocaleString()+' ROM names. '+(player?'Edits save to your IC setup.':'Edits save in this browser.'),'<div class="flex">'+btn('vpx','Inspect a VPX table','search')+btn('newGame','New game','add','primary')+'</div>')+
  `<div class="panel"><div class="tools">${search('Find a table, ROM or alias')}<div id="filters" class="tabs"></div></div><div id="rows"></div></div>`;
  tableRows();
 }
@@ -217,12 +283,17 @@ function newDevice(){
  dialog('Add controller',select('Controller and output count','dev',available.map(([id,[,c]])=>[id,controllerLabel(id)+' · '+c+' outputs · #'+id]),available[0][0])+'<p>Only controller IDs in this catalog are offered.</p>'+end('add','Add controller'));
 }
 function cabDialog(){
- dialog('Cabinet workspace',input('name','Cabinet name',p.name)+`<p>One active cabinet is stored locally. Save a project file to keep a separate copy before switching.</p><div class="end">${btn('rename','Rename','edit')}${btn('save','Save project','save','primary')}</div><div class="panel">${btn('new','Set up a cabinet','add','row')}${btn('import','Import an existing setup','import','row')}${btn('demo','Open example cabinet','ports','row')}</div>`);
+ dialog('Cabinet workspace',input('name','Cabinet name',p.name)+`<p>${player?'Changes save for '+esc(player.username)+'.':'One active cabinet is stored locally.'} Save a project file to keep a separate copy before switching.</p><div class="end">${btn('rename','Rename','edit')}${btn('save','Save project','save','primary')}</div><div class="panel">${btn('new','Set up a cabinet','add','row')}${btn('import','Import an existing setup','import','row')}${btn('demo','Open example cabinet','ports','row')}</div>`);
 }
-function review(x,notes=[],originals=new Map()){
+function validateSetup(x){
+ if(!Array.isArray(x.devices)||!Array.isArray(x.templates)||!x.variables||!x.overrides)throw Error('Invalid project.');
  if(typeof x.name!=='string'||!Array.isArray(x.mx)||!Array.isArray(x.warnings)||!x.devices.every(d=>Number.isSafeInteger(d.controller_id)&&d.controller_id>0&&Number.isInteger(d.outputs)&&d.outputs>0&&d.outputs<=512&&typeof d.name==='string'&&Object.entries(d.assignments).every(([k,v])=>/^[1-9]\d*$/.test(k)&&+k<=d.outputs&&Number.isSafeInteger(v)&&v>=0)))throw Error('Invalid controller data. Inspect the original files.');
  if(!Object.keys(x.combos).every(k=>/^[1-9]\d*$/.test(k)&&typeof x.combos[k].name==='string'&&Array.isArray(x.combos[k].toys)&&x.combos[k].toys.every(i=>Number.isSafeInteger(i)&&toys[i])))throw Error('Invalid combination data.');
+}
+function review(x,notes=[],originals=new Map()){
+ validateSetup(x);
  const comparison=compareInputs(x,originals);
+ const acceptLabel=player?'Use and save for '+player.username:'Use this setup';
  candidate=x;
  const quantity=(n,noun)=>n+' '+noun+(n===1?'':'s');
  const summary=[quantity(x.devices.length,'controller'),quantity(x.devices.reduce((s,d)=>s+count(d),0),'toy assignment'),
@@ -233,12 +304,12 @@ function review(x,notes=[],originals=new Map()){
   const alerts=issues.length?'<details class="notice"><summary>Check '+issues.length+(issues.length===1?' item':' items')+'</summary>'+issues.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':'';
   step('Review your setup',comparison+
    '<details><summary>Setup details</summary><p>'+esc(x.name)+'</p><p>'+summary.join(' · ')+'</p></details>'+
-   alerts+replacementNotice()+backupButton()+btn('accept','Use this setup','check','primary'),importGuide);
+   alerts+replacementNotice()+backupButton()+btn('accept',acceptLabel,'check','primary'),importGuide);
   return;
  }
  dialog('Review import',`<h3>${esc(x.name)}</h3><p>${summary.join(' · ')}</p>`+
   comparison+issues.map(warn).join('')+
-  replacementNotice()+end('accept','Use this setup',backupButton()));
+  replacementNotice()+end('accept',acceptLabel,backupButton()));
 }
 async function importFiles(files,current){
  if(!files.length)return;
@@ -298,8 +369,14 @@ async function action(a,v){
  case 'advanced':go(v||'ports');break;
  case 'close':modal.close();break;
  case 'newGame':case 'draftGame':case 'profileForm':case 'draftProfile':case 'addRecord':case 'share':case 'downloadRecord':case 'loadWiring':recordAction(a,n);break;
- case 'nav':go(v);break;
+ case 'nav':{
+  const inNav=el('nav').contains(document.activeElement);
+  go(v);
+  if(inNav)el('nav').querySelector('.current').focus({preventScroll:true});
+  break;
+ }
  case 'about':sourceView();break;
+ case 'vpx':inspectVPX();break;
  case 'history':jsonFile('history',db.history);break;
  case 'cab':cabDialog();break;
  case 'save':profile();break;
@@ -390,11 +467,12 @@ document.addEventListener('change',e=>{
   if(+b.value!==def)p.mx.push({variable_id,type_id,default:+b.value});
  }else if(['no_feedback','front_no_blink','pwm'].includes(b.id))p.variables[b.id]=b.checked;
  else return;
- persist();el('saved').textContent=saved?'Saved in this browser':'Use Save project for a copy';
+ persist();el('saved').textContent=saveStatus();
 });
+/*HOSTED_IC*/
 if(saved)cabinetMenu();else home();
 
-})().catch(error=>{
+})(/*ACCOUNT*/null).catch(error=>{
  document.getElementById('welcome').hidden=true;
  document.getElementById('layout').hidden=false;
  document.getElementById('main').textContent='Cannot open Kiki DOF. Use a current browser. '+error.message;

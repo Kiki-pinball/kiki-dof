@@ -98,19 +98,40 @@ function controllerPhotos(devices) {
         new URL(photo.source).protocol !== 'https:' || !photo.ids.length ||
         !photo.ids.every(id => Number.isInteger(id) && Object.hasOwn(devices, id)))
       fail('Check controller photo ' + file);
-    const data = fs.readFileSync(path.join(root, dir, file)).toString('base64');
+    const image = path.join(root, dir, file);
+    if (!fs.existsSync(image)) {
+      console.warn('Controller photo unavailable:', file);
+      return {...photo, src:null};
+    }
+    const data = fs.readFileSync(image).toString('base64');
     return {...photo, src: 'data:image/' + file.split('.')[1] + ';base64,' + data};
   });
 }
 
-export function page(db) {
+const icPolicy='connect-src https://ic.kiki-pinball.com/api/dof/setup;';
+export function page(db,{mockIC=false,hostedIC=false,previewIC=false}={}) {
+  if(mockIC&&hostedIC)fail('Choose one account mode.');
+  if(previewIC&&!mockIC)fail('The interactive preview needs simulated players.');
   const source = name => read('dof-studio/' + name);
+  const asset = name => fs.readFileSync(path.join(root,'dof-studio/brand',name)).toString('base64');
+  const css = [source('brand/brand.css'),
+    '@font-face{font-family:Anton;src:url(data:font/ttf;base64,'+asset('Anton.ttf')+') format("truetype");font-display:swap}',
+    source('style.css'),source('cabinet.css')].join('\n');
+  const client=hostedIC?source('ic-client.mjs').replace('export function icWorkspace','function icWorkspace'):
+    mockIC?source('mock-ic.inc'):'';
   // Photos belong to the offline editor, never to the cabinet's output files.
   const snapshot = {...db, controllerPhotos: controllerPhotos(db.devices)};
-  const scripts = ['import-core.js','engine.js','records.js','app.js'].map(source).join('\n')
-    .replace('/*LIBRARY*/', () => ['library.inc','inspect.inc','welcome.inc','guide.inc','game-guide.inc','cabinet-model.inc','cabinet-devices.inc','cabinet.inc'].map(source).join('\n'));
-  return source('index.html').replace('/*STYLE*/', () => source('style.css')+'\n'+source('cabinet.css'))
-    .replace('/*SCRIPTS*/', () => scripts)
+  const scripts = ['import-core.js','engine.js','records.js','vpx.js','app.js'].map(source).join('\n')
+    .replace('/*HOSTED_IC*/',()=>hostedIC||previewIC?source('ic-session.inc'):'')
+    .replace('/*ACCOUNT*/null',()=>hostedIC?
+      "location.origin==='https://dof.kiki-pinball.com'?icWorkspace(window.fetch.bind(window)):null,true":
+      previewIC?'mockIC(true),true':mockIC?'mockIC()':'null')
+    .replace('/*LIBRARY*/', () => ['library.inc','inspect.inc','welcome.inc','guide.inc','game-guide.inc','vpx-guide.inc','cabinet-model.inc','cabinet-devices.inc','cabinet.inc'].map(source).join('\n'));
+  return source('index.html').replace('/*STYLE*/', () => css)
+    .replace('@@LICENSE',()=>source('brand/OFL.txt'))
+    .replaceAll('@@MARK','data:image/webp;base64,'+asset('kiki-mark.webp'))
+    .replace("default-src 'none';",m=>hostedIC?m+' '+icPolicy:m)
+    .replace('/*SCRIPTS*/', () => client+'\n'+scripts)
     .replace('__SNAPSHOT__', gzipSync(JSON.stringify(snapshot), {level: 6}).toString('base64'));
 }
 
@@ -122,16 +143,27 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     fs.mkdirSync(path.join(root,'dist'), {recursive:true});
     const file = path.join(root,'dist/index.html');
     fs.writeFileSync(file, page(db));
-    if (process.argv.includes('--site')) {
-      const site = path.join(root,'dist/site');
+    if(process.argv.includes('--mock-ic')){
+      fs.writeFileSync(path.join(root,'dist/mock-ic.html'),page(db,{mockIC:true}));
+      fs.writeFileSync(path.join(root,'dist/ic-preview.html'),page(db,{mockIC:true,previewIC:true}));
+    }
+    const hostedIC=process.argv.includes('--ic-site');
+    if (process.argv.includes('--site')||hostedIC) {
+      const site = path.join(root,hostedIC?'dist/ic-site':'dist/site');
       fs.mkdirSync(site, {recursive:true});
       for (const entry of fs.readdirSync(site, {withFileTypes:true})) {
         if (!entry.isFile() || !['index.html','_headers'].includes(entry.name)) {
           fail('Unexpected site file: ' + entry.name);
         }
       }
-      fs.copyFileSync(file, path.join(site,'index.html'));
-      fs.copyFileSync(path.join(root,'dof-studio/_headers'), path.join(site,'_headers'));
+      const headers=read('dof-studio/_headers');
+      fs.writeFileSync(path.join(site,'index.html'),hostedIC?page(db,{hostedIC}):fs.readFileSync(file));
+      fs.writeFileSync(path.join(site,'_headers'),hostedIC?headers.replace("default-src 'none';",m=>m+' '+icPolicy):headers);
+      if(hostedIC){
+        const config=json('wrangler.jsonc');
+        config.assets.directory='./ic-site';
+        fs.writeFileSync(path.join(root,'dist/wrangler.ic.json'),JSON.stringify(config,null,2)+'\n');
+      }
     }
   }
 }

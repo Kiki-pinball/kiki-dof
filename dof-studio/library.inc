@@ -11,13 +11,13 @@ const slugify=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
 function community(){
  const list=records(p);
  main.innerHTML=section('Community library','Games and wiring profiles',btn('newGame','New game','add','primary'))+
- '<div class="panel pad stack"><h2>Contribute a file</h2><p>Review the JSON before sharing. Cabinet settings stay local.</p><div class="flex">'+btn('profileForm','Create wiring profile','ports')+btn('import','Import a contribution','import')+'</div></div>'+
+ '<div class="panel pad stack"><h2>Contribute a file</h2><p>Review the JSON before sharing. Only the selected contribution is exported.</p><div class="flex">'+btn('profileForm','Create wiring profile','ports')+btn('import','Import a contribution','import')+'</div></div>'+
  ['Additional games','Wiring profiles'].map((title,i)=>'<section class="panel"><div class="row"><h2>'+title+'</h2></div>'+list.map((r,j)=>{
   if(!!r.rules!==!i)return '';
   const id=stableId(r.slug);
   return '<div class="row"><div><b>'+esc(r.name)+'</b><p>'+esc(r.rom||r.controllers.length+' controllers')+' · '+esc(r.slug)+'.json</p></div><div class="flex">'+(i?btn('loadWiring','Use profile','','',j):btn('table','Edit rules','edit','',id))+btn('share','Review JSON','export','',j)+'</div></div>';
  }).join('')+'</section>').join('')+
- '<p>After reviewing a game, save its rules in the editor and return here to export it. Projects keep drafts and edits locally.</p>';
+ '<p>After reviewing a game, save its rules in the editor and return here to export it. Drafts and edits stay in your project.</p>';
 }
 function inspectRecord(record,mode){
  checks.verify(record);
@@ -32,7 +32,7 @@ function recordAction(a,n){
  switch(a){
  case 'newGame':dialog('New game','<div class="stack">'+input('gName','Game title')+input('gRom','Primary ROM or game ID')+input('gAlias','Aliases separated by commas')+input('gSlug','Filename without .json (optional)')+'</div>'+end('draftGame','Review game'));break;
  case 'draftGame':inspectRecord({format:'dof-game-1',slug:val('gSlug')||slugify(val('gName')),name:val('gName'),rom:val('gRom'),aliases:val('gAlias').split(',').map(s=>s.trim()).filter(Boolean),rules:{}},'add');break;
- case 'profileForm':dialog('Create a wiring profile',input('gName','Public profile name')+input('gSlug','Filename without .json (optional)')+warn('Only current controller numbers and standard toy assignments are included. Motor settings, private rules and templates stay local.')+end('draftProfile','Review profile'));break;
+ case 'profileForm':dialog('Create a wiring profile',input('gName','Public profile name')+input('gSlug','Filename without .json (optional)')+warn('Only current controller numbers and standard toy assignments are included. Motor settings, private rules and templates are excluded.')+end('draftProfile','Review profile'));break;
  case 'draftProfile':inspectRecord({format:'dof-profile-1',name:val('gName'),slug:val('gSlug')||slugify(val('gName')),controllers:p.devices.filter(count).map(d=>({id:d.controller_id,ports:{...d.assignments}}))},'add');break;
  case 'addRecord':{
   const next={...p,records:[...(p.records||[]),pending]};

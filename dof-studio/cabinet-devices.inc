@@ -24,7 +24,7 @@ function hardwareAxes(model,origin,id){
  const [ox,oy,od]=model.project(origin);
  const horizontal=[1,0,0],vertical=[0,0,1];
  let axes=[horizontal,[0,1,.14],[0,-.14,1]];
- if(z===1770)axes=[horizontal,[0,1,0],vertical];
+ if(z===1770||(z===1084&&y>=1060&&y<1090))axes=[horizontal,[0,1,0],vertical];
  else if(Math.abs(x)===307||Math.abs(x)===375){
   const side=Math.sign(x);
   axes=[[0,side,side*(z>1084?0:.14)],vertical,[side,0,0]];
