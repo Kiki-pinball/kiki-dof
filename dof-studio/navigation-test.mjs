@@ -33,13 +33,13 @@ if(process.argv.includes('--preview')){
  layout.querySelector('#main').remove();
  layout.querySelector('footer').remove();
  layout.querySelector('[data-ic]').hidden=false;
- layout.querySelector('[data-ic]').textContent='Use Kiki IC';
+ layout.querySelector('[data-ic]').textContent='Use Kiki login';
  const css=one('style').textContent.replace(/\b\d+(?:\.\d+)?s?vh\b/g,'640px');
  const head='<!doctype html><html data-theme="dark"><meta charset="utf-8"><style>'+css+
  'body{background:transparent}#welcome,#layout{min-height:0;border-radius:var(--radius,12px);overflow:hidden}aside{height:auto;position:static}header{height:auto}.welcome-center{padding:24px 0 42px}</style><body>';
  const preview=head+'<div>'+layout.outerHTML+'</div>';
  landing.querySelector('[data-ic]').hidden=false;
- landing.querySelector('[data-ic]').textContent='Use Kiki IC';
+ landing.querySelector('[data-ic]').textContent='Use Kiki login';
  fs.writeFileSync(new URL('landing.html',dist),head+'<div>'+landing.outerHTML+'</div></body></html>');
  fs.writeFileSync(new URL('navigation.html',dist),preview+'<script>('+measure.toString()+')()</script></body></html>');
 }

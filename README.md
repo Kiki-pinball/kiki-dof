@@ -55,7 +55,7 @@ For example, `LoadKiki "MYGAME_LE/1.15.0"` selects `kiki_mygame_le-1.15.0`. Kiki
 
 ## Try account saves locally
 
-Run `node dof-studio/build.mjs --mock-ic` and open `dist/ic-preview.html`. Use synthetic files. Select Sky or River, choose **Use Kiki IC ? Open IC setup**, review an import, and confirm **Use and save**. Switch players and switch back to check restoration. This simulation stores each demo player's setup in browser storage, separate from the normal offline project. It offers no authentication or privacy on a shared computer. The standalone editor and simulations have no IC network transport.
+Run `node dof-studio/build.mjs --mock-ic` and open `dist/ic-preview.html`. Use synthetic files. Select Sky or River, choose **Use Kiki login → Open IC setup**, review an import, and confirm **Use and save**. Switch players and switch back to check restoration. This simulation stores each demo player's setup in browser storage, separate from the normal offline project. It offers no authentication or privacy on a shared computer. The standalone editor and simulations have no IC network transport.
 
 With both repositories side by side, run `node dof-studio/account-test.mjs --ic` on Node 24 to exercise the client and IC handler together in memory. Run `node --test tests/dof.test.mjs` in kiki-ic for endpoint tests. Only the reviewed project and subsequent saved edits belong in the private workspace. Raw source files and VPX reports stay out of the project.
 

@@ -6,7 +6,7 @@ if(account){
  function showAccount(){
   for(const button of buttons){
    button.hidden=false;
-   button.textContent=player?'IC · '+player.username:'Use Kiki IC';
+   button.textContent=player?'IC · '+player.username:'Use Kiki login';
    button.onclick=player?manage:()=>connect();
   }
   el('workspaceKind').textContent=player?'Kiki IC workspace':'Offline workspace';
@@ -46,7 +46,7 @@ if(account){
    if(!active())return;
    const signedOut=error.status===401;
    dialog('Kiki IC','<div class="stack">'+(signedOut?
-    '<p>Sign in on Kiki IC, then return here.</p>'+link:
+    '<p>DOF and IC share one Kiki login. Sign in on Kiki IC, then return here.</p>'+link:
     '<p>Could not open IC. Your browser setup is unchanged.</p>')+
     '<button id="checkIC">Check again</button></div>');
    el('checkIC').onclick=()=>connect();
@@ -79,7 +79,7 @@ if(account){
     lock.close();lock.hidden=true;document.body.classList.remove('ic-locked');return;
    }
   }catch{if(check!==checkNumber)return}
-  lock.querySelector('p').textContent='Session or setup changed. Check IC or reopen your setup.';
+  lock.querySelector('p').textContent='Check your Kiki login or reopen your setup.';
   el('retryIC').hidden=false;
  }
  el('retryIC').onclick=resume;
