@@ -2,6 +2,14 @@
 
 Edit DirectOutput rules, map cabinet ports and generate configuration files. By default the editor keeps cabinet settings in the browser. The connected build offers a separate Kiki IC workspace.
 
+## Patch existing configs
+
+Choose **Patch existing configs**. Drop your original DOF ZIP or the labeled INIs from your active cabinet. Installed files preserve edits that a fresh upstream download cannot contain. Include the matching cabinet JSON for combinations and DirectOutputShapes.xml for shape effects. Confirm any missing output limits. Files stay on your device.
+
+Review the wiring and select games. Existing differences are kept unless you explicitly replace that ID across the listed controllers. The download contains only changed INIs. Close VPX, install the original export first if updating, then extract the patch into the active DOF folder. Restore the original inputs to undo. Reapply after a fresh upstream export.
+
+For the reviewed Kiki conversions, Aerosmith Pro and The Munsters Pro require their corrected, same-name VBS files from the table maintainers. Verify availability before installing. King Kong refers to the December 22 Full C VPMU conversion. A config patch never includes table scripts or VPX files.
+
 ## Shared SPIKE 2 definitions
 
 These games use the signal numbers in the machine manual. Any emulator that sends the same signals can use the primary ID. DOF Studio generates the same rules for each supported Kiki firmware alias. These are community IDs, with no claim of official PinMAME registration.

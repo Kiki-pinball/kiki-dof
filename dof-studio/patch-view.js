@@ -1,0 +1,86 @@
+// Shared by the local Gadget document and the browser. All filenames and
+// original row contents are text, never HTML.
+function patchReview(root,patcher,plan,commit,preferences={}){
+ const element=(parent,tag,text,cls)=>{
+  const el=document.createElement(tag);
+  if(text!==undefined)el.textContent=text;
+  if(cls)el.className=cls;
+  parent.append(el);return el;
+ };
+ function details(parent,title){
+  const section=element(parent,'details');
+  element(section,'summary',title);return section;
+ }
+ root.replaceChildren();
+ const selected=new Set(preferences.selected||patcher.games.map(g=>g.slug)),replace=new Set();
+ const checks=[];
+ function toggle(parent,set,id,title){
+  const label=element(parent,'label',undefined,'patch-option'),box=element(label,'input');
+  box.type='checkbox';box.checked=set.has(id);
+  element(label,'span',title);
+  box.onchange=()=>{if(box.checked)set.add(id);else set.delete(id);update()};
+  return box;
+ }
+ const list=details(root,plan.boards.length+' controller files · View wiring');
+ for(const b of plan.boards){
+  element(list,'b',b.name);
+  element(list,'p',b.ini.labels.map((label,i)=>label?'Port '+(i+1)+' · '+label:'').filter(Boolean).join('\n'));
+ }
+ if(plan.mixed)element(root,'p','Different config revisions detected. Check that these files belong together.','patch-warning');
+ for(const game of patcher.games){
+  const group=element(root,'div',undefined,'patch-game');
+  toggle(group,selected,game.slug,game.name);
+  const rows=plan.boards.flatMap(b=>b.rows.filter(r=>r.slug===game.slug).map(r=>({...r,file:b.name})));
+  const conflicts=[...new Set(rows.filter(r=>r.state==='conflict').map(r=>r.rom))];
+  const summary=details(group,rows.filter(r=>r.state==='add').length+' additions · '+conflicts.length+' conflicting IDs · View changes');
+  for(const id of conflicts){
+   const box=toggle(group,replace,id,'Replace differing rows for '+id);
+   checks.push([game.slug,box]);
+  }
+  for(const row of rows){
+   const old=[row.old?.line,row.vars?.line].filter(Boolean).join('\n');
+   const next=[row.line,row.table].filter(Boolean).join('\n');
+   element(summary,'b',row.file+' · '+row.state);
+   element(summary,'pre',row.state==='same'?old:(old?'Current\n'+old+'\n':'')+'Proposed\n'+next);
+  }
+ }
+ const status=element(root,'p'),action=element(root,'button',preferences.label||'Download patch ZIP','primary');
+ action.type='button';
+ const error=element(root,'p','','patch-warning');error.setAttribute('role','alert');
+ function update(){
+  for(const [slug,box] of checks)box.disabled=!selected.has(slug);
+  const rows=plan.boards.flatMap(b=>b.rows).filter(r=>selected.has(r.slug));
+  const changes=rows.filter(r=>r.state==='add'||r.state==='conflict'&&replace.has(r.rom));
+  const issues=[...new Set(changes.filter(r=>r.issue).map(r=>r.rom+' · '+r.issue))];
+  const kept=rows.filter(r=>r.state==='conflict'&&!replace.has(r.rom)).length;
+  error.textContent=issues.join('\n');
+  status.textContent=!rows.length?'Select a game.':!changes.length&&!kept?'Already up to date':
+   changes.length+' game IDs to patch across files · '+kept+' conflicts kept';
+  action.disabled=!!issues.length||!rows.length||(!changes.length&&!preferences.allowUnchanged);
+ }
+ action.onclick=async()=>{
+  try{
+   const output=patcher.apply(plan,selected,replace);
+   await commit(output,[...selected],[...replace]);
+  }catch(e){error.textContent=e.message}
+ };
+ update();
+}
+function patchLimits(root,plan,defaults,submit){
+ root.replaceChildren();
+ const p=document.createElement('p');
+ p.textContent='These limits are missing from the INIs. Confirm them for your cabinet or go back and include your cabinet JSON.';
+ root.append(p);
+ const form=document.createElement('form');
+ for(const key of plan.needed){
+  const label=document.createElement('label'),input=document.createElement('input');
+  label.className='label';label.textContent=key.replaceAll('_',' ');
+  input.type='number';input.min=0;input.max=48;input.required=true;input.name=key;
+  input.placeholder='Studio default '+defaults[key];label.append(input);form.append(label);
+ }
+ const button=document.createElement('button');button.textContent='Review with these limits';button.className='primary';
+ form.append(button);form.onsubmit=e=>{
+  e.preventDefault();submit(Object.fromEntries([...form.querySelectorAll('input')].map(i=>[i.name,i.valueAsNumber])));
+ };
+ root.append(form);
+}

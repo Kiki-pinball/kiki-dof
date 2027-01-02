@@ -1,0 +1,16 @@
+.patch-panel{display:grid;gap:14px;min-width:0;text-align:left}
+.patch-panel>*{min-width:0}
+.patch-panel .patch-game{border:1px solid #674079;border-radius:14px;overflow:hidden;background:#271635}
+.patch-panel .patch-option{display:flex;align-items:center;gap:12px;padding:14px;font-weight:600;cursor:pointer;overflow-wrap:anywhere}
+.patch-panel .patch-option+.patch-option,.patch-panel details+.patch-option{color:#ffbfdd;font-size:14px}
+.patch-panel .patch-option input[type=checkbox]{width:18px!important;height:18px;flex:none;accent-color:#ff81e4}
+.patch-panel details b{display:block;margin:12px 16px;font-size:14px;overflow-wrap:anywhere}
+.patch-panel summary{cursor:pointer;padding:12px}
+.patch-panel p,.patch-panel pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.patch-panel .patch-warning:not(:empty){color:#ffd88a!important}
+.patch-panel .patch-warning:empty{display:none}
+.patch-panel form{display:grid;gap:16px;text-transform:capitalize}
+#welcome.guided:has(.patch-panel) .welcome-center{width:min(94%,740px);margin-top:24px}
+#welcome.guided #paths:has(.patch-panel){width:100%}
+#welcome.guided #paths .patch-panel details summary{text-align:left;padding:12px 16px}
+#welcome.guided #paths .patch-panel .patch-game summary{padding-top:0;font-size:14px}

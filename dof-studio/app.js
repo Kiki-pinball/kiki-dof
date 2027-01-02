@@ -414,6 +414,7 @@ async function importFiles(files,current){
 async function action(a,v){
  const n=Number(v),d=active(),value=id=>el(id).value.trim(),on=id=>el(id).checked;
  switch(a){
+ case 'patch':patchGuide();break;
  case 'home':home();break;
  case 'begin':connectionGuide('new');break;
  case 'explore':if(started)cabinetMenu();else browseGames(home);break;

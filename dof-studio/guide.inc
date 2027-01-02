@@ -21,13 +21,14 @@ const advanced=(target='ports')=>btn('advanced','Full editor','','quiet',target)
 const detail=(name,text)=>'<details><summary>'+esc(name)+'</summary><p>'+esc(text)+'</p></details>';
 function home(){
  step('Where to begin?',
-  btn('import','Import my setup','import','primary')+
+  btn('patch','Patch existing configs','export','primary')+
+  btn('import','Import my setup','import')+
   btn('begin','Set up a cabinet','add')+
   btn('explore',started?'Resume setup':'Browse games','','quiet'));
  for(const b of el('paths').querySelectorAll('button:not(.quiet)'))b.insertAdjacentHTML('beforeend',icon('right'));
 }
 function cabinetMenu(){
- step(p.name,choice('cabinet','Cabinet view','tables','primary')+choice('wiring','My connections','ports')+
+ step(p.name,btn('patch','Patch existing configs','export')+choice('cabinet','Cabinet view','tables','primary')+choice('wiring','My connections','ports')+
   choice('games','Browse games','tables')+choice('files','Save files','save')+
   advanced(),home,{
    cabinet:cabinetEditor,wiring:connections,games:()=>browseGames(cabinetMenu),files:saveMenu

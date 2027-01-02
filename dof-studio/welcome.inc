@@ -35,6 +35,7 @@ function importGuide(){
 }
 async function readSelection(files){
  if(!files.length)return;
+ if(el('dropFiles')?.dataset.patch)return patchFiles(files);
  dialog('Checking files','<p role="status">Reading your setup…</p>');
  const panel=el('msg');
  try{

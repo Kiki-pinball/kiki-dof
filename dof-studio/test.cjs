@@ -31,8 +31,20 @@ async function wait(fn){
 (async()=>{
  await w.eval(doc.scripts[1].textContent);
  A(!one('#welcome').hidden&&one('#layout').hidden);
- const words=[...one('#welcome').querySelectorAll('.logo,h1,button')].flatMap(el=>el.textContent.trim().split(/\s+/));
+ const words=[...one('#welcome').querySelectorAll('.logo,h1,#paths button')].filter(el=>!el.hidden).flatMap(el=>el.textContent.trim().split(/\s+/));
  A(words.length<20,words.join(' '));
+ click('patch');
+ const fixture=Buffer.from('[Config DOF]\n# "Rom","Flipper Left"\ncustom,S99\nkkong_le,E300\n');
+ one('#dropFiles').ondrop({preventDefault(){},dataTransfer:{files:[{name:'directoutputconfig.ini',size:fixture.length,arrayBuffer:async()=>fixture}]}});
+ await wait(()=>one('.patch-game'));
+ A.equal(doc.querySelectorAll('.patch-game').length,db.records.filter(r=>r.rules).length);
+ A.match(one('#paths').textContent,/Replace differing rows for kkong_le/);
+ one('.patch-panel button.primary').click();await wait(()=>downloaded);
+ const patched=await require('./import-core.js')(db).unzip(new Uint8Array(await downloaded.arrayBuffer()));
+ A.equal(patched.length,1);
+ const data=new TextDecoder().decode(patched[0].bytes);
+ A(data.startsWith(fixture.toString()));A(data.includes('kiki_king_kong_le-1.03.0,S3|S8'));
+ A.equal(w.localStorage.length,0);one('#stepBack').click();
  click('explore');
  A(one('#lookup')&&one('#layout').hidden);
  one('#lookup').value='acd_168';one('#lookup').dispatchEvent(new w.Event('input'));

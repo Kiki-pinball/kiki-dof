@@ -116,17 +116,17 @@ export function page(db,{mockIC=false,hostedIC=false,previewIC=false}={}) {
   const asset = name => fs.readFileSync(path.join(root,'dof-studio/brand',name)).toString('base64');
   const css = [source('brand/brand.css'),
     '@font-face{font-family:Anton;src:url(data:font/ttf;base64,'+asset('Anton.ttf')+') format("truetype");font-display:swap}',
-    source('style.css'),source('cabinet.css')].join('\n');
+    source('style.css'),source('cabinet.css'),source('patch.css')].join('\n');
   const client=hostedIC?source('ic-client.mjs').replace('export function icWorkspace','function icWorkspace'):
     mockIC?source('mock-ic.inc'):'';
   // Photos belong to the offline editor, never to the cabinet's output files.
   const snapshot = {...db, controllerPhotos: controllerPhotos(db.devices)};
-  const scripts = ['import-core.js','engine.js','records.js','vpx.js','app.js'].map(source).join('\n')
+  const scripts = ['import-core.js','engine.js','records.js','patch.js','patch-view.js','vpx.js','app.js'].map(source).join('\n')
     .replace('/*HOSTED_IC*/',()=>hostedIC||previewIC?source('ic-session.inc'):'')
     .replace('/*ACCOUNT*/null',()=>hostedIC?
       "location.origin==='https://dof.kiki-pinball.com'?icWorkspace(window.fetch.bind(window)):null,true":
       previewIC?'mockIC(true),true':mockIC?'mockIC()':'null')
-    .replace('/*LIBRARY*/', () => ['library.inc','inspect.inc','welcome.inc','guide.inc','game-guide.inc','vpx-guide.inc','cabinet-model.inc','cabinet-devices.inc','cabinet.inc'].map(source).join('\n'));
+    .replace('/*LIBRARY*/', () => ['library.inc','inspect.inc','welcome.inc','patch-guide.inc','guide.inc','game-guide.inc','vpx-guide.inc','cabinet-model.inc','cabinet-devices.inc','cabinet.inc'].map(source).join('\n'));
   return source('index.html').replace('/*STYLE*/', () => css)
     .replace('@@LICENSE',()=>source('brand/OFL.txt'))
     .replaceAll('@@MARK','data:image/webp;base64,'+asset('kiki-mark.webp'))
