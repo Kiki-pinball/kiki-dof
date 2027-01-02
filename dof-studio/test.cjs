@@ -34,7 +34,7 @@ async function wait(fn){
  const words=[...one('#welcome').querySelectorAll('.logo,h1,#paths button')].filter(el=>!el.hidden).flatMap(el=>el.textContent.trim().split(/\s+/));
  A(words.length<20,words.join(' '));
  click('patch');
- const fixture=Buffer.from('[Config DOF]\n# "Rom","Flipper Left"\ncustom,S99\nkkong_le,E300\n');
+ const fixture=Buffer.from('[Colors DOF]\nRed=#FF0000FF\n[Config DOF]\n# "Rom","Flipper Left"\ncustom,S99\nkkong_le,E300\n');
  one('#dropFiles').ondrop({preventDefault(){},dataTransfer:{files:[{name:'directoutputconfig.ini',size:fixture.length,arrayBuffer:async()=>fixture}]}});
  await wait(()=>one('.patch-game'));
  A.equal(doc.querySelectorAll('.patch-game').length,db.records.filter(r=>r.rules).length);

@@ -144,6 +144,8 @@ function dofPatcher(base){
      }
     }
     const index=indexDofIni(bytes,targets),{ports}=engine.portLayout(p,d);
+    // VPX libDOF skips the whole ROM list without this section, including mono rows.
+    if(!index.sections.has('[colors dof]'))throw Error('Missing [Colors DOF]. Use the complete original INI so VPX can find the game rules.');
     const rows=games.flatMap(g=>{
      const value=engine.renderRow(p,ports,g.slug,ini.noFeedback);
      let issue='';
