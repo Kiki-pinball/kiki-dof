@@ -27,6 +27,21 @@ function current() {
   return versions[0].version_id;
 }
 
+// Uploads can return an ID before Cloudflare's version lookup can resolve it.
+async function waitForVersion(id) {
+  for (let attempt=1;attempt<=6;attempt++) {
+    await wait(5000);
+    try {
+      const version = JSON.parse(wrangler(['versions','view',id,'--json']));
+      if (version.id===id) return;
+    } catch (error) {
+      if (attempt===6) throw error;
+      console.warn('Waiting for Cloudflare to make the uploaded version available');
+    }
+  }
+  throw Error('Cloudflare did not return the uploaded Worker version');
+}
+
 async function verify() {
   const headers = readFileSync(dir+'_headers','utf8').trim().split(/\r?\n/).slice(1);
   for (const [path,file] of [['','index.html'],['dof-games.json','dof-games.json']]) {
@@ -59,6 +74,7 @@ async function publish() {
   } finally {
     rmSync(output,{force:true});
   }
+  await waitForVersion(next);
   if (current()!==previous) throw Error('Active deployment changed during upload');
   wrangler(['versions','deploy',next+'@100%','--yes','--message',commit]);
   for (let attempt=0;attempt<6;attempt++) {
