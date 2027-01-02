@@ -16,7 +16,15 @@ Run `node dof-studio/build.mjs --mock-ic --ic-site` for these separate outputs.
 
 Never publish the simulation files, the entire dist directory or the local navigation snapshots. The default `--site` build and root Wrangler configuration still target the separate offline-only site build.
 
-## Live changes in order, after approval
+## Automatic database updates
+
+The [sync workflow](.github/workflows/dof-sync.yml) publishes the hosted build after a tested database update reaches main. Scheduled checks with no changes skip publication. Manual runs can also test and publish the current revision by setting `publish` to true. A regular push alone does not deploy.
+
+Restrict the GitHub environment `dof-production` to the main branch. Set the variable `CLOUDFLARE_ACCOUNT_ID` and secret `CLOUDFLARE_API_TOKEN` there. The token needs Workers Scripts Edit for the hosting account. Only the publish step receives it. The sync job uses its own environment for VPUniverse credentials.
+
+The publisher builds `--ic-site` from the tested commit and checks it still matches main. [deploy.mjs](dof-studio/deploy.mjs) uses Wrangler versions to update the existing Worker without changing routes or deploying IC. It records the previous version and compares the public HTML, game feed and headers against the build. If verification repeatedly fails and the uploaded version is still active, it restores the previous version and fails the run. Check the Actions log before retrying. The database commit remains on main.
+
+## Initial IC and DOF rollout, after approval
 
 1. **IC first.** Coordinate the release with the IC owner. Build both sites from clean, approved commits. For IC, run `npm test` on Node 24, then bundle with its explicit `wrangler.jsonc`. Include the reviewed intro assets, DOF handler, guarded route and flag pass-through. Exclude unrelated cabinet or plugin work. Record the existing version IDs, routes and bindings for both Workers before publishing. Review private data retention, user deletion and recovery. The prototype stores one project per player with a 1 MiB request limit. It has no self-service deletion or version history.
 2. Publish the reviewed **kiki-ic** Worker on `ic.kiki-pinball.com/*` with the string variable `DOF_SETUP_ENABLED=true`. Preserve all existing bindings and settings, especially the IC web client, `PLAYERS`, class `Players` and instance `ic-v1`. The first authenticated read initializes the private `dof_setups` table in the existing SQLite store. No new OAuth client, shared-domain cookie, DNS record, login secret or additional Durable Object is expected.
