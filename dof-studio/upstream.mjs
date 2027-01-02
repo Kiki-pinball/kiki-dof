@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {isDeepStrictEqual} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright-core';
 import {database} from './build.mjs';
@@ -72,7 +73,16 @@ export function gameRecord({id,row}, {xml,roms,fields}, db) {
 
 export async function collect(db, latest, readPage, readGame) {
   check(latest>=db.revision, 'Upstream version went backwards');
-  if (latest===db.revision) return new Map();
+  if (latest===db.revision) {
+    const page = await readPage(1);
+    const entry = page.entries[0];
+    const table = db.tables.find(t=>t.id===entry?.id);
+    check(table && isDeepStrictEqual(page.columns,db.history.columns) &&
+      isDeepStrictEqual(entry.row,db.history.rows[0]), 'Latest public approval differs from local history');
+    const game = gameRecord(entry,await readGame(table.id),db);
+    check(isDeepStrictEqual(game,{...table,rules:db.rules[table.id]}), 'Latest public game differs from local data');
+    return new Map();
+  }
   const rows = [], changed = new Map();
   let first;
   for (let n=1; ; n++) {
@@ -150,10 +160,14 @@ async function main() {
   const db = database();
   const latest = await version();
   console.log('Local r'+db.revision+', VPUniverse r'+latest);
-  if (latest===db.revision) return;
-  check(latest>db.revision,'Upstream version went backwards');
+  if (latest===db.revision && process.env.GITHUB_EVENT_NAME!=='workflow_dispatch') return;
+  check(latest>=db.revision,'Upstream version went backwards');
   const files = await download(db,latest);
   check(await version()===latest,'Upstream changed during import. Retry from the current revision.');
+  if (!files.size) {
+    console.log('Authenticated. Latest approval and public game match r'+latest+'.');
+    return;
+  }
   console.log((files.size-2)+' public game records at r'+latest);
   if (!process.argv.includes('--apply')) return;
   for (const [name,value] of files)

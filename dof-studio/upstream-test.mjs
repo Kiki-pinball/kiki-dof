@@ -35,7 +35,11 @@ assert.deepEqual(files.get('tables/6.json'),{id:6,display:'New',xml:'New',rom:'a
 assert.equal(files.get('tables/5.json').xml,' Old ');
 assert.deepEqual(files.get('history.json').rows.map(r=>r[0]),[14,13,11,10]);
 assert.ok(!JSON.stringify([...files]).includes('PRIVATE'));
-assert.equal((await collect(db,10,assert.fail,assert.fail)).size,0);
+const {rules,...table} = files.get('tables/6.json');
+const current = {...db,revision:14,history:files.get('history.json'),tables:[table],rules:{6:rules}};
+assert.equal((await collect(current,14,pages,()=>data)).size,0);
+await assert.rejects(collect(current,14,pages,()=>({...data,roms:'other'})),/differs from local data/);
+await assert.rejects(collect(current,14,()=>pages(2),assert.fail),/differs from local history/);
 await assert.rejects(collect(db,9),/backwards/);
 await assert.rejects(collect(db,14,()=>page,assert.fail),/repeated/);
 await assert.rejects(collect(db,14,n=>({...pages(n),total:5}),assert.fail),/Incomplete approval history/);
