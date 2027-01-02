@@ -132,4 +132,12 @@ See the [rollout plan](ROLLOUT.md) for the connected build, IC prerequisites, de
 
 The baseline comes from the VPUniverse DOF Config Tool, revision 5606, captured December 25, 2026. It contains 1,612 tables, 1,794 ROM names, 48,709 nonempty rules and 5,589 history entries. The history preserves contributor and reviewer credit. The generator is an independent implementation.
 
+### Updating the shared database
+
+[Sync public DOF games](.github/workflows/dof-sync.yml) checks the [VPUniverse revision](https://configtool.vpuniverse.com/api.php?query=version) daily at 07:27 UTC and on manual dispatch from main. The newest entry in [history](database/history.json) gives the installed database revision. When it changes, Chrome signs in, follows the new approvals and reads only the public configuration column for each affected game. The job checks the history and game counts, runs the Studio tests and pushes the numbered game files, ROM order and credits together. A failed check leaves main unchanged. Website deployment remains separate.
+
+Use a verified DOF Config Tool account with permission to republish the public data. Store its login and password as `VPU_LOGIN` and `VPU_PASSWORD` in the GitHub environment `dof-sync`, restricted to the main branch. Cabinet downloads, personal rules and the separately authored patcher games stay outside this import.
+
+With those environment variables set, Chrome installed and Studio dependencies available, run `node dof-studio/upstream.mjs` to preview the update. Add `--apply` to write it locally, then run `npm test --prefix dof-studio`. If the job reports a missing approval, a new toy or a ROM conflict, resolve the discrepancy and rerun the workflow. Keep the history and game files at the same revision.
+
 [Add a game or change a rule](CONTRIBUTING.md)

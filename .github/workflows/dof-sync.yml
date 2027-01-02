@@ -1,0 +1,48 @@
+name: Sync public DOF games
+
+on:
+  schedule:
+    - cron: '27 7 * * *'
+  workflow_dispatch:
+
+concurrency: dof-sync
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Kiki-pinball/kiki-dof'
+    runs-on: ubuntu-latest
+    environment: dof-sync
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --prefix dof-studio --ignore-scripts --no-audit --no-fund
+      - name: Read new public approvals
+        id: sync
+        env:
+          VPU_LOGIN: ${{ secrets.VPU_LOGIN }}
+          VPU_PASSWORD: ${{ secrets.VPU_PASSWORD }}
+        run: xvfb-run -a node dof-studio/upstream.mjs --apply
+      - name: Test the updated database and generated files
+        if: steps.sync.outputs.revision
+        run: npm test --prefix dof-studio
+      - name: Commit validated game records
+        if: steps.sync.outputs.revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ steps.sync.outputs.revision }}
+        run: |
+          git add -- database/history.json database/order.json ':(glob)database/tables/[0-9]*.json'
+          git diff --cached --name-only | grep -Ev '^database/((history|order)|tables/[0-9]+)\.json$' && exit 1
+          git config user.name "Kiki Project"
+          git config user.email "anon@localhost"
+          git commit -m "Sync VPUniverse public DOF games and contributor history to r$REVISION"
+          gh auth setup-git
+          git push origin HEAD:main
