@@ -4,11 +4,13 @@ Edit DirectOutput rules, map cabinet ports and generate configuration files. By 
 
 ## Patch existing configs
 
-Choose **Patch existing configs**. Drop your original DOF ZIP or the labeled INIs from your active cabinet. Installed files preserve edits that a fresh upstream download cannot contain. Include the matching cabinet JSON for combinations and DirectOutputShapes.xml for shape effects. Confirm any missing output limits. Files stay on your device.
+Choose **Patch existing configs**. Drop your original DOF ZIP or the complete labeled INIs from your active cabinet. Keep the `[Colors DOF]` section even for mono or no-feedback configurations. VPX can skip the entire game list when it is missing. Installed files preserve edits that a fresh upstream download cannot contain. Include the matching cabinet JSON for combinations and DirectOutputShapes.xml for shape effects. Confirm any missing output limits. Files stay on your device.
 
 Review the wiring and select games. Existing differences are kept unless you explicitly replace that ID across the listed controllers. The download contains only changed INIs. Close VPX, install the original export first if updating, then extract the patch into the active DOF folder. Restore the original inputs to undo. Reapply after a fresh upstream export.
 
 For the reviewed Kiki conversions, Aerosmith Pro and The Munsters Pro require their corrected, same-name VBS files from the table maintainers. Verify availability before installing. King Kong refers to the December 22 Full C VPMU conversion. A config patch never includes table scripts or VPX files.
+
+See the [VPX test results](PATCHER-PLAN.md#local-verification-record) before choosing a table version. The tested Foo Fighters Pro and Venom Pro scripts stop during initialization even though DOF finds the correct game.
 
 ## Optional Windows Gadget workflow
 

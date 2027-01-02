@@ -90,22 +90,24 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 The offline site and the embedded Gadget document use the same patch code. Studio, the LedWiz reference comparison and the in-memory IC contract passed. The Gadget document test exercised review, opt-in, a catalog update, repeat application, changes to managed rows, a missing controller and disabling updates. It sends messages to a simulated native host.
 
-The paired Windows suite passed 43 Public and 25 Members tests. The native file test covered locked and read-only files, a wrong folder, persisted opt-in, stale edits, rollback, interruption recovery and exact undo. Both builds contained byte-identical patch documents. Testing a live VPX refresh, watching a real cabinet directory and observing actual output devices remain release checks.
+The paired Windows suite passed 43 Public and 25 Members tests. The native file test covered locked and read-only files, a wrong folder, persisted opt-in, stale edits, rollback, interruption recovery and exact undo. Both builds contained byte-identical patch documents. The installed Public Gadget watched a temporary controller INI with test preferences. At startup it applied the expected edits. Replacing the file while Gadget was running triggered one reapplication, kept a new upstream row and preserved a later manual edit. After restarting with the saved opt-in disabled, both the initial file and a subsequent replacement stayed unchanged. The checkbox and its messages were tested in the document harness.
 
 Private replay on four controllers added 19 IDs per file and kept the two differing Dungeons & Dragons and Jurassic Park aliases. Explicit replacement also passed. Deadpool and Pokémon rows were byte-identical in both runs, inverse edits restored every input, and a second pass produced no changes. A separate 25-assignment controller passed twice. A third export stopped at an unknown named combination and requested a layout. These were in-memory checks with test limits. A synthetic matrix combined MX flashers, strobe and effects.
 
-The script reader found the following IDs in the local table set. These are expected IDs from the script, pending live confirmation in VPX. No physical device result is implied.
+VPX 10.9 and libDOF 0.5.8 ran with both Gadget editions closed. The test used a two-port patch generated in no-feedback mode. The active INI contained zero output commands for both flippers. Logs showed that the initial B2S ID could be followed by the Kiki ID. The decisive message was libDOF confirming a matching game configuration. A separate run without `[Colors DOF]` failed to load the game list. The patcher now requires that section.
 
-| Edition | Script | Expected DOF ID |
-| --- | --- | --- |
-| Aerosmith Pro | Corrected VBS | `kiki_aerosmith_pro-1.16.0` |
-| Dungeons & Dragons LE | Embedded | `kiki_dungeons_and_dragons_le-1.11.0` |
-| Foo Fighters Pro | Embedded | `kiki_foo_fighters_pro-1.06.0` |
-| John Wick LE | Embedded | `kiki_john_wick_le-1.02.0` |
-| Jurassic Park LE | Embedded | `kiki_jurassic_park_le-1.16.0` |
-| King Kong LE | Embedded, December 22 Full C VPMU | `kiki_king_kong_le-1.03.0` |
-| The Munsters Pro | Corrected VBS | `kiki_munsters_pro-1.28.0` |
-| Venom Pro | Embedded | `kiki_venom_pro-1.07.0` |
+Each row records the game ID from the script. A match means libDOF confirmed that exact ID. Attract mode was checked by VPX capture. No physical controllers were detected, so feedback timing, placement, intensity and shutdown still need cabinet tests.
+
+| Edition | Script | DOF ID | VPX result |
+| --- | --- | --- | --- |
+| Aerosmith Pro | Corrected VBS | `kiki_aerosmith_pro-1.16.0` | Matching ROM unavailable |
+| Dungeons & Dragons LE | Embedded | `kiki_dungeons_and_dragons_le-1.11.0` | Matched, attract capture passed |
+| Foo Fighters Pro | Embedded | `kiki_foo_fighters_pro-1.06.0` | Matched, script stopped on missing trough sensors 15–21 |
+| John Wick LE | Embedded | `kiki_john_wick_le-1.02.0` | Matching ROM unavailable |
+| Jurassic Park LE | Embedded | `kiki_jurassic_park_le-1.16.0` | Matched, attract capture passed |
+| King Kong LE | Embedded, December 22 Full C VPMU | `kiki_king_kong_le-1.03.0` | Matched, attract capture passed |
+| The Munsters Pro | Corrected VBS | `kiki_munsters_pro-1.28.0` | Matching ROM unavailable |
+| Venom Pro | Embedded | `kiki_venom_pro-1.07.0` | Matched, script stopped on undefined `GameOnSolenoid` |
 
 Public distribution of the two corrected VBS files still needs confirmation from the maintainers. Publication and post-deployment checks are separate release steps.
 
