@@ -89,6 +89,16 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ## Local verification record
 
+### Adding and maintaining a game
+
+An end-to-end trial exported a new game and one alias from Studio, then placed just the exported JSON in the tables directory. The offline page, hosted candidate and Gadget document all discovered it. Selecting only that game produced identical INIs from the browser ZIP and Gadget edits, including the unrelated original row. Changing the rule in the JSON updated both game IDs on the next opted-in check. The following check produced no changes. Gadget requested review when the player edited a rule and when the definition disappeared. Removing the test record reproduced the original offline page and Gadget bundle byte for byte.
+
+The signed-in ZIP test cancelled one review and downloaded the next patch. Neither review made an account request. Reopening the saved setup returned the original data. Separate tests covered sparse RGB port ranges, empty and circular variable references, reduced strobe intensity in a no-feedback INI and retaining previously approved limits when new wiring required another setting.
+
+The [Metallica lighting comparison](dof-studio/patch-test.mjs) exercised all 13 addressable outputs from [the original table](database/tables/742.json) as a contribution. The generated expressions matched the reference, including standard and HD effects and three shapes. Reapplication produced no changes. This comparison used the original signals and establishes no compatibility with Remastered.
+
+### Delivery and cabinet checks
+
 The offline site and the embedded Gadget document use the same patch code. Studio, the LedWiz reference comparison and the in-memory IC contract passed. The Gadget document test exercised review, opt-in, a catalog update, repeat application, changes to managed rows, a missing controller and disabling updates. It sends messages to a simulated native host.
 
 The paired Windows suite passed 43 Public and 25 Members tests. The native file test covered locked and read-only files, a wrong folder, persisted opt-in, stale edits, rollback, interruption recovery and exact undo. Both builds contained byte-identical patch documents. The installed Public Gadget watched a temporary controller INI with test preferences. At startup it applied the expected edits. Replacing the file while Gadget was running triggered one reapplication, kept a new upstream row and preserved a later manual edit. After restarting with the saved opt-in disabled, both the initial file and a subsequent replacement stayed unchanged. The checkbox and its messages were tested in the document harness.
