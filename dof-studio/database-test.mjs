@@ -67,9 +67,19 @@ const relayBoard={controller_id:41,name:db.devices[41][0],outputs:db.devices[41]
 const relays=await engine.generate({...cabinet,devices:[relayBoard]});
 assert.match(new TextDecoder().decode(relays.get('directoutputconfig41.ini')), /\r\njw_le,0,0,0,0,0,0,S6,S5\r\n/);
 
-// Check the cabinet's MX layout in both output variants for all eight games and aliases.
-const spikeGames=['aerosmith-pro','dungeons-and-dragons-le','foo-fighters-pro','john-wick-le',
-  'jurassic-park-le','king-kong-le','munsters-pro','venom-pro'].map(slug=>db.records.find(r=>r.slug===slug));
+// Check the cabinet's MX layout for games using the flasher and strobe toys.
+const mxGames=db.records.filter(g=>g.rules?.[76] && g.rules[82]);
+const potter=mxGames.find(g=>g.slug==='harry-potter-ae');
+assert.equal(potter.rom,'harrypotter_ae');
+assert.ok(potter.aliases.includes('kiki_harrypotter_ae-01.27'));
+assert.match(new TextDecoder().decode(relays.get('directoutputconfig41.ini')),
+  /\r\nkiki_harrypotter_ae-01\.27,0,0,0,0,0,0,S32,S31\r\n/);
+for(const [name,bytes] of mixedFiles){
+  if(!name.endsWith('.ini'))continue;
+  const row=new TextDecoder().decode(bytes).split('\r\n').find(line=>line.startsWith('kiki_harrypotter_ae-01.27,'));
+  assert.equal(row.split(',')[2],name.includes('nofeedback')?'0':'S10|S24');
+  assert.match(row,/S56 LGold 300 F200 AH100 L5/);
+}
 const mxProject={...lighting,customVariables:'cabHit=70 I32\nhue=Gold',combos:{1001:{name:'Matrix',toys:[76,82]}},
   mx:db.mapping.filter(m=>m.group==='Flasher MX Center'&&m.field==='AW').map(m=>({...m,default:32}))};
 const positions=['flshemulo','flshemuli','flshemuc','flshemuri','flshemuro'];
@@ -80,7 +90,7 @@ for(const [name,bytes] of await engine.generate(mxProject)){
   assert.match(text,/flshemuc = .* AW32 /);
   assert.match(text,/cabHit = 70 I32\r\nhue = Gold\r\n/);
   const output=new Map(text.split('[Config DOF]\r\n')[1].split('\r\n').map(line=>line.split(',',2)));
-  for(const g of spikeGames){
+  for(const g of mxGames){
     const row=output.get(g.rom);
     assert.deepEqual([...row.matchAll(/@(\w+)@/g)].map(m=>m[1]),['strblft','strbrgt',...positions]);
     assert(!row.includes('AW20'));
@@ -89,7 +99,8 @@ for(const [name,bytes] of await engine.generate(mxProject)){
   }
 }
 const checks=registry(db);
-const game={...spikeGames[5],rules:{...spikeGames[5].rules,65:'hue=Green/hits={S1/S2}',25:'S5 @hue@ @cabHit@'}};
+const kong=mxGames.find(g=>g.slug==='king-kong-le');
+const game={...kong,rules:{...kong.rules,65:'hue=Green/hits={S1/S2}',25:'S5 @hue@ @cabHit@'}};
 const gameId=checks.stableId(game.slug);
 const local=createEngine(checks.materialize([game]));
 const project={...mxProject,combos:{},devices:[{...device,assignments:{1:25}}]};

@@ -13,7 +13,7 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ## Starting point
 
-- [Shared definitions](README.md#shared-spike-2-definitions) cover eight editions and 13 versioned aliases. [Contribution rules](CONTRIBUTING.md#add-a-game) describe the signal conventions. The game list must come from validated named records, independently of the numbered reference catalog.
+- Shared definitions cover [SPIKE 2](README.md#shared-spike-2-definitions) and [JJP](README.md#shared-jjp-definitions). [Contribution rules](CONTRIBUTING.md#add-a-game) describe the signal conventions. The game list must come from validated named records, independently of the numbered reference catalog.
 - [Importer](dof-studio/import-core.js), [generator](dof-studio/engine.js) and [registry](dof-studio/records.js) already handle much of the work. The current editor generates a full catalog. The patcher needs a narrower operation that renders selected games against the supplied wiring and edits only the corresponding lines.
 - A four-controller dry run found 19 missing IDs and two differing IDs per controller. This demonstrates the merge approach on one layout. It does not establish that every cabinet can be reconstructed from headers.
 - VPX's [libDOF lookup](https://github.com/vpinball/libdof/blob/master/src/globalconfiguration/GlobalConfig.cpp#L44-L141) selects one INI per controller. Plan for ordinary INIs that work with existing players. Supplementary files could be proposed upstream separately.
@@ -61,7 +61,7 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 - [x] Extend the existing DOM, importer and generator tests. Cover plain INIs and ZIPs, multiple boards, sparse ports, named combinations, mixed RGB/MX, muted files, non-ASCII comments, line endings, missing dependencies, conflicts, cancellation, reapplication and rollback. Verify the full editor still passes its original reference checks.
 - [x] Replay the four-controller export privately. Confirm the two differing aliases are kept by default and can be updated explicitly. Check pre-existing Deadpool and Pokémon rows byte for byte. Repeat with an independently wired cabinet and a matrix using flashers, strobe and effects together.
-- [ ] Test all eight editions in VPX. Record the active script, firmware, ID selected by DOF, applicable outputs and result. On physical hardware verify left/right orientation, target timing, shaker limits, flasher placement, MX layers, no-feedback mode and outputs returning to idle on exit. Distinguish tested hardware from untested combinations.
+- [ ] Test each shared game in VPX. Record the active script, firmware, ID selected by DOF, applicable outputs and result. On physical hardware verify left/right orientation, target timing, shaker limits, flasher placement, MX layers, no-feedback mode and outputs returning to idle on exit. Distinguish tested hardware from untested combinations.
 - [x] Run the existing Studio suite, LedWiz reference comparison and connected account tests.
 - [ ] After release authorization, publish only the reviewed hosted candidate using the [deployment procedure](ROLLOUT.md). Confirm the public download against a synthetic fixture and verify existing sign-in and editor access. Retain the prior site version for rollback.
 

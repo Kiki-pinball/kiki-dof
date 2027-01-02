@@ -22,6 +22,12 @@ Gadget remembers your games. Future updates can replace rows Gadget wrote if the
 
 Uncheck the box to stop automatic updates immediately. To revert the last change, choose **Undo last patch**. Undo also turns off automatic updates. If a patched file has changed since then, Gadget leaves it alone. A later update replaces the previous undo history.
 
+## Shared JJP definitions
+
+[Harry Potter AE](database/tables/harry-potter-ae.json) uses `harrypotter_ae` and the VPX alias `kiki_harrypotter_ae-01.27`. Both editions on the same 01.27 profile use that alias. Choose Harry Potter in **Patch existing configs** to add it to your cabinet INIs.
+
+The Members VPX plugin must support JJP driver feedback. The rules use board 0 IO numbers for solenoids and the machine catalog's switch numbers for targets. The start lamp is S78. The wand release triggers a short strobe, the Death Eater kickback lights the left side green and the launcher sends gold up the right side. The effects use cabinet positions and brightness settings. Physical cabinet testing is still pending.
+
 ## Shared SPIKE 2 definitions
 
 These games use the signal numbers in the machine manual. Any emulator that sends the same signals can use the primary ID. DOF Studio generates the same rules for each supported Kiki firmware alias. These are community IDs, with no claim of official PinMAME registration.
