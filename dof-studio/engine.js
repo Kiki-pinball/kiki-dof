@@ -19,6 +19,7 @@ function createEngine(db) {
     for(const r of [t.rom,...t.aliases])roms.set(r,String(t.id));
   }
   const width=(id,p)=>toys[p?.combos?.[id]?.toys?.[0]??id]?.[1].startsWith('RGB')?3:1;
+  const mutedToy=(id,noFeedback)=>noFeedback&&toys[id][1]==='Mono';
   const label=(p,id)=>toys[id]?.[0]||p.combos?.[id]?.name||('Unknown toy '+id);
   const file=(id,muted=false)=>'directoutputconfig'+(+id===1?'':id)+(muted?'.nofeedback':'')+'.ini';
   const cr='\r\n';
@@ -144,7 +145,7 @@ function createEngine(db) {
     const rgb=width(k)===3, v=p.variables;
     const raw=(changes[k]??rules[id][k]??'');
     const edited=tables.get(String(id))?.community||Object.hasOwn(changes,k)&&raw!==(rules[id][k]??'');
-    if(muted&&toys[k][1]==='Mono')return '0';
+    if(mutedToy(k,muted))return '0';
     let s=raw.trim().replace(/^\/+|\/+$/g,'');
     const known=edited?null:db.normalized[id]?.[k];
     if(!raw&&!known)return rgb?'0,0,0':'0';
@@ -216,7 +217,7 @@ function createEngine(db) {
     for(const [n,s] of Object.entries(db.assets))result.set(n,Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
     return result;
   }
-  return {durations,knockerDuration,width,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
+  return {durations,knockerDuration,width,mutedToy,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
 }
 // Standard stored ZIP. Output is made in memory and never written to a DOF folder.
 function makeZip(files){

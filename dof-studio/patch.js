@@ -133,14 +133,15 @@ function dofPatcher(base){
     const d={controller_id:id,outputs:ini.capacity,name:ini.name,assignments};
     p.devices=[d];
     const used=Object.values(assignments).flatMap(k=>p.combos[k]?.toys||[k]).map(Number);
-    if(!ini.noFeedback&&used.includes(14)&&games.some(g=>g.rules[14])&&engine.knockerDuration(p)==null){
+    const active=k=>used.includes(k)&&!engine.mutedToy(k,ini.noFeedback);
+    if(active(14)&&games.some(g=>g.rules[14])&&engine.knockerDuration(p)==null){
      if(settings.knocker_duration==null)needed.add('knocker_duration');
      else p.mx=[...p.mx,{...engine.durations.Knocker,default:settings.knocker_duration}];
     }
     const errors=engine.validate(p);
     if(errors.length)throw Error(errors[0]);
-    if(!ini.noFeedback)for(const [k,keys] of [[15,['shaker_min','shaker_max']],[32,['fan_min','fan_max']],[19,['strobe_intensity']]]){
-     if(used.includes(k))for(const key of keys)if(cabinet?.variables?.[key]==null&&settings[key]==null)needed.add(key);
+    for(const [k,keys] of [[15,['shaker_min','shaker_max']],[32,['fan_min','fan_max']],[19,['strobe_intensity']]]){
+     if(active(k))for(const key of keys)if(cabinet?.variables?.[key]==null&&settings[key]==null)needed.add(key);
     }
     if(!cabinet){
      for(const [prefix,k] of [['C','alpha_rgb_channel'],['L','alpha_rgb_mx_channel'],['S','alpha_strobe_mx_channel']]){

@@ -58,6 +58,13 @@ await assert.rejects(knock.prepare([knockFile],{knocker_duration:999}),/MX setti
 const approved=await knock.prepare([knockFile],{knocker_duration:80});
 assert(Buffer.from(knock.apply(approved).get(file.name).bytes).toString().includes('demo,S5 I80'));
 const real=dofPatcher(db);
+const mutedLights={...labeled('"Shaker","Knocker","Strobe","Fan"'),name:muted.name};
+const limits=await real.prepare([mutedLights]);
+assert.deepEqual(limits.needed,['strobe_intensity']);
+assert.throws(()=>real.apply(limits),/limits/);
+const dimmed=await real.prepare([mutedLights],{strobe_intensity:17});
+const mutedRows=indexDofIni(real.apply(dimmed).get(muted.name).bytes).rows;
+assert.equal(mutedRows.get('kkong_le').value,'0,0,W67 100 I17,0');
 const incomplete=await real.prepare([labeled('"PF Back Flashers MX"')]);
 assert.throws(()=>real.apply(incomplete),/Missing variable/);
 console.log('PASS byte-preserving patch, ZIP, no-feedback, alias variables, combo validation, repeat apply and inverse edits');
