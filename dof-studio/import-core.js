@@ -63,6 +63,10 @@ function dofImporter(catalog) {
         requireOK(line.trim().startsWith('#'),'No labeled header. Port assignments cannot be inferred safely.');
         sections.labels=header(line.trim().slice(1));break;
       }
+      if(section==='[tablevariables]'&&line.includes(',')&&!line.trimStart().startsWith('#')){
+        const i=line.indexOf(',');
+        (sections[section]??=Object.create(null))[line.slice(0,i).trim()]=line.slice(i+1).trim();
+      }
       if(['[variables dof]','[version]','[colors dof]'].includes(section)&&line.includes('=')){
         const i=line.indexOf('=');
         (sections[section]??=Object.create(null))[line.slice(0,i).trim()]=line.slice(i+1).trim();
@@ -71,7 +75,7 @@ function dofImporter(catalog) {
     requireOK(sections.labels,'Missing [Config DOF] port header.');
     const id=Number(m[1]||1);
     return {id,name:devices[id]?.[0]||'Controller '+id,capacity:devices[id]?.[1]||null,labels:sections.labels,
-      noFeedback:!!m[2],version:sections['[version]']?.version||null,variables:sections['[variables dof]']||{},colors:sections['[colors dof]']||{}};
+      noFeedback:!!m[2],version:sections['[version]']?.version||null,variables:sections['[variables dof]']||{},tableVariables:sections['[tablevariables]'],colors:sections['[colors dof]']||{}};
   }
   function fromJson(obj){
     if(obj.type==='cabinet'&&Array.isArray(obj.devices))return obj;
@@ -174,7 +178,7 @@ function dofImporter(catalog) {
         addDevice({id,name:ini.name,capacity:ini.capacity,source:'ini',assignments});
       }
       const device=byId.get(id);
-      device.ini={version:ini.version,noFeedbackFile:!!pair.muted,labels:ini.labels,variables:ini.variables,colors:ini.colors};
+      device.ini={version:ini.version,noFeedbackFile:!!pair.muted,labels:ini.labels,variables:ini.variables,tableVariables:ini.tableVariables,colors:ini.colors};
     }
     if(versions.size>1)warn('Mixed revisions. Check that the files belong together.');
     requireOK(result.sources.length>0,'Choose files first.');

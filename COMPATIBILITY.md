@@ -8,7 +8,7 @@
 - **Compatibility** — Matching the files did not prove every setting matched. See T04 for a difference when restoring a template option.
 - **Continuity** — The [original version service](https://configtool.vpuniverse.com/api.php?query=version) returned 5613. Kiki contains 5606. Automatic downloads and public approvals are missing.
 
-**Update, January 1, 2027.** P10 now supports RGB and MX combinations in the editor and generator. Tests cover adjacent ports, overlap, no-feedback output, per-effect brightness and split channels. The December comparison and counts below describe the earlier version. Physical matrix output and original third-party combo exports still need cabinet verification.
+**Update, January 1, 2027.** P10 now supports RGB and MX combinations in the editor and generator. Tests cover adjacent ports, overlap, no-feedback output, per-effect brightness and split channels. The December comparison and counts below describe the earlier version. G11 now supports per-game variables on numbered and community games, including alias rows. The editor also saves custom cabinet variables and recovers consistent values from INIs. The reference hash check uses the original numbered snapshot. Physical matrix output and original third-party combo exports still need cabinet verification.
 
 ## Read one area
 
@@ -72,7 +72,7 @@ The checks have different scope and importance. Counts describe coverage and car
 | G08 | Restore defaults | Partial | Restore works at the selected toy level in code. There is no dedicated whole-table or revert-all action. | [Notes] |
 | G09 | Pick colors in the rule editor | Missing | Color names can be typed. No click-to-insert palette in this editor. | [Notes] |
 | G10 | Warn about expressions without a trigger | Missing | Saving Aqua_marine Blink as an RGB rule succeeded without a validation warning. The original documents a warning because later outputs can shift. | [Probe] |
-| G11 | Table-specific variables | Partial | The original variable section matched. Toy 65 can be overridden on numbered tables but is blocked on new community games. | [Engine] |
+| G11 | Table-specific variables | Partial | The original variable section matched. At capture time only numbered tables supported overrides. See the update above for current behavior. | [Engine] |
 | G12 | Create a private game with aliases | Verified | A new game, its alias, a rule and its XML mapping appeared in local output. Public approval is separate. | [DOM] |
 | G13 | Validate ROMs and aliases | Partial | Duplicate ROMs are rejected and br_l4 was accepted alongside br. Kiki restricts new names and alias counts. Full equivalence is unverified. | [Notes] |
 | G14 | Lock, unlock and delete private proposals | Missing | There is no proposal management screen or delete action for an added game. | [Notes] |

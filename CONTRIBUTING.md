@@ -14,6 +14,8 @@ For example, [John Wick LE](database/tables/john-wick-le.json) uses `jw_le` with
 
 Use factory driver (`S`), switch (`W`), lamp (`L`) and GI (`G`) numbers. Reserve `E` for events the table actually sends. Avoid driving one effect from both a coil and its scripted copy. Check the active script, including a same-name VBS override, and verify numbers against each edition's manual. Include the tested IDs and describe any untested effects in your contribution.
 
+Use the cabinet's named variables for standard effects. See [King Kong](database/tables/king-kong-le.json) for the five flasher positions (`@flshemulo@` through `@flshemuro@`), strobes (`@strblft@` and `@strbrgt@`) and target pulse (`@t@`). Keep coordinates for effects with intentional placement. [Table Variables](README.md#use-variables) are stored as rule `"65"`, for example `"65": "accent=Gold/pulse=80 I30"`. A rule can then read `S5 @accent@ F100`. Game exports include these definitions. Keep shared rules independent of private cabinet names. The generator writes a row for each game ID and alias in `[TableVariables]`. DOF resolves these before `[Variables DOF]`.
+
 1. Select **Games → New game**. Enter the title, primary ROM or game ID and any aliases. Use a unique lowercase filename with letters, digits and internal hyphens.
 2. Choose a toy and save a rule. For example, `L3 Blue` uses lamp 3 to control a blue light. Check the actual signal number for the table.
 3. Open **Contribute → Review JSON** for the game. Save the file under [database/tables](database/tables/). See [the example game](examples/orbit-lab.json). For changes to an existing named game, keep its filename.

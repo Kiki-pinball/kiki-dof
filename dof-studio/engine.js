@@ -1,6 +1,14 @@
 'use strict';
 function createEngine(db) {
   const {toys,devices,rules,order}=db;
+  const parseVariables=typeof module!=='undefined'?require('./records.js').parseVariables:parseDofVariables;
+  const defaults=parseVariables(db.variables.join('\n'));
+  function customVariables(text=''){
+    const custom=parseVariables(text);
+    for(const name of custom.keys())if(defaults.has(name))
+      throw Error('@'+name+'@ is a built-in variable. Use its cabinet setting or a table override.');
+    return custom;
+  }
   const names=new Map(Object.entries(toys).map(([k,t])=>[t[0].toLowerCase(),k]));
   const roms=new Map(),tables=new Map();
   for(const t of db.tables) {
@@ -13,6 +21,7 @@ function createEngine(db) {
   const cr='\r\n';
   function validate(p) {
     const errors=[],seen=new Set(),v=p.variables;
+    try{customVariables(p.customVariables)}catch(e){errors.push(e.message)}
     let count=0;
     for(const d of p.devices){
       const id=d.controller_id;
@@ -46,6 +55,9 @@ function createEngine(db) {
     for(const [id,entries] of Object.entries(p.overrides)){
       if(!tables.has(id))errors.push('Unknown table '+id);
       for(const [k,x] of Object.entries(entries)){
+        if(k==='65'&&x!==rules[id]?.[k]){
+          try{parseVariables(x,true)}catch(e){errors.push('Table '+(tables.get(id)?.rom||id)+' - '+e.message)}
+        }
         if(!toys[k]||typeof x!=='string'||/[\r\n,]/.test(x))errors.push('Review override '+id+' / '+k+'.');
       }
     }
@@ -77,6 +89,23 @@ function createEngine(db) {
   }
   const colors=db.palette.split(cr).map(l=>l.split('='));
   const colorLookup=new Map(colors.map(([k])=>[k.toLowerCase(),k]));
+  function cabinetVariables(p){
+    const v=p.variables;
+    const vars=new Map(defaults);
+    vars.set('t',v.targets_duration+' I'+v.targets_intensity);
+    vars.set('dt',v.drop_targets_duration+' I'+v.drop_targets_intensity);
+    const groups=new Map();
+    for(const m of db.mapping){
+      const code=p.mx.find(e=>e.variable_id==m.variable_id&&e.type_id==m.type_id)?.default??m.default;
+      const x=db.choices[m.choice].find(([i])=>i==code)[1];
+      const name=db.mxVariables[m.variable_id];
+      if(!vars.has(name))throw Error('Missing variable for '+m.group);
+      if(!groups.has(name))groups.set(name,[]);
+      groups.get(name).push(m.field==='Color'?(v.alpha_strobe_mx_channel==='FF'?'':'S')+x:m.field+x);
+    }
+    for(const [name,tokens] of groups)vars.set(name,tokens.join(' '));
+    return vars;
+  }
   function header(p){
     const v=p.variables,alpha={C:v.alpha_rgb_channel,L:v.alpha_rgb_mx_channel,S:v.alpha_strobe_mx_channel};
     let head='[version]'+cr+'version='+db.revision+cr+'mindofversion=0.8'+cr+cr+'[Colors DOF]'+cr;
@@ -91,20 +120,7 @@ function createEngine(db) {
       for(const r of [t.rom,...t.aliases])values[65]?tv.set(r,r+','+values[65]):tv.delete(r);
     }
     head+=cr+'[TableVariables]'+cr+[...tv.values()].join(cr)+cr+cr+'[Variables DOF]'+cr;
-    let vars=db.variables.slice();
-    vars[0]='t = '+v.targets_duration+' I'+v.targets_intensity;
-    vars[1]='dt = '+v.drop_targets_duration+' I'+v.drop_targets_intensity;
-    const groups=new Map();
-    for(const m of db.mapping){
-      const code=p.mx.find(e=>e.variable_id==m.variable_id&&e.type_id==m.type_id)?.default??m.default;
-      const x=db.choices[m.choice].find(([i])=>i==code)[1];
-      if(!groups.has(m.variable_id))groups.set(m.variable_id,[]);
-      groups.get(m.variable_id).push(m.field==='Color'?(alpha.S==='FF'?'':'S')+x:m.field+x);
-    }
-    for(const [id,tokens] of groups){
-      const i=id-12;
-      vars[i]=vars[i].split(' = ')[0]+' = '+tokens.join(' ');
-    }
+    const vars=[...customVariables(p.customVariables),...cabinetVariables(p)].map(([name,value])=>name+' = '+value);
     return head+vars.join(cr)+cr+cr+'[Config DOF]'+cr;
   }
   function expression(p,id,k,muted,changes){
@@ -190,7 +206,7 @@ function createEngine(db) {
     for(const [n,s] of Object.entries(db.assets))result.set(n,Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
     return result;
   }
-  return {width,label,file,validate,expression,effective,render,generate};
+  return {width,label,file,validate,customVariables,cabinetVariables,expression,effective,render,generate};
 }
 // Standard stored ZIP. Output is made in memory and never written to a DOF folder.
 function makeZip(files){

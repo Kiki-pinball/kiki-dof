@@ -54,6 +54,9 @@ function inspectTable(t,source){
   el('tableSource').textContent=JSON.stringify(data,null,2);
   const link=modal.querySelector('[data-a="exportTable"]');
   link.disabled=!unchanged&&/[\r\n,]/.test(raw);
+  if(k==='65'&&!unchanged){
+   try{parseDofVariables(raw,true)}catch(e){link.disabled=true;el('result').textContent=e.message}
+  }
   link.onclick=()=>jsonFile(String(id),data);
  }
  const selectToy=select.onchange;

@@ -696,6 +696,20 @@
     "Number8 = SHPNumber8",
     "Number9 = SHPNumber9"
   ],
+  "mxVariables": {
+    "14": "strblft",
+    "15": "strbrgt",
+    "16": "flshemulo",
+    "17": "flshemuli",
+    "18": "flshemuc",
+    "19": "flshemuri",
+    "20": "flshemuro",
+    "21": "flasherclo",
+    "22": "flashercli",
+    "23": "flashercc",
+    "24": "flashercri",
+    "25": "flashercro"
+  },
   "mapping": [
     {
       "group": "Strobe MX Left",

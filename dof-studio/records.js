@@ -1,3 +1,30 @@
+// libDOF uses one assignment per cabinet line. A table uses slash separators
+// and braces around values containing slashes (e.g. hits={S1/S2}).
+function parseDofVariables(text,table=false){
+ if(typeof text!=='string')throw Error('Expected variable definitions as text.');
+ const values=new Map();
+ if(!text.trim())return values;
+ const lines=table?[]:text.split(/\r?\n/).filter(line=>line.trim());
+ if(table){
+  if(/[\r\n,]/.test(text))throw Error('Use one line without commas for table variables.');
+  const assignment=/\s*(@?[\w.-]+@?)\s*=(\{[^{}]*\}\s*|[^{}\/]*)(\/|$)/y;
+  while(assignment.lastIndex<text.length){
+   const part=assignment.exec(text);
+   if(!part||part[3]&&assignment.lastIndex===text.length)throw Error('Use name=value/name=value. Wrap a value containing / in braces directly after =.');
+   lines.push(part[1]+'='+part[2].trim().replace(/^\{(.*)\}$/,'$1'));
+  }
+ }
+ for(const line of lines){
+  const i=line.indexOf('='),name=line.slice(0,i).trim().replace(/^@([^@]+)@$/,'$1'),value=line.slice(i+1).trim();
+  if(i<=0||!/^[\w.-]+$/.test(name)||!value||/[,\x00-\x1f{}]/.test(value))
+   throw Error('Use name=value with letters, numbers, dots, underscores or hyphens in the name and no commas in the value.');
+  if(values.has(name))throw Error('Duplicate variable @'+name+'@.');
+  values.set(name,value);
+ }
+ return values;
+}
+registry.parseVariables=parseDofVariables;
+
 // Shared by the offline browser editor and command-line review checks.
 function registry(db) {
  const stableId=slug=>Array.from(slug).reduce((v,c)=>(Math.imul(v,31)+c.charCodeAt(0))>>>0,7)+100000;
@@ -22,8 +49,9 @@ function registry(db) {
    }
    check(object(r.rules),'Expected a toy-to-rule mapping.');
    for(const [k,v] of Object.entries(r.rules)){
-    check(/^[1-9]\d*$/.test(k)&&db.toys[k]&&k!=='65','Unsupported toy ID '+k);
+    check(/^[1-9]\d*$/.test(k)&&db.toys[k],'Unsupported toy ID '+k);
     check(typeof v==='string'&&v.trim()&&v.length<=131072&&!/[,\x00-\x1f]/.test(v)&&!v.includes('{{')&&!/@allrgb@/i.test(v),'Use one nonempty rule per toy, without commas, templates or line breaks.');
+    if(k==='65')parseDofVariables(v,true);
     if(/^@rgb(split|simple)@/i.test(v))check(db.toys[k][1].startsWith('RGB')&&v.split('|').length===3,'Split RGB rules need three channels on an RGB toy.');
    }
   }else{
@@ -61,7 +89,12 @@ function registry(db) {
   validate(records);
   const next={...db,tables:db.tables.slice(),order:db.order.slice(),rules:{...db.rules},assets:{...db.assets}};
   const games=records.filter(r=>r.rules);
-  if(!games.length)return next;
+  // Table variables are matched by exact ROM. The original snapshot has primary rows only.
+  const variables=db.tableVars.split('\r\n').filter(Boolean);
+  for(const t of db.tables){
+   const value=db.normalized[t.id]?.[65]??db.rules[t.id][65];
+   if(value)for(const alias of t.aliases)variables.push(alias+','+value);
+  }
   const mapping='tablemappings.xml';
   const bytes=Uint8Array.from(atob(db.assets[mapping]),c=>c.charCodeAt(0));
   let xml=new TextDecoder().decode(bytes).split('</TableNameMappings>')[0];
@@ -71,9 +104,11 @@ function registry(db) {
    next.tables.push({id,display:r.name,rom:r.rom,aliases:r.aliases,community:true});
    next.order.push(r.rom,...r.aliases);
    next.rules[id]=r.rules;
+   if(r.rules[65])for(const rom of [r.rom,...r.aliases])variables.push(rom+','+r.rules[65]);
    const title=r.name.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
    xml+='<Mapping><TableName>'+title+'</TableName><RomName>'+r.rom+'</RomName></Mapping>\r\n';
   }
+  next.tableVars=variables.join('\r\n');
   const result=new TextEncoder().encode(xml+'</TableNameMappings>\r\n');
   let str='';
   for(let i=0;i<result.length;i+=8192)str+=String.fromCharCode(...result.subarray(i,i+8192));

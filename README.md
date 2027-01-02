@@ -51,6 +51,15 @@ Under **My connections**, choose **Add a connection** for a board already in the
 
 Use **Save files** to download your project. **Full editor** opens the complete workspace in dark mode by default. Choose **Light mode** or **Dark mode** in the header. This preference stays in your browser.
 
+## Use variables
+
+In **Full editor → Variables**, expand **Built-in variables** to see the names and current values sent to DOF. The eight SPIKE 2 definitions use the cabinet's target pulse, five back flasher positions and two back strobe settings. For a matrix, assign **PF Back Flashers MX** and **PF Back Strobe MX** individually or in a combination. **PF Back Effects MX** controls the separate game animations.
+
+- **Cabinet** — Choose **Edit variables**. Enter one definition per line, for example `cabFlash=Gold F100`. Save and use `S5 @cabFlash@` in a lighting rule. Edit the value to change every use in that cabinet. Delete the line to remove it.
+- **Game** — In **Games**, select the game and choose **Table Variables** in the toy list. Enter `cabFlash=Red F100/hit=80 I30` and save. DOF uses the red flash for that game and its aliases. Other games still use gold. Use `@hit@` in a target rule. **Restore** returns to the published definitions.
+
+Names are case-sensitive. Use `name=value` without commas. In a table definition, enclose values containing a slash in braces, as in `hits={S1/S2}`. A table can override built-ins. Cabinet custom names must be distinct from built-ins. Save a Studio project to keep all changes. Importing labeled INIs can recover custom names and matching table overrides for known games. Review conflicts between controllers before accepting.
+
 ## Combine outputs
 
 In **Full editor** open **Combinations**, choose **New combination** and select the effects. Assign its name in **Port assignments**. Mono combinations use one port. RGB and addressable MX effects can share a three-port span. Choose its first port. For example, combine PF Back Flashers MX with PF Back Effects MX on the back matrix. Matrix effects require compatible hardware.

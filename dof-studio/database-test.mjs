@@ -67,6 +67,51 @@ const relayBoard={controller_id:41,name:db.devices[41][0],outputs:db.devices[41]
 const relays=await engine.generate({...cabinet,devices:[relayBoard]});
 assert.match(new TextDecoder().decode(relays.get('directoutputconfig41.ini')), /\r\njw_le,0,0,0,0,0,0,S6,S5\r\n/);
 
+// Check the cabinet's MX layout in both output variants for all eight games and aliases.
+const spikeGames=['aerosmith-pro','dungeons-and-dragons-le','foo-fighters-pro','john-wick-le',
+  'jurassic-park-le','king-kong-le','munsters-pro','venom-pro'].map(slug=>db.records.find(r=>r.slug===slug));
+const mxProject={...lighting,customVariables:'cabHit=70 I32\nhue=Gold',combos:{1001:{name:'Matrix',toys:[76,82]}},
+  mx:db.mapping.filter(m=>m.group==='Flasher MX Center'&&m.field==='AW').map(m=>({...m,default:32}))};
+const positions=['flshemulo','flshemuli','flshemuc','flshemuri','flshemuro'];
+assert.equal(mxProject.mx.length,1);
+for(const [name,bytes] of await engine.generate(mxProject)){
+  if(!name.endsWith('.ini'))continue;
+  const text=new TextDecoder().decode(bytes);
+  assert.match(text,/flshemuc = .* AW32 /);
+  assert.match(text,/cabHit = 70 I32\r\nhue = Gold\r\n/);
+  const output=new Map(text.split('[Config DOF]\r\n')[1].split('\r\n').map(line=>line.split(',',2)));
+  for(const g of spikeGames){
+    const row=output.get(g.rom);
+    assert.deepEqual([...row.matchAll(/@(\w+)@/g)].map(m=>m[1]),['strblft','strbrgt',...positions]);
+    assert(!row.includes('AW20'));
+    assert(row.startsWith(g.rules[19].split(' ')[0]+' @strblft@'));
+    for(const alias of g.aliases)assert.equal(output.get(alias),row);
+  }
+}
+const checks=registry(db);
+const game={...spikeGames[5],rules:{...spikeGames[5].rules,65:'hue=Green/hits={S1/S2}',25:'S5 @hue@ @cabHit@'}};
+const gameId=checks.stableId(game.slug);
+const local=createEngine(checks.materialize([game]));
+const project={...mxProject,combos:{},devices:[{...device,assignments:{1:25}}]};
+const tableRows=overrides=>local.render({...project,overrides},project.devices[0]).split('[TableVariables]\r\n')[1].split('\r\n\r\n')[0].split('\r\n');
+const original=tableRows({}),changed=tableRows({[gameId]:{65:'hue=Orange'}}),cleared=tableRows({[gameId]:{65:''}});
+for(const rom of [game.rom,...game.aliases]){
+  assert(original.includes(rom+',hue=Green/hits={S1/S2}'));
+  assert(changed.includes(rom+',hue=Orange'));
+  assert(!cleared.some(line=>line.startsWith(rom+',')));
+}
+assert.equal(original.find(s=>s.startsWith('got,')),original.find(s=>s.startsWith('goonies,')).replace('goonies,','got,'));
+assert.match(local.render(project,project.devices[0]),/kkong_le,S5 @hue@ @cabHit@/);
+assert.equal(registry.parseVariables('trigger=(W43=0)/hits={S1/S2}',true).get('hits'),'S1/S2');
+for(const invalid of ['missing','a=1/a=2','a=','a={S1/S2','a=A,B','a=1\nb=2','a=1/']){
+  assert.throws(()=>checks.verify({...game,rules:{65:invalid}}));
+  assert(local.validate({...project,overrides:{[gameId]:{65:invalid}}}).length);
+}
+for(const invalid of ['t=5','flshemuc=Green','x=1\nx=2','x=1,2','x=1\n[Config DOF]']){
+  assert(local.validate({...project,customVariables:invalid}).length);
+}
+console.log('PASS named cabinet settings, shared MX positions, custom variables and table overrides across aliases');
+
 // A board's number determines its file even if the user starts with board 2.
 const pair = [1,2].map(id => ({
   controller_id:id, name:db.devices[id][0], outputs:db.devices[id][1],

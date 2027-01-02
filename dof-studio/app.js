@@ -209,18 +209,34 @@ function editTable(id,initial){
  focusTable=id;
  const t=tables.find(t=>t.id==id),source=db.rules[id];
  const order=Object.keys(toys).sort((a,b)=>toyName(a).localeCompare(toyName(b)));
- dialog(t.display,`<div class="stack"><small>${esc([t.rom,...t.aliases].join(' · '))}</small><label class="label">Toy<select id="rule">${order.map(k=>option(k,toyName(k)+(Object.hasOwn(p.overrides[id]||{},k)?' • edited':source[k]?'':' • empty'),initial||1)).join('')}</select></label><small>Database rule</small><pre id="base"></pre><label class="label">Local rule<textarea id="expression" rows="5" spellcheck="false"></textarea></label><small>An empty rule turns this toy off. Restore uses the database rule.</small><div id="trace"></div></div>`+end('applyRule','Save rule',btn('resetRule','Restore','','flat')));
- el('rule').onchange=()=>{const k=el('rule').value;el('base').textContent=source[k]||'No public rule';el('expression').value=p.overrides[id]?.[k]??source[k]??''};
+ dialog(t.display,`<div class="stack"><small>${esc([t.rom,...t.aliases].join(' · '))}</small><label class="label">Toy<select id="rule">${order.map(k=>option(k,toyName(k)+(Object.hasOwn(p.overrides[id]||{},k)?' • edited':source[k]?'':' • empty'),initial||1)).join('')}</select></label><small>Database rule</small><pre id="base"></pre><label class="label">Local rule<textarea id="expression" rows="5" spellcheck="false"></textarea></label><small id="ruleHelp"></small><details><summary>Variable names</summary><pre id="ruleVariables"></pre></details><div id="trace"></div></div>`+end('applyRule','Save rule',btn('resetRule','Restore','','flat')));
+ const tableVars=p.overrides[id]?.[65]??source[65];
+ el('ruleVariables').textContent=(tableVars?'Table\n'+tableVars+'\n\n':'')+
+  (p.customVariables?'Custom\n'+p.customVariables+'\n\n':'')+variableList();
+ el('rule').onchange=()=>{
+  const k=el('rule').value;
+  el('base').textContent=source[k]||'No public rule';
+  el('expression').value=p.overrides[id]?.[k]??source[k]??'';
+  el('ruleHelp').textContent=k==='65'?
+   'Enter definitions for this game and its aliases, such as hit=80 I30/hue=Gold. Use @hit@ or @hue@ in a rule. Wrap values containing / in braces.':
+   'Use @name@ to reference a variable. An empty rule turns this toy off. Restore uses the database rule.';
+ };
  inspectTable(t,source);
  el('rule').onchange();
 }
 const select=(title,id,options,value,attrs='')=>`<label class="label">${esc(title)}<select id="${id}" ${attrs}>${options.map(([v,t])=>option(v,t,value)).join('')}</select></label>`;
+function variableList(){
+ return [...engine.cabinetVariables(p)].map(([name,value])=>'@'+name+'@ = '+value).join('\n');
+}
 function settings(){
  const v=p.variables;
  const setting=(title,k,i)=>select(title,k,db.choices[i],v[k],`data-control="${k}"`);
  const mx=(title,m)=>select(title,'v'+m.variable_id+'-'+m.type_id,db.choices[m.choice],p.mx.find(x=>x.variable_id==m.variable_id&&x.type_id==m.type_id)?.default??m.default,`data-mx="${m.variable_id},${m.type_id},${m.default}"`);
  const group=(title,fields)=>`<section class="panel pad stack"><h2>${title}</h2><div class="grid">${fields.join('')}</div></section>`;
  main.innerHTML=section('Variables','Changes apply to this cabinet. Match the limits of your installed hardware.')+
+ '<section class="panel pad stack"><div class="between"><h2>Custom variables</h2>'+btn('editVariables','Edit variables','edit')+'</div>'+
+ (p.customVariables?'<pre>'+esc(p.customVariables)+'</pre>':'<p>Define a value once and use @name@ in game rules.</p>')+
+ '<details><summary>Built-in variables</summary><pre id="builtIns">'+esc(variableList())+'</pre></details></section>'+
  group('Output options',[check('no_feedback','Generate no-feedback files',v.no_feedback),check('front_no_blink','Remove fade from front buttons',v.front_no_blink),check('pwm','PWM flashers',v.pwm)])+
  group('Motors',[setting('Shaker minimum','shaker_min',0),setting('Shaker maximum','shaker_max',0),setting('Fan minimum','fan_min',0),setting('Fan maximum','fan_max',0)])+
  group('Contactors',[setting('Target duration (ms)','targets_duration',3),setting('Target intensity','targets_intensity',4),setting('Drop duration (ms)','drop_targets_duration',3),setting('Drop intensity','drop_targets_intensity',4)])+
@@ -311,6 +327,41 @@ function review(x,notes=[],originals=new Map()){
   comparison+issues.map(warn).join('')+
   replacementNotice()+end('accept',acceptLabel,backupButton()));
 }
+function importVariables(x,boards){
+ const inputs=boards.map(d=>d.ini).filter(Boolean);
+ if(!inputs.length)return;
+ const builtIns=engine.cabinetVariables(x),custom=[];
+ const names=new Set(inputs.flatMap(ini=>Object.keys(ini.variables||{})));
+ for(const name of names){
+  if(builtIns.has(name))continue;
+  const value=inputs[0].variables?.[name];
+  if(!inputs.every(ini=>Object.hasOwn(ini.variables||{},name)&&ini.variables[name]===value)){
+   x.warnings.push('Conflicting controller values for '+name+'. Check the original INIs.');continue;
+  }
+  try{
+   if(typeof value!=='string'||/[\r\n]/.test(name+value))throw Error();
+   const [[key,v]]=engine.customVariables(name+'='+value);
+   custom.push(key+'='+v);
+  }catch{ x.warnings.push('Check the original INI for variable '+name+'.') }
+ }
+ if(custom.length)x.customVariables=custom.join('\n');
+ // A saved project has one override per game, shared by all boards and aliases.
+ const rows=inputs.map(i=>i.tableVariables).filter(Boolean);
+ if(!rows.length)return;
+ const catalog=checks.materialize(records(x));
+ for(const t of catalog.tables){
+  const names=[t.rom,...t.aliases];
+  const values=new Set(rows.flatMap(r=>names.filter(n=>Object.hasOwn(r,n)).map(n=>r[n])));
+  if(!values.size)continue;
+  const [value]=values;
+  if(values.size!==1||rows.some(r=>!names.some(n=>Object.hasOwn(r,n)))){
+   x.warnings.push('Conflicting table variables for '+t.rom+'. Check the original INIs.');continue;
+  }
+  if(value===(catalog.normalized[t.id]?.[65]??catalog.rules[t.id][65]))continue;
+  try{parseDofVariables(value,true);(x.overrides[t.id]??={})[65]=value}
+  catch{ x.warnings.push('Check the original table variables for '+t.rom+'.') }
+ }
+}
 async function importFiles(files,current){
  if(!files.length)return;
  if(files.length>256||files.reduce((a,f)=>a+f.size,0)>96*1024**2)throw Error('Select at most 256 files totaling 96 MiB.');
@@ -339,6 +390,7 @@ async function importFiles(files,current){
   Object.assign(x.variables,c.variables);x.mx=c.mx||[];x.combos={...c.combos};
  }
  x.warnings.push(...result.warnings);
+ importVariables(x,result.devices);
  for(const d of result.devices){
   const capacity=d.capacity||Math.max(...d.assignments.map(a=>a.port),1);
   if(!Number.isInteger(capacity)||capacity>512||capacity<1)throw Error('Unsupported controller size.');
@@ -408,8 +460,8 @@ async function action(a,v){
   const k=value('rule'),id=focusTable,expr=value('expression');
   const inherited=expr===(db.rules[id][k]||'').trim();
   if(a==='applyRule'&&!inherited&&/[\r\n,]/.test(expr))throw Error('Use a single expression without commas or line breaks.');
+  if(k==='65'&&a==='applyRule'&&!inherited)parseDofVariables(expr,true);
   const map=p.overrides[id]??={};
-  if(tables.find(t=>t.id==id)?.community&&k==='65'&&a!=='resetRule')throw Error('Community records do not support table variables yet.');
   if(a==='resetRule'||inherited)delete map[k];else map[k]=expr;
   if(!Object.keys(map).length)delete p.overrides[id];
   modal.close();persist();if(page==='tables')tableRows();say('Table rule updated');break;
@@ -429,6 +481,16 @@ async function action(a,v){
  case 'deleteCombo':
   if(p.devices.some(x=>Object.values(x.assignments).some(k=>k==n)))throw Error('Clear this combination from its ports first.');
   delete p.combos[v];commit();break;
+ case 'editVariables':
+  dialog('Custom variables','<div class="stack"><label class="label">One name=value per line<textarea id="customVariables" rows="8" spellcheck="false" placeholder="hit=80 I30&#10;hue=Gold">'+esc(p.customVariables||'')+'</textarea></label>'+
+   '<p>Use @hit@ in a rule such as W42 @hit@. Table Variables take priority for that game. Remove a line to delete it.</p></div>'+end('saveVariables','Save variables'));
+  break;
+ case 'saveVariables':{
+  const text=value('customVariables');
+  engine.customVariables(text);
+  if(text)p.customVariables=text;else delete p.customVariables;
+  commit();break;
+ }
  case 'template':editTemplate(v);break;
  case 'applyTemplate':{
   const i=modal.dataset.template;
@@ -471,6 +533,7 @@ document.addEventListener('change',e=>{
   if(+b.value!==def)p.mx.push({variable_id,type_id,default:+b.value});
  }else if(['no_feedback','front_no_blink','pwm'].includes(b.id))p.variables[b.id]=b.checked;
  else return;
+ el('builtIns').textContent=variableList();
  persist();el('saved').textContent=saveStatus();
 });
 /*HOSTED_IC*/
