@@ -10,6 +10,14 @@ Review the wiring and select games. Existing differences are kept unless you exp
 
 For the reviewed Kiki conversions, Aerosmith Pro and The Munsters Pro require their corrected, same-name VBS files from the table maintainers. Verify availability before installing. King Kong refers to the December 22 Full C VPMU conversion. A config patch never includes table scripts or VPX files.
 
+## Optional Windows Gadget workflow
+
+In Full Gadget, open **Troubleshooting → DOF configurations**. Check the displayed path against the VPX installation you use. Choose the folder containing the active controller INIs if needed. Select **Cabinet JSON** for named combinations. Confirm any missing hardware limits, review the selected games and use **Apply and save choices** with VPX closed.
+
+**Keep my DOF configurations updated** starts off. To enable it, check the box and apply. Gadget checks the approved folder at launch and after file changes settle. It waits while VPX runs. A refresh that removes all the rows Gadget added to a controller can be reapplied automatically when there were at least two. An individual deletion, changed wiring, missing file, new ID or edited rule requires review. Gadget uses the game definitions included with its build. Close Gadget whenever you want. The patched INIs work independently.
+
+Uncheck the box to stop automatic updates immediately. To revert the last change, choose **Undo last patch**. Undo also turns off automatic updates. If a patched file has changed since then, Gadget leaves it alone and asks you to review it. A later update replaces the previous undo history.
+
 ## Shared SPIKE 2 definitions
 
 These games use the signal numbers in the machine manual. Any emulator that sends the same signals can use the primary ID. DOF Studio generates the same rules for each supported Kiki firmware alias. These are community IDs, with no claim of official PinMAME registration.

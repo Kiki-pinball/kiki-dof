@@ -36,6 +36,12 @@ npm test --prefix dof-studio
 
 Open the rebuilt editor and compare the generated output for the primary ROM and aliases. Include the changed signal, expected behavior and test method in the pull request.
 
+## Verify a community patch
+
+Both patchers discover named game files. Check the game in **Patch existing configs** with a labeled INI. Review the proposed primary ID and each alias, check table variables and repeat with the patched INI. The second run should produce no changes. Fixtures must be synthetic. Keep cabinet exports and table files private.
+
+With the sibling `kiki-gadget` checkout, run `node ../kiki-gadget/src/app/DofWindowTest.mjs` after the Studio tests. Full Windows Gadget builds bundle the same source and named records at configure time. Supply `KIKI_DOF_DIR` to CMake when the DOF checkout is outside the workspace. Without a checkout, the optional menu is omitted. No separate service or catalog download is required.
+
 ## How the data is used
 
 The original numbered records use the Config Tool IDs. [order.json](database/order.json) determines the original INI order. New game files use `dof-game-1` and are appended in filename order. [records.js](dof-studio/records.js) validates game and wiring records and creates stable IDs for named games.

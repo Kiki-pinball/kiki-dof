@@ -22,19 +22,19 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ### 1. Agree on what may change
 
-- [ ] Use the original file bytes as the starting point. Preserve filenames, encoding, BOM, line endings, comments, order, controller numbers, empty ports, combinations, colors, global variables, unrelated game rows and unknown sections. Keep normal and no-feedback files distinct.
-- [ ] Only add or explicitly update selected game IDs in `[Config DOF]` and their required rows in `[TableVariables]`. Match complete IDs case-insensitively. Group primary names and aliases for review. Never claim a game by prefix or change every `kiki_` row.
-- [ ] Keep existing differing rows by default. Show exact changes by game, ID and controller. Treat game rules and related table variables as one decision. Warn about differing versions across boards. Never silently migrate or remove an alias.
-- [ ] Define supported inputs using small synthetic fixtures. Keep real cabinet exports, ROMs, table scripts and account data out of the repository.
+- [x] Use the original file bytes as the starting point. Preserve filenames, encoding, BOM, line endings, comments, order, controller numbers, empty ports, combinations, colors, global variables, unrelated game rows and unknown sections. Keep normal and no-feedback files distinct.
+- [x] Only add or explicitly update selected game IDs in `[Config DOF]` and their required rows in `[TableVariables]`. Match complete IDs case-insensitively. Group primary names and aliases for review. Never claim a game by prefix or change every `kiki_` row.
+- [x] Keep existing differing rows by default. Show exact changes by game, ID and controller. Treat game rules and related table variables as one decision. Warn about differing versions across boards. Never silently migrate or remove an alias.
+- [x] Define supported inputs using small synthetic fixtures. Keep real cabinet exports, ROMs, table scripts and account data out of the repository.
 
 **First deliverable** — A headless preview for one labeled INI with hand edits, newer upstream games and a conflicting alias. Assert the exact proposed additions, unchanged rows and conflicts before implementing writes.
 
 ### 2. Implement one reusable patch operation
 
-- [ ] Extract selected-game rendering from the existing engine. Reuse toy widths, dimming, target variables, RGB/MX combinations and no-feedback behavior. Keep parsing, preview and application independent of browser UI and filesystem access.
-- [ ] Resolve the physical port map from the header and, when supplied, matching cabinet JSON. Confirm controller identity, occupied spans and combination membership. Preserve cabinet limits. If a necessary value is unknown, ask for the missing mapping or settings. Never silently use an example cabinet or guess an output.
-- [ ] Check that every required color, variable and shape can resolve in the supplied configuration. Report unsupported inputs, duplicate IDs and ambiguous layouts before download. Keep valid files unchanged if another file blocks a complete patch.
-- [ ] Produce a preview of changes and apply that exact preview to the same input. Insert rows inside the correct section. Use the original bytes for everything outside the approved edits. Omit unchanged files and return **Already up to date** when appropriate.
+- [x] Extract selected-game rendering from the existing engine. Reuse toy widths, dimming, target variables, RGB/MX combinations and no-feedback behavior. Keep parsing, preview and application independent of browser UI and filesystem access.
+- [x] Resolve the physical port map from the header and, when supplied, matching cabinet JSON. Confirm controller identity, occupied spans and combination membership. Preserve cabinet limits. If a necessary value is unknown, ask for the missing mapping or settings. Never silently use an example cabinet or guess an output.
+- [x] Check that every required color, variable and shape can resolve in the supplied configuration. Report unsupported inputs, duplicate IDs and ambiguous layouts before download. Keep valid files unchanged if another file blocks a complete patch.
+- [x] Produce a preview of changes and apply that exact preview to the same input. Insert rows inside the correct section. Use the original bytes for everything outside the approved edits. Omit unchanged files and return **Already up to date** when appropriate.
 
 | Input state | Default action |
 | --- | --- |
@@ -48,19 +48,21 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ### 3. Make patching the main path
 
-- [ ] Add **Patch existing configs** to the [start screen](dof-studio/guide.inc). Reuse the file picker and drop area. Keep processing local, including for signed-in users.
-- [ ] Show detected files, a game selection list, conflicts and totals. Allow users to keep their version or accept the proposed game changes. Show exact affected IDs and ports on demand.
-- [ ] Download changed INIs only, with their original names. Explain where to extract them, how to revert and when to reapply. Keep full configuration generation a distinct action.
-- [ ] Document the two script exceptions, Aerosmith Pro and The Munsters Pro. Verify a distribution path for the corrected scripts before advertising those versions as ready. Identify the tested King Kong conversion explicitly. No table file belongs in a cabinet patch.
+- [x] Add **Patch existing configs** to the [start screen](dof-studio/guide.inc). Reuse the file picker and drop area. Keep processing local, including for signed-in users.
+- [x] Show detected files, a game selection list, conflicts and totals. Allow users to keep their version or accept the proposed game changes. Show exact affected IDs and ports on demand.
+- [x] Download changed INIs only, with their original names. Explain where to extract them, how to revert and when to reapply. Keep full configuration generation a distinct action.
+- [x] Document the two script exceptions, Aerosmith Pro and The Munsters Pro. Identify the reviewed King Kong conversion explicitly. No table file belongs in a cabinet patch.
+- [ ] Verify a distribution path for the corrected scripts before advertising those versions as ready.
 
 **Exit test** — A new visitor can patch a supported ZIP without signing in or opening the editor. A returning visitor can cancel or finish without altering their saved project. The offline page works with the same inputs.
 
 ### 4. Prove compatibility and release
 
-- [ ] Extend the existing DOM, importer and generator tests. Cover plain INIs and ZIPs, multiple boards, sparse ports, named combinations, mixed RGB/MX, muted files, non-ASCII comments, line endings, missing dependencies, conflicts, cancellation, reapplication and rollback. Verify the full editor still passes its original reference checks.
-- [ ] Replay the four-controller export privately. Confirm the two differing aliases are kept by default and can be updated explicitly. Check pre-existing Deadpool and Pokémon rows byte for byte. Repeat with an independently wired cabinet and a matrix using flashers, strobe and effects together.
+- [x] Extend the existing DOM, importer and generator tests. Cover plain INIs and ZIPs, multiple boards, sparse ports, named combinations, mixed RGB/MX, muted files, non-ASCII comments, line endings, missing dependencies, conflicts, cancellation, reapplication and rollback. Verify the full editor still passes its original reference checks.
+- [x] Replay the four-controller export privately. Confirm the two differing aliases are kept by default and can be updated explicitly. Check pre-existing Deadpool and Pokémon rows byte for byte. Repeat with an independently wired cabinet and a matrix using flashers, strobe and effects together.
 - [ ] Test all eight editions in VPX. Record the active script, firmware, ID selected by DOF, applicable outputs and result. On physical hardware verify left/right orientation, target timing, shaker limits, flasher placement, MX layers, no-feedback mode and outputs returning to idle on exit. Distinguish tested hardware from untested combinations.
-- [ ] Run the existing Studio suite, LedWiz reference comparison and connected account tests. After release authorization, publish only the reviewed hosted candidate using the [deployment procedure](ROLLOUT.md). Confirm the public download against a synthetic fixture and verify existing sign-in and editor access. Retain the prior site version for rollback.
+- [x] Run the existing Studio suite, LedWiz reference comparison and connected account tests.
+- [ ] After release authorization, publish only the reviewed hosted candidate using the [deployment procedure](ROLLOUT.md). Confirm the public download against a synthetic fixture and verify existing sign-in and editor access. Retain the prior site version for rollback.
 
 **Release gate** — Publish the supported input list and tested games. The browser workflow is independently useful even if Gadget work stops here.
 
@@ -68,20 +70,44 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ### 5. Ship manual preview and apply first
 
-- [ ] Prove the shared patch operation can run locally in Gadget using its existing runtime facilities. Start with the existing Windows WebView2 integration and a bundled local script. Keep file access in native code. Compare output bytes against the browser fixtures before committing to that integration. Keep unsupported platforms on the browser path.
-- [ ] Find the active VPX DOF configuration directory, accounting for multiple installations and custom paths. Offer a folder picker when ambiguous. Show the resolved path and reuse the same game and conflict decisions as the browser.
-- [ ] Add **Check DOF updates**, **Apply** and **Undo last patch**. Recheck inputs immediately before writing. Defer while VPX is playing, files are still being extracted or a controller file is locked. Stage changes and recover interrupted multi-file writes. Keep only the prior changed rows and file identity needed for undo. Never undo over subsequent user edits.
-- [ ] Test Public and Members Gadget with the paired Gadget test command. Verify wrong-folder selection, read-only files, interrupted writes, undo, offline operation and identical web/Gadget output. Verify normal play with Gadget closed.
+- [x] Prove the shared patch operation can run locally in Gadget using its existing runtime facilities. Start with the existing Windows WebView2 integration and a bundled local script. Keep file access in native code. Compare output bytes against the browser fixtures before committing to that integration. Keep unsupported platforms on the browser path.
+- [x] Find the active VPX DOF configuration directory, accounting for multiple installations and custom paths. Offer a folder picker when ambiguous. Show the resolved path and reuse the same game and conflict decisions as the browser.
+- [x] Add **Check DOF updates**, **Apply** and **Undo last patch**. Recheck inputs immediately before writing. Defer while VPX is playing, files are still being extracted or a controller file is locked. Stage changes and recover interrupted multi-file writes. Keep only the prior changed rows and file identity needed for undo. Never undo over subsequent user edits.
+- [x] Test Public and Members Gadget with the paired Gadget test command. Verify wrong-folder selection, read-only files, interrupted writes, undo, offline operation and identical web/Gadget output.
+- [ ] Verify normal play with Gadget closed.
 
 **Exit test** — A manual patch and undo restore the original INIs byte for byte. Later player edits survive an attempted undo. A failed apply leaves no partially updated cabinet.
 
 ### 6. Enable opt-in refresh
 
-- [ ] Offer **Keep my DOF configurations updated**, off by default. Remember the approved folder, selected games and last applied values per controller. Check at launch and after a completed configuration refresh. Avoid continuous rescans and repeated notifications.
-- [ ] Reapply missing selected rows after a recognized upstream refresh. Treat an individual deletion as a possible user edit. Update unchanged managed rows only. Pause on local edits, changed wiring, missing files or ambiguous settings and show the same review used for manual apply. Disabling automation stops further writes.
-- [ ] Preview, apply and undo remain available with automation disabled. Ship a known-good catalog with Gadget. Use the existing release process for catalog updates initially. If independent updates are needed, distribute only reviewed, versioned definition data and retain the last working catalog on validation or network failure.
+- [x] Offer **Keep my DOF configurations updated**, off by default. Remember the approved folder, selected games and last applied values per controller. Check at launch and after a completed configuration refresh. Avoid continuous rescans and repeated notifications.
+- [x] Reapply missing selected rows after a recognized upstream refresh. Treat an individual deletion as a possible user edit. Update unchanged managed rows only. Pause on local edits, changed wiring, missing files or ambiguous settings and show the same review used for manual apply. Disabling automation stops further writes.
+- [x] Preview, apply and undo remain available with automation disabled. Ship a known-good catalog with Gadget. Use the existing release process for catalog updates initially. If independent updates are needed, distribute only reviewed, versioned definition data and retain the last working catalog on validation or network failure.
 
 **Release gate** — Replace the INIs with a fresh upstream export, confirm one clean reapplication, edit a managed row by hand and verify that it survives the next refresh. Test disabling the feature, restarting Gadget and recovering from a failed update. Release only after approval.
+
+## Local verification record
+
+The offline site and the embedded Gadget document use the same patch code. Studio, the LedWiz reference comparison and the in-memory IC contract passed. The Gadget document test exercised review, opt-in, a catalog update, repeat application, changes to managed rows, a missing controller and disabling updates. It sends messages to a simulated native host.
+
+The paired Windows suite passed 43 Public and 25 Members tests. The native file test covered locked and read-only files, a wrong folder, persisted opt-in, stale edits, rollback, interruption recovery and exact undo. Both builds contained byte-identical patch documents. Testing a live VPX refresh, watching a real cabinet directory and observing actual output devices remain release checks.
+
+Private replay on four controllers added 19 IDs per file and kept the two differing Dungeons & Dragons and Jurassic Park aliases. Explicit replacement also passed. Deadpool and Pokémon rows were byte-identical in both runs, inverse edits restored every input, and a second pass produced no changes. A separate 25-assignment controller passed twice. A third export stopped at an unknown named combination and requested a layout. These were in-memory checks with test limits. A synthetic matrix combined MX flashers, strobe and effects.
+
+The script reader found the following IDs in the local table set. These are expected IDs from the script, pending live confirmation in VPX. No physical device result is implied.
+
+| Edition | Script | Expected DOF ID |
+| --- | --- | --- |
+| Aerosmith Pro | Corrected VBS | `kiki_aerosmith_pro-1.16.0` |
+| Dungeons & Dragons LE | Embedded | `kiki_dungeons_and_dragons_le-1.11.0` |
+| Foo Fighters Pro | Embedded | `kiki_foo_fighters_pro-1.06.0` |
+| John Wick LE | Embedded | `kiki_john_wick_le-1.02.0` |
+| Jurassic Park LE | Embedded | `kiki_jurassic_park_le-1.16.0` |
+| King Kong LE | Embedded, December 22 Full C VPMU | `kiki_king_kong_le-1.03.0` |
+| The Munsters Pro | Corrected VBS | `kiki_munsters_pro-1.28.0` |
+| Venom Pro | Embedded | `kiki_venom_pro-1.07.0` |
+
+Public distribution of the two corrected VBS files still needs confirmation from the maintainers. Publication and post-deployment checks are separate release steps.
 
 ## Verification commands
 
