@@ -1,5 +1,22 @@
 // Shared by the local Gadget document and the browser. All filenames and
 // original row contents are text, never HTML.
+function patchPortName({first,last,label}){
+ if(first===last)return 'Port '+first+' · '+label;
+ return 'Ports '+first+'–'+last+' · '+label;
+}
+function patchWiring(root,plan,preferences){
+ const list=document.createElement('details');
+ const heading=document.createElement('summary');
+ heading.textContent=preferences.wiringLabel||plan.boards.length+' controller files · View wiring';
+ list.append(heading);
+ for(const board of plan.boards){
+  const name=document.createElement('b'),ports=document.createElement('p');
+  name.textContent=board.name;
+  ports.textContent=board.wiring.map(patchPortName).join('\n');
+  list.append(name,ports);
+ }
+ (preferences.wiringRoot||root).append(list);
+}
 function patchReview(root,patcher,plan,commit,preferences={}){
  const element=(parent,tag,text,cls)=>{
   const el=document.createElement(tag);
@@ -21,12 +38,7 @@ function patchReview(root,patcher,plan,commit,preferences={}){
   box.onchange=()=>{if(box.checked)set.add(id);else set.delete(id);update()};
   return box;
  }
- const portName=({first,last,label})=>(first===last?'Port '+first:'Ports '+first+'–'+last)+' · '+label;
- const list=details(root,plan.boards.length+' controller files · View wiring');
- for(const b of plan.boards){
-  element(list,'b',b.name);
-  element(list,'p',b.wiring.map(portName).join('\n'));
- }
+ patchWiring(root,plan,preferences);
  if(plan.mixed)element(root,'p','Different config revisions detected. Check that these files belong together.','patch-warning');
  for(const game of patcher.games){
   const group=element(root,'div',undefined,'patch-game');
@@ -34,7 +46,9 @@ function patchReview(root,patcher,plan,commit,preferences={}){
   const rows=plan.boards.flatMap(b=>b.rows.filter(r=>r.slug===game.slug).map(r=>({...r,board:b})));
   const conflicts=rows.filter(r=>r.state==='conflict');
   const count=rows.filter(r=>r.state==='add'||r.state==='update').length;
-  const summary=details(group,count+' changes'+(conflicts.length?' · '+conflicts.length+' kept by default':'')+' · View details');
+  let title=count+' changes'+(conflicts.length?' · '+conflicts.length+' kept by default':'')+' · View details';
+  if(preferences.reviewTitle)title=preferences.reviewTitle(count,conflicts.length);
+  const summary=details(group,title);
   for(const row of conflicts){
    const box=toggle(summary,replace,row.key,(row.old||row.vars?'Replace differing rows for ':'Restore missing rows for ')+row.rom+' in '+row.board.name);
    checks.push([game.slug,box]);
@@ -44,7 +58,7 @@ function patchReview(root,patcher,plan,commit,preferences={}){
    if(current!==row.board){
     current=row.board;
     const ports=details(summary,current.name+' · Proposed rules by port');
-    element(ports,'pre',current.wiring.map((output,i)=>portName(output)+'  →  '+row.outputs[i]).join('\n'));
+    element(ports,'pre',current.wiring.map((output,i)=>patchPortName(output)+'  →  '+row.outputs[i]).join('\n'));
    }
    const old=[row.old?.line,row.vars?.line].filter(Boolean).join('\n');
    const next=[row.line,row.table].filter(Boolean).join('\n');
@@ -64,8 +78,10 @@ function patchReview(root,patcher,plan,commit,preferences={}){
   const kept=rows.filter(r=>r.state==='conflict'&&!replace.has(r.key)).length;
   error.textContent=issues.join('\n');
   const edits=changes.filter(r=>r.old||r.vars).length;
-  status.textContent=!rows.length?'Select a game.':!changes.length&&!kept?'Already up to date':
-   (changes.length-edits)+' additions · '+edits+' replacements · '+kept+' conflicts kept';
+  if(!rows.length)status.textContent='Select a game.';
+  else if(!changes.length&&!kept)status.textContent='Already up to date';
+  else if(preferences.summary)status.textContent=preferences.summary(changes.length-edits,edits,kept);
+  else status.textContent=(changes.length-edits)+' additions · '+edits+' replacements · '+kept+' conflicts kept';
   action.disabled=!!issues.length||!rows.length||(!changes.length&&!preferences.allowUnchanged);
  }
  action.onclick=async()=>{
@@ -76,10 +92,11 @@ function patchReview(root,patcher,plan,commit,preferences={}){
  };
  update();
 }
-function patchLimits(root,plan,defaults,submit){
+function patchLimits(root,plan,defaults,submit,preferences={}){
  root.replaceChildren();
+ if(preferences.wiringRoot)patchWiring(root,plan,preferences);
  const p=document.createElement('p');
- p.textContent='These limits are missing from the INIs. Confirm them for your cabinet or go back and include your cabinet JSON.';
+ p.textContent=preferences.help||'These limits are missing from the INIs. Confirm them for your cabinet or go back and include your cabinet JSON.';
  root.append(p);
  const form=document.createElement('form');
  for(const key of plan.needed){
@@ -95,7 +112,7 @@ function patchLimits(root,plan,defaults,submit){
   }
   label.append(input);form.append(label);
  }
- const button=document.createElement('button');button.textContent='Review with these limits';button.className='primary';
+ const button=document.createElement('button');button.textContent=preferences.label||'Review with these limits';button.className='primary';
  form.append(button);form.onsubmit=e=>{
   e.preventDefault();submit(Object.fromEntries([...form.querySelectorAll('input,select')].map(i=>[i.name,Number(i.value)])));
  };
