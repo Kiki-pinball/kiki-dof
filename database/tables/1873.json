@@ -5,6 +5,7 @@
   "rom": "ehoh_113h",
   "aliases": [],
   "rules": {
+    "1": "L2",
     "8": "S3",
     "9": "S4",
     "10": "S23/S15/S18",
@@ -13,11 +14,23 @@
     "15": "S7",
     "17": "S5",
     "18": "S6",
+    "20": "L188 Red/L191 Red",
+    "21": "L150 Red/L153 Red/L151 Green/L154 Green/L152 Blue/L155 Blue",
+    "22": "L181 Red/L186 Red/L195 Red",
+    "23": "L188 Red",
+    "24": "L191 Red",
+    "25": "L150 Red/L153 Red/L151 Green/L154 Green/L152 Blue/L155 Blue",
+    "26": "L181 Red/L186 Red",
+    "27": "L195 Red",
+    "31": "L171 White/L150 Red/L153 Red/L151 Green/L154 Green/L152 Blue/L155 Blue",
     "33": "S21",
     "34": "S23",
     "35": "S22",
     "36": "S13/S14",
     "37": "S15/S18",
-    "38": "S1/S2/S11/S17"
+    "38": "S1/S2/S11/S17",
+    "72": "L171 White/L150 Red/L153 Red/L151 Green/L154 Green/L152 Blue/L155 Blue",
+    "89": "L4/L5/L6",
+    "106": "L4 Red/L5 Green/L6 Blue"
   }
 }

@@ -9,6 +9,422 @@
   ],
   "rows": [
     [
+      5658,
+      "Marconobi",
+      "outhere",
+      "Wizard School",
+      "Based on the readme file with the table.",
+      "Jan 2, 2027"
+    ],
+    [
+      5657,
+      "KNut",
+      "outhere",
+      "Galactic Tank Force",
+      "Configuration based on the manual. (the rom mentioned in the manual isn't public so this uses the actual rom name)",
+      "Jan 2, 2027"
+    ],
+    [
+      5656,
+      "gonzonia",
+      "outhere",
+      "Dungeons & Dragons: The Tyrant's Eye",
+      "Updated RGB Fire and added knocker and some minor adjustments",
+      "Jan 2, 2027"
+    ],
+    [
+      5655,
+      "Matt.",
+      "outhere",
+      "The Champion Pub",
+      "limit the continuous bell to 1 second instead of running for the entire duration of the fight",
+      "Jan 2, 2027"
+    ],
+    [
+      5654,
+      "Laborek",
+      "outhere",
+      "Metallica Remastered (Stern 2024)",
+      "redesigned and added new events to LED MATRIX (Custom 1 MX)",
+      "Jan 1, 2027"
+    ],
+    [
+      5653,
+      "Mesterial",
+      "outhere",
+      "Apollo 13",
+      "Right bumper was wired to the center one",
+      "Jan 1, 2027"
+    ],
+    [
+      5652,
+      "Mesterial",
+      "outhere",
+      "Pokerino",
+      "typo",
+      "Jan 1, 2027"
+    ],
+    [
+      5651,
+      "Evan Jacobs",
+      "outhere",
+      "Dracula",
+      "Updated some DOF triggers, nothing removed",
+      "Jan 1, 2027"
+    ],
+    [
+      5650,
+      "Evan Jacobs",
+      "outhere",
+      "Near Dark",
+      "Updated some DOF triggers, nothing removed",
+      "Jan 1, 2027"
+    ],
+    [
+      5649,
+      "Solters",
+      "outhere",
+      "Winchester Mystery House (Barrels of Fun 2025)",
+      "- Side strips follow the playfield inserts: a lit insert glows at the same height in its own color - Matrix shows the eight main shots side by side, in the color of the lit arrow - Lit shots run up the side strips in the same color - Undercab follows the color of the general illumination - Seance balls 1-3: one, two, three purple bars - Fewer and shorter effects, no permanent lighting",
+      "Jan 1, 2027"
+    ],
+    [
+      5648,
+      "Solters",
+      "outhere",
+      "Hot Wheels (American Pinball 2020)",
+      "Hot Wheels - MX effects reworked to match the modes of the table Only the MX strips, the back matrix and RGB Undercab Complex MX have changed. Attract, shaker, contactors and all other toys are unchanged. Modes (run as long as the mode is active, with the mode's name on the matrix for Race, Multiball, Battle, Epic and Redline): - E246 Race: running checkered flag, orange track marks - E217 Multiball: balls running in both directions - E226 Battle: purple storm, red claw strikes - E245 Epic: cyan waves - E218 Redline: rev counter, red zone blinks - E215 Turbo: flames and arrows - E254 Bonus: checkered flag, marks running up the sides New: - E261-E270 Hot rod: rev counter needle on the side strips - E219 Ball saved: \"SAVED\" on the matrix - E232 Ball save: soft orange light at the flippers - E253 Add a ball Changed: - E238 / E239 / E240: orange ramp, blue ramp and loops now run over the whole strip and across the matrix, in the colour of the ramp - Shots and flashers now stay visible during a mode - Overall darker and calmer, side strips stay mostly dark - Jackpots, hero car, game over etc.: darker, less flicker",
+      "Jan 1, 2027"
+    ],
+    [
+      5647,
+      "armyusde",
+      "outhere",
+      "Avengers: Infinity Quest (Limited Edition)",
+      "fix flashers that stay on",
+      "Jan 1, 2027"
+    ],
+    [
+      5646,
+      "Solters",
+      "outhere",
+      "Oktoberfest (American Pinball 2018)",
+      "wip",
+      "Dec 31, 2026"
+    ],
+    [
+      5645,
+      "PEandS1Ws",
+      "arngrim",
+      "Grand Theft Auto VI Vice City (Original 2026)",
+      "Initial DOF entry. New MX effects for table update coming soon. You will need the latest version to use the new lighting effects. A separate .json for HD matrix users will be included in his download.",
+      "Dec 31, 2026"
+    ],
+    [
+      5644,
+      "TreeFarmerCharlie",
+      "arngrim",
+      "Black Knight - Sword of Rage Pro (Stern 2019) VPMU",
+      "Added solenoids, shaker, buttons, flashers and undercab.",
+      "Dec 31, 2026"
+    ],
+    [
+      5643,
+      "arngrim",
+      "arngrim",
+      "Metallica Remastered (Stern 2024)",
+      "Use the ROM mtlr_105h with this config.",
+      "Dec 31, 2026"
+    ],
+    [
+      5642,
+      "PEandS1Ws",
+      "outhere",
+      "Men in black Trilogy",
+      "New MX effects for table update coming soon by stevegooner123. You will need his .diff version to use the new lighting effects. A separate .json for HD matrix users will be included in his download.",
+      "Dec 31, 2026"
+    ],
+    [
+      5641,
+      "PEandS1Ws",
+      "outhere",
+      "Indiana Jones The Last Movie",
+      "New MX effects for a table update coming soon by stevegooner123. You will need his .diff version to use the new lighting effects. A separate .json for HD matrix users will be included in his download.",
+      "Dec 31, 2026"
+    ],
+    [
+      5640,
+      "Solters",
+      "arngrim",
+      "Hot Wheels (American Pinball 2020)",
+      "added shaker",
+      "Dec 31, 2026"
+    ],
+    [
+      5639,
+      "dkkohler",
+      "outhere",
+      "Labyrinth (Barrels of Fun 2023)",
+      "Initial mapping",
+      "Dec 31, 2026"
+    ],
+    [
+      5638,
+      "arngrim",
+      "arngrim",
+      "Beetlejuice (Spooky Pinball 2025)",
+      "initial release",
+      "Dec 30, 2026"
+    ],
+    [
+      5637,
+      "TreeFarmerCharlie",
+      "arngrim",
+      "Star Wars LE (Stern 2017) VPMU",
+      "Added cabinet lighting.",
+      "Dec 30, 2026"
+    ],
+    [
+      5636,
+      "TreeFarmerCharlie",
+      "arngrim",
+      "Black Knight - Sword of Rage (Stern 2019)",
+      "Added shaker, fire button, flashers and undercab.",
+      "Dec 30, 2026"
+    ],
+    [
+      5635,
+      "TreeFarmerCharlie",
+      "arngrim",
+      "Black Knight - Sword Of Rage",
+      "Added flashers, undercab, attract mode Start button and more shaker events. Swapped the right and bottom pop bumpers to match the table.",
+      "Dec 30, 2026"
+    ],
+    [
+      5634,
+      "Solters",
+      "outhere",
+      "Winchester Mystery House (Barrels of Fun 2025)",
+      "wip",
+      "Dec 29, 2026"
+    ],
+    [
+      5633,
+      "panterro",
+      "outhere",
+      "venom_pro",
+      "Basic Config for Spike2 Venom, Solenoids, Targets, Scoop Expression Light on Speakers and PF Sides, Plunge Effect",
+      "Dec 29, 2026"
+    ],
+    [
+      5632,
+      "LordTheRon",
+      "outhere",
+      "Godzilla (Stern 2021)",
+      "Godzilla (Stern 2021), rom godzilla_117, for the VPMU build in VPX 10.9. Uses only the ROM's own solenoids, lamps and switches (S/L/W), so no script changes or extra .vbs are needed. Lamp triggers have a threshold because the ROM dims its lamps in steps. Magnet, shaker and strobe effects have a time limit. No knocker: the ROM output list for this machine has no knocker coil.",
+      "Dec 29, 2026"
+    ],
+    [
+      5631,
+      "LordTheRon",
+      "outhere",
+      "James Bond 007 (Stern 2022)",
+      "James Bond 007 (Stern 2022), rom jb007 (the set that runs is jb007_106h), for VPMU in VPX 10.9. Uses only the ROM's own solenoids, lamps and switches (S/L/W), so no script changes or extra .vbs are needed. Lamp triggers have a threshold because the ROM dims its lamps in steps. Magnet, shaker and strobe effects have a time limit. No knocker: the driver list in the Stern LE manual has no knocker coil.",
+      "Dec 29, 2026"
+    ],
+    [
+      5630,
+      "TreeFarmerCharlie",
+      "outhere",
+      "Star Wars LE (Stern 2017) VPMU",
+      "Please let me know if any changes are needed.",
+      "Dec 29, 2026"
+    ],
+    [
+      5629,
+      "TreeFarmerCharlie",
+      "outhere",
+      "Elvira's House of Horrors (Stern 2019) VPMU",
+      "Please let me know if any changes are needed.",
+      "Dec 29, 2026"
+    ],
+    [
+      5628,
+      "FrizzleFry",
+      "outhere",
+      "The Beatles (Stern 2018)",
+      "AI generated base config! Tested on 10 Bumper setup.",
+      "Dec 29, 2026"
+    ],
+    [
+      5627,
+      "FrizzleFry",
+      "outhere",
+      "Evil Dead (Spooky Pinball 2024)",
+      "AI generated base config! Tested on 10 Bumper setup.",
+      "Dec 29, 2026"
+    ],
+    [
+      5626,
+      "FrizzleFry",
+      "outhere",
+      "Black Knight - Sword of Rage (Stern 2019)",
+      "AI generated base config! Tested on 10 bumper setup.",
+      "Dec 29, 2026"
+    ],
+    [
+      5625,
+      "FrizzleFry",
+      "outhere",
+      "Batman '66 (Stern 2016)",
+      "AI generated base config! Tested on 10 bumper setup.",
+      "Dec 29, 2026"
+    ],
+    [
+      5624,
+      "arngrim",
+      "arngrim",
+      "Game Of Thrones LE (Stern 2015)",
+      "Use the ROM got_137h with this config.",
+      "Dec 28, 2026"
+    ],
+    [
+      5623,
+      "PEandS1Ws",
+      "arngrim",
+      "2 in 1 (Bally 1964)",
+      "Additional LED effects",
+      "Dec 28, 2026"
+    ],
+    [
+      5622,
+      "arngrim",
+      "arngrim",
+      "Teenage Mutant Ninja Turtles Pro (Stern 2020)",
+      "Use the ROM tmnt_159 with this config.",
+      "Dec 28, 2026"
+    ],
+    [
+      5621,
+      "Laborek",
+      "outhere",
+      "Metallica Remastered (Stern 2024)",
+      "correct addressing of the CUSTOM MX 1 led matrix",
+      "Dec 28, 2026"
+    ],
+    [
+      5620,
+      "Solters",
+      "arngrim",
+      "Alien (Pinball Brothers 2021)",
+      "wip",
+      "Dec 28, 2026"
+    ],
+    [
+      5619,
+      "arngrim",
+      "arngrim",
+      "Ghostbusters LE (Stern 2016)",
+      "Config for Ghostbusters LE (Stern 2016), VPW 1.0 table, ROM gbust_117h. This one is driven by the ROM (real coils, switches and lamps from PinMAME). We used to need fake DOF triggers in the script because B2S and DOF could not both follow the ROM on this table. Now they can. VPX 10.9 with the DOF plugin: no script change needed. Older setup with B2S.Server: DOF still looks for spagb_100b2s. In the table script, replace LoadVPMALT \"\", \"spike1.vbs\", 3.61 with LoadVPM \"\", \"spike1.vbs\", 3.61 If B2SOn Then Set B2SController = Controller : B2SOnALT = True You can drop this once an updated table is released.",
+      "Dec 28, 2026"
+    ],
+    [
+      5618,
+      "Gavin Strange",
+      "outhere",
+      "Gnarlybot",
+      "'Gnarlybot' is a retheme of the Bally 1990 classic 'Radical' by the VPW team. I've taken the Radical DOF and just changed up the colours to be more in-keeping with the design of the new retheme.",
+      "Dec 28, 2026"
+    ],
+    [
+      5617,
+      "Stephen Jones",
+      "outhere",
+      "Stars Hollow Showdown",
+      "This is a basic DOF config for an original table I'm working on that is getting closer to release.",
+      "Dec 28, 2026"
+    ],
+    [
+      5616,
+      "PEandS1Ws",
+      "outhere",
+      "The Mandalorian",
+      "Added effects for SD matrix users",
+      "Dec 27, 2026"
+    ],
+    [
+      5615,
+      "PEandS1Ws",
+      "outhere",
+      "Super Mario's World (Original 2026)",
+      "Add initial DOF for toys and Matrix lighting effects. Retrorommy will update the table to take advantage.",
+      "Dec 27, 2026"
+    ],
+    [
+      5614,
+      "Dilon Joe",
+      "outhere",
+      "Hard Rock Tribute",
+      "New table coming very soon on thème HARD ROCK",
+      "Dec 27, 2026"
+    ],
+    [
+      5613,
+      "PEandS1Ws",
+      "outhere",
+      "Superman and The Justice League",
+      "Update - added SD matrix effects",
+      "Dec 27, 2026"
+    ],
+    [
+      5612,
+      "FrizzleFry",
+      "outhere",
+      "King Kong - Myth of Terror Island Premium (Stern 2025)",
+      "Removed Extra Ball LED mapping as the original table doesn't have an Extran Ball button.",
+      "Dec 27, 2026"
+    ],
+    [
+      5611,
+      "FrizzleFry",
+      "outhere",
+      "King Kong - Myth of Terror Island Premium (Stern 2025)",
+      "Hi, this is a basic configuration for King Kong (Stern 2025), as none was available yet. This was created using AI!! I tested the configuration on my cabinet and couldnt find any issues.",
+      "Dec 27, 2026"
+    ],
+    [
+      5610,
+      "Laborek",
+      "mberneis",
+      "Metallica Remastered (Stern 2024)",
+      "Added MX HD effects for Metallica Remastered (Stern 2024) CreepingDEATH MOD (mostly rebuided and redesigned HD MATRIX effects)",
+      "Dec 27, 2026"
+    ],
+    [
+      5609,
+      "daniel6984",
+      "outhere",
+      "WASTELAND CLOWNS APOCALYPSE",
+      "New original table for VPX 10.8 (no ROM): WASTELAND CLOWNS APOCALYPSE by ArcadePassion, coming to VPUniverse. DOF/ROM name: dan_wastelandclowns (cGameName / B2SName). Events are sent through the B2S Server DOF plugin, or directly to DirectOutput when B2S is not used (never both). Main events E401-E499 (flippers E401/E402, slings E403/E404, bumpers E405-E407 and E494-E496, shaker/gear E488-E493). Optional ball-tracking events for addressable strips E501-E576, colour chases E601-E658. IDs 1-338 are backglass images, not DOF events. The full event list is included in the table download (DOF_WastelandClowns_EN.txt). Thank you for your work on the Config Tool!",
+      "Dec 27, 2026"
+    ],
+    [
+      5608,
+      "arngrim",
+      "arngrim",
+      "Free Fall",
+      "Fixed a Yello< to Yellow",
+      "Dec 27, 2026"
+    ],
+    [
+      5607,
+      "gonzonia",
+      "outhere",
+      "Metallica Remastered (Stern 2024)",
+      "Added Strobe and FireMX from CreepingDeaths config",
+      "Dec 26, 2026"
+    ],
+    [
       5606,
       "Phil_",
       "outhere",

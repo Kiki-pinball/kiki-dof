@@ -1,0 +1,31 @@
+{
+  "id": 1960,
+  "display": "Galactic Tank Force",
+  "xml": "Galactic Tank Force",
+  "rom": "tank_260727b",
+  "aliases": [],
+  "rules": {
+    "1": "E126",
+    "2": "E125",
+    "8": "E101 MAX10000",
+    "9": "E102 MAX10000",
+    "14": "E115 80",
+    "15": "E116 MAX4000",
+    "16": "E117 MAX8000/E118 MAX8000",
+    "17": "E103 60",
+    "18": "E104 60",
+    "19": "E132 MAX1500",
+    "20": "E140 Red 120/E110 White 200",
+    "21": "E132 White/E112 Blue 250",
+    "22": "E142 Red 120/E111 White 200",
+    "23": "E130 Green",
+    "24": "E134 Purple",
+    "30": "E122",
+    "32": "E119|E120|E121 MAX6000",
+    "33": "E105 60",
+    "34": "E106 60",
+    "35": "E107 60",
+    "96": "E160 White/E161 Red/E162 Orange/E163 Green/E164 Cyan/E165 Blue/E166 Purple",
+    "106": "E161 Red/E163 Green/E165 Blue/E166 Purple/E160 White"
+  }
+}

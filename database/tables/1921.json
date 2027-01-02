@@ -1,0 +1,25 @@
+{
+  "id": 1921,
+  "display": "Evil Dead (Spooky Pinball 2024)",
+  "xml": "Evil Dead (Spooky Pinball 2024)",
+  "rom": "evildead_261030",
+  "aliases": [],
+  "rules": {
+    "1": "L388",
+    "3": "0",
+    "8": "S2/S3",
+    "9": "S10/S11/S12/S13",
+    "10": "S1 60/S6 60/W18|W19|W37|W38|W39 @t@/S55 60/W61 60/W31|W33|W34 @t@",
+    "11": "S7 60/S8 60/S63 60/S65 60/W26|W40|W41|W43 @t@/W45 @dt@ Invert/W46 @dt@ Invert/W47 @dt@ Invert/W48 @dt@ Invert/W49 @dt@ Invert/W50 @dt@ Invert/W58 60/W63 60/W59|W60|W62 @t@",
+    "12": "S9 60/S57 60/W35|W56 @t@/S18 60/S19 60/S23 60/S24 60/W28|W29 @dt@",
+    "17": "S5 60",
+    "18": "S14 60/S15 60/S16 60",
+    "33": "S7 60/S8 60/S63 60/S65 60/W26|W40|W41|W43 @t@/W45 @dt@ Invert/W46 @dt@ Invert/W47 @dt@ Invert/W48 @dt@ Invert/W49 @dt@ Invert/W50 @dt@ Invert",
+    "34": "S1 60/S6 60/W18|W19|W37|W38|W39 @t@",
+    "35": "S9 60/S57 60/W35|W56 @t@",
+    "36": "W58 60/W63 60/W59|W60|W62 @t@",
+    "37": "S55 60/W61 60/W31|W33|W34 @t@",
+    "38": "S18 60/S19 60/S23 60/S24 60/W28|W29 @dt@",
+    "43": "L389"
+  }
+}

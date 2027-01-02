@@ -1,0 +1,27 @@
+{
+  "id": 1749,
+  "display": "Stars Hollow Showdown",
+  "xml": "Stars Hollow Showdown",
+  "rom": "starshollow",
+  "aliases": [],
+  "rules": {
+    "1": "E102 Blink fu500 fd550",
+    "2": "E101 Deep_pink Blink fu500 fd550",
+    "3": "OFF",
+    "4": "Blink fu500 fd550",
+    "5": "ON",
+    "6": "ON",
+    "23": "E120 Dark_red 240 3/E121 Dark_green 240 3/E122 Orange 240 3/E123 Navy 240 3/E124 Amber 240 3/E130 Blue f200/E125 Dark_red fd120",
+    "24": "E108 Dark_red fd120/E127 Orange fd120",
+    "25": "E132 White fd800/E107 Light_sea_green fd120/E120 Dark_red 240 3/E121 Dark_green 240 3/E122 Orange 240 3/E123 Navy 240 3/E124 Amber 240 3/E129 Amber fd120",
+    "26": "E109 Gold fd120/E110 Blue fd120/E128 Navy fd120",
+    "27": "E120 Dark_red 240 3/E121 Dark_green 240 3/E122 Orange 240 3/E123 Navy 240 3/E124 Amber 240 3/E131 Blue f200/E126 Dark_green fd120",
+    "28": "ON Dark_violet",
+    "29": "ON",
+    "43": "E101 Deep_pink Blink fu500 fd550",
+    "79": "E101",
+    "89": "E101 Deep_pink Blink fu500 fd550",
+    "106": "E101 Deep_pink Blink fu500 fd550",
+    "108": "E101 Deep_pink Blink fu500 fd550"
+  }
+}
