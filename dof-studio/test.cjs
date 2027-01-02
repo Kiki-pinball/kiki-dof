@@ -39,6 +39,7 @@ async function wait(fn){
  await wait(()=>one('.patch-game'));
  A.equal(doc.querySelectorAll('.patch-game').length,db.records.filter(r=>r.rules).length);
  A.match(one('#paths').textContent,/Replace differing rows for kkong_le/);
+ A.match(one('#paths').textContent,/Port 1 · Flipper Left\s+→\s+S3\|S8/);
  one('.patch-panel button.primary').click();await wait(()=>downloaded);
  const patched=await require('./import-core.js')(db).unzip(new Uint8Array(await downloaded.arrayBuffer()));
  A.equal(patched.length,1);

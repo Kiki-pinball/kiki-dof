@@ -152,13 +152,19 @@ function dofPatcher(base){
     const index=indexDofIni(bytes,targets),{ports}=engine.portLayout(p,d);
     // VPX libDOF skips the whole ROM list without this section, including mono rows.
     if(!index.sections.has('[colors dof]'))throw Error('Missing [Colors DOF]. Use the complete original INI so VPX can find the game rules.');
+    // One RGB expression can occupy three physical ports or contain three
+    // comma-separated channel rules. Keep the grouping from the renderer.
+    const wiring=Object.entries(assignments).map(([port,k])=>({
+     first:+port,last:+port+engine.width(k,p)-1,label:ini.labels[port-1]
+    }));
     const rows=games.flatMap(g=>{
-     const value=engine.renderRow(p,ports,g.slug,ini.noFeedback);
+     const cells=engine.renderCells(p,ports,g.slug,ini.noFeedback);
+     const value=cells.join(','),outputs=cells.filter((_,i)=>ports[i]);
      let issue='';
      try{dependencies(value,ini,shapes,g.rules[65]||'')}catch(e){issue=e.message}
-     return previewDofRows(index,g,value).map(r=>({...r,slug:g.slug,issue}));
+     return previewDofRows(index,g,value).map(r=>({...r,slug:g.slug,issue,outputs}));
     });
-    boards.push({name,bytes,index,ini,rows,assignments});
+    boards.push({name,bytes,index,ini,rows,assignments,wiring});
    }catch(e){throw Error(name+' — '+e.message)}
   }
   return {boards,needed:[...needed],choices:{knocker_duration:base.choices[engine.durations.Knocker.choice]},mixed:new Set(boards.map(b=>b.ini.version)).size>1};

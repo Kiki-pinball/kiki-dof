@@ -21,26 +21,33 @@ function patchReview(root,patcher,plan,commit,preferences={}){
   box.onchange=()=>{if(box.checked)set.add(id);else set.delete(id);update()};
   return box;
  }
+ const portName=({first,last,label})=>(first===last?'Port '+first:'Ports '+first+'–'+last)+' · '+label;
  const list=details(root,plan.boards.length+' controller files · View wiring');
  for(const b of plan.boards){
   element(list,'b',b.name);
-  element(list,'p',b.ini.labels.map((label,i)=>label?'Port '+(i+1)+' · '+label:'').filter(Boolean).join('\n'));
+  element(list,'p',b.wiring.map(portName).join('\n'));
  }
  if(plan.mixed)element(root,'p','Different config revisions detected. Check that these files belong together.','patch-warning');
  for(const game of patcher.games){
   const group=element(root,'div',undefined,'patch-game');
   toggle(group,selected,game.slug,game.name);
-  const rows=plan.boards.flatMap(b=>b.rows.filter(r=>r.slug===game.slug).map(r=>({...r,file:b.name})));
+  const rows=plan.boards.flatMap(b=>b.rows.filter(r=>r.slug===game.slug).map(r=>({...r,board:b})));
   const conflicts=[...new Set(rows.filter(r=>r.state==='conflict').map(r=>r.rom))];
   const summary=details(group,rows.filter(r=>r.state==='add').length+' additions · '+conflicts.length+' conflicting IDs · View changes');
   for(const id of conflicts){
    const box=toggle(group,replace,id,'Replace differing rows for '+id);
    checks.push([game.slug,box]);
   }
+  let current;
   for(const row of rows){
+   if(current!==row.board){
+    current=row.board;
+    const ports=details(summary,current.name+' · Proposed rules by port');
+    element(ports,'pre',current.wiring.map((output,i)=>portName(output)+'  →  '+row.outputs[i]).join('\n'));
+   }
    const old=[row.old?.line,row.vars?.line].filter(Boolean).join('\n');
    const next=[row.line,row.table].filter(Boolean).join('\n');
-   element(summary,'b',row.file+' · '+row.state);
+   element(summary,'b',row.rom+' · '+row.state);
    element(summary,'pre',row.state==='same'?old:(old?'Current\n'+old+'\n':'')+'Proposed\n'+next);
   }
  }

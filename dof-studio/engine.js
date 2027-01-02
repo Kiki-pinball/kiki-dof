@@ -188,9 +188,10 @@ function createEngine(db) {
     }
     return {ports,labels};
   }
-  function renderRow(p,ports,id,muted,changes=effective(p,id)){
-    return ports.map(k=>k?expression(p,id,k,muted,changes):'0').join(',');
+  function renderCells(p,ports,id,muted,changes=effective(p,id)){
+    return ports.map(k=>k?expression(p,id,k,muted,changes):'0');
   }
+  const renderRow=(...args)=>renderCells(...args).join(',');
   function render(p,d,muted=false,base=header(p),cache=new Map()){
     const {ports,labels}=portLayout(p,d);
     const lines=[base+'# "Rom",'+Array.from(labels,x=>'"'+(x||'')+'"').join(',')];
@@ -217,7 +218,7 @@ function createEngine(db) {
     for(const [n,s] of Object.entries(db.assets))result.set(n,Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
     return result;
   }
-  return {durations,knockerDuration,width,mutedToy,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
+  return {durations,knockerDuration,width,mutedToy,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderCells,renderRow,render,generate};
 }
 // Standard stored ZIP. Output is made in memory and never written to a DOF folder.
 function makeZip(files){
