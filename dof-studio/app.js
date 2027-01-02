@@ -241,7 +241,7 @@ function settings(){
  group('Motors',[setting('Shaker minimum','shaker_min',0),setting('Shaker maximum','shaker_max',0),setting('Fan minimum','fan_min',0),setting('Fan maximum','fan_max',0)])+
  group('Contactors',[setting('Target duration (ms)','targets_duration',3),setting('Target intensity','targets_intensity',4),setting('Drop duration (ms)','drop_targets_duration',3),setting('Drop intensity','drop_targets_intensity',4)])+
  group('Brightness',[setting('Strobe','strobe_intensity',0),setting('Flasher','alpha_rgb_channel',2),setting('LED strip flasher','alpha_rgb_mx_channel',2),setting('Strobe MX','alpha_strobe_mx_channel',2)])+
- group('Toy duration (ms)',['Chime','Knocker','Bell'].map((title,i)=>mx(title,{variable_id:29+i,type_id:14,choice:1,default:60})))+
+ group('Toy duration (ms)',Object.entries(engine.durations).map(([title,field])=>mx(title,field)))+
  [...new Set(db.mapping.map(m=>m.group))].map(g=>`<details class="panel"><summary>${esc(g)}</summary><div class="grid pad">${db.mapping.filter(m=>m.group===g).map(m=>mx(m.field,m)).join('')}</div></details>`).join('')+
  '<p>Values are saved as you change them. PWM, bell and chime controls are retained in the project. Their effects were not established in the captures.</p>';
 }

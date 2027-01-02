@@ -127,9 +127,13 @@ function dofPatcher(base){
     });
     const d={controller_id:id,outputs:ini.capacity,name:ini.name,assignments};
     p.devices=[d];
+    const used=Object.values(assignments).flatMap(k=>p.combos[k]?.toys||[k]).map(Number);
+    if(!ini.noFeedback&&used.includes(14)&&games.some(g=>g.rules[14])&&engine.knockerDuration(p)==null){
+     if(settings.knocker_duration==null)needed.add('knocker_duration');
+     else p.mx=[...p.mx,{...engine.durations.Knocker,default:settings.knocker_duration}];
+    }
     const errors=engine.validate(p);
     if(errors.length)throw Error(errors[0]);
-    const used=Object.values(assignments).flatMap(k=>p.combos[k]?.toys||[k]).map(Number);
     if(!ini.noFeedback)for(const [k,keys] of [[15,['shaker_min','shaker_max']],[32,['fan_min','fan_max']],[19,['strobe_intensity']]]){
      if(used.includes(k))for(const key of keys)if(cabinet?.variables?.[key]==null&&settings[key]==null)needed.add(key);
     }
@@ -149,7 +153,7 @@ function dofPatcher(base){
     boards.push({name,bytes,index,ini,rows,assignments});
    }catch(e){throw Error(name+' — '+e.message)}
   }
-  return {boards,needed:[...needed],mixed:new Set(boards.map(b=>b.ini.version)).size>1};
+  return {boards,needed:[...needed],choices:{knocker_duration:base.choices[engine.durations.Knocker.choice]},mixed:new Set(boards.map(b=>b.ini.version)).size>1};
  }
  function apply(plan,selected=new Set(games.map(g=>g.slug)),replace=new Set()){
   if(plan.needed.length)throw Error('Confirm cabinet limits first.');

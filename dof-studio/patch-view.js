@@ -73,14 +73,21 @@ function patchLimits(root,plan,defaults,submit){
  root.append(p);
  const form=document.createElement('form');
  for(const key of plan.needed){
-  const label=document.createElement('label'),input=document.createElement('input');
+  const choices=plan.choices[key];
+  const label=document.createElement('label'),input=document.createElement(choices?'select':'input');
   label.className='label';label.textContent=key.replaceAll('_',' ');
-  input.type='number';input.min=0;input.max=48;input.required=true;input.name=key;
-  input.placeholder='Studio default '+defaults[key];label.append(input);form.append(label);
+  input.required=true;input.name=key;
+  if(choices){
+   input.add(new Option('Select milliseconds',''));
+   for(const [value,title] of choices)input.add(new Option(title,value));
+  }else{
+   input.type='number';input.min=0;input.max=48;input.placeholder='Studio default '+defaults[key];
+  }
+  label.append(input);form.append(label);
  }
  const button=document.createElement('button');button.textContent='Review with these limits';button.className='primary';
  form.append(button);form.onsubmit=e=>{
-  e.preventDefault();submit(Object.fromEntries([...form.querySelectorAll('input')].map(i=>[i.name,i.valueAsNumber])));
+  e.preventDefault();submit(Object.fromEntries([...form.querySelectorAll('input,select')].map(i=>[i.name,Number(i.value)])));
  };
  root.append(form);
 }

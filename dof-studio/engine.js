@@ -2,6 +2,9 @@
 function createEngine(db) {
   const {toys,devices,rules,order}=db;
   const parseVariables=typeof module!=='undefined'?require('./records.js').parseVariables:parseDofVariables;
+  const durations=Object.fromEntries(['Chime','Knocker','Bell'].map((name,i)=>[name,{variable_id:29+i,type_id:14,choice:1,default:60}]));
+  const matches=(entry,field)=>entry.variable_id==field.variable_id&&entry.type_id==field.type_id;
+  const knockerDuration=p=>p.mx.find(m=>matches(m,durations.Knocker))?.default;
   const defaults=parseVariables(db.variables.join('\n'));
   function customVariables(text=''){
     const custom=parseVariables(text);
@@ -49,8 +52,8 @@ function createEngine(db) {
       if(typeof x==='string'&&!/^[0-9a-f]{2}$/i.test(value))errors.push('Invalid brightness value.');
     }
     for(const x of p.mx){
-      const field=db.mapping.find(m=>m.variable_id==x.variable_id&&m.type_id==x.type_id);
-      if(field?!db.choices[field.choice].some(([id])=>id==x.default):!(x.type_id==14&&[29,30,31].includes(+x.variable_id)&&db.choices[1].some(([id])=>id==x.default)))errors.push('Check MX setting '+x.variable_id+'.');
+      const field=db.mapping.find(m=>matches(x,m))||Object.values(durations).find(m=>matches(x,m));
+      if(!field||!db.choices[field.choice].some(([id])=>id==x.default))errors.push('Check MX setting '+x.variable_id+'.');
     }
     for(const [id,entries] of Object.entries(p.overrides)){
       if(!tables.has(id))errors.push('Unknown table '+id);
@@ -150,7 +153,7 @@ function createEngine(db) {
       if(v.front_no_blink)s=s.replace(/\s+(?:m|fu|fd)\d+\b/gi,'');
     }
     if(k==='14'){
-      const dur=p.mx.find(m=>m.variable_id==30&&m.type_id==14)?.default??60;
+      const dur=knockerDuration(p)??durations.Knocker.default;
       return known?known.replace(/ I60(?=\/|$)/g,' I'+dur):s.split('/').map(x=>x+' I'+dur).join('/');
     }
     if(k==='19'&&v.strobe_intensity!==48)return s.split('/').map(x=>x+' I'+v.strobe_intensity).join('/');
@@ -213,7 +216,7 @@ function createEngine(db) {
     for(const [n,s] of Object.entries(db.assets))result.set(n,Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
     return result;
   }
-  return {width,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
+  return {durations,knockerDuration,width,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
 }
 // Standard stored ZIP. Output is made in memory and never written to a DOF folder.
 function makeZip(files){
