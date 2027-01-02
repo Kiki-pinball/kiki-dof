@@ -225,7 +225,7 @@ async function load(files,accept=true){
  A.match(one('#paths').textContent,/Conflicting controller values for cabFlash/);
  A(one('#paths').textContent.includes('Conflicting table variables for '+require('../database/tables/208.json').rom));
  back();
- const edited=Buffer.from(new TextDecoder().decode(ini.bytes).replace('version=5606','version=5607'));
+ const edited=Buffer.from(new TextDecoder().decode(ini.bytes).replace(/\bversion=(\d+)/,(_,v)=>'version='+(Number(v)+1)));
  await load([['cabinet.json',cabinet],[ini.name,edited]],false);
  A.match(one('#paths').textContent,/directoutputconfig.ini differs/);
  back();A.deepEqual(project(),prev);

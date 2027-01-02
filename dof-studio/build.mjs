@@ -14,10 +14,13 @@ const escapeXml = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceA
   .replaceAll('"','&quot;').replaceAll("'",'&apos;');
 
 export function database() {
+  const history = json('database/history.json');
+  const revision = history.rows[0]?.[0];
+  if (!Number.isSafeInteger(revision) || revision <= 0) fail('Invalid Config Tool history');
   const db = {
-    ...json('database/catalog.json'), revision: 5606, tables: [], rules: {}, order: [],
+    ...json('database/catalog.json'), revision, tables: [], rules: {}, order: [],
     normalized: {}, dimmed: {}, buttons: {}, assets: {}, records: [],
-    history: json('database/history.json'), demo: json('examples/ledwiz.json')
+    history, demo: json('examples/ledwiz.json')
   };
   db.palette = db.palette.join('\r\n');
 

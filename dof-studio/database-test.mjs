@@ -7,13 +7,15 @@ import { createEngine } from './engine.js';
 
 const db = database();
 assert.equal(page(db), fs.readFileSync(new URL('../dist/index.html',import.meta.url),'utf8'));
-assert.equal(db.history.rows.length, 5589);
-assert.ok(db.history.rows.every(r => r.length === db.history.columns.length));
+assert.equal(db.revision, db.history.rows[0][0]);
+assert.ok(db.history.rows.every((r,i,rows) => r.length === db.history.columns.length &&
+  Number.isSafeInteger(r[0]) && (!i || r[0] < rows[i-1][0])));
 const catalog = registry(db).materialize();
 const engine = createEngine(catalog);
 const cabinet = { ...db.demo, overrides: {}, combos: {}, templates: [] };
 const files = await engine.generate(cabinet);
 const ini = new TextDecoder().decode(files.get('directoutputconfig.ini'));
+assert.ok(ini.includes('\r\nversion='+db.revision+'\r\n'));
 const lines = ini.split('[Config DOF]\r\n')[1].trimEnd().split('\r\n').slice(1);
 assert.deepEqual(lines.map(l => l.split(',',1)[0]), catalog.order);
 const values = new Map(lines.map(l => [l.split(',',1)[0], l.slice(l.indexOf(','))]));
@@ -136,6 +138,8 @@ console.log('PASS identical generated files in both controller orders');
 
 // The reference check is separate so contributors can intentionally change game rules.
 if (process.argv.includes('--reference')) {
+  assert.equal(db.revision,5606,'The LedWiz hashes apply to the r5606 snapshot.');
+  assert.equal(db.history.rows.length,5589);
   assert.equal(db.tables.length,1612);
   assert.equal(db.order.length,1794);
   assert.equal(Object.values(db.rules).reduce((sum,r) => sum+Object.keys(r).length,0),48709);
