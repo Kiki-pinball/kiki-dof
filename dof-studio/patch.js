@@ -61,12 +61,17 @@ function dofPatcher(base){
  const encoder=new TextEncoder();
  function dependencies(row,ini,shapes,table){
   const vars=new Map([...Object.entries(ini.variables),...parse(table,true)]);
-  const colors=new Set(Object.keys(ini.colors).map(x=>x.toLowerCase()));
-  const checked=new Set();
+  const colors=new Set(Object.keys(ini.colors).filter(x=>ini.colors[x]).map(x=>x.toLowerCase()));
+  const active=new Set(),checked=new Set();
   function inspect(text){
    for(const [,key] of text.matchAll(/@([^@]+)@/g)){
-    if(!vars.has(key))throw Error('Missing variable @'+key+'@.');
-    if(!checked.has(key)){checked.add(key);inspect(vars.get(key))}
+    if(!vars.get(key))throw Error('Missing variable @'+key+'@.');
+    if(active.has(key))throw Error('Circular reference to @'+key+'@.');
+    if(checked.has(key))continue;
+    active.add(key);
+    inspect(vars.get(key));
+    active.delete(key);
+    checked.add(key);
    }
    for(const word of text.replace(/@[^@]+@/g,'').split(/[\s/,]+/)){
     const lower=word.toLowerCase();

@@ -91,3 +91,29 @@ const bundled=vm.runInNewContext(code+'\ndofPatcher(patchCatalog)',{TextDecoder,
 const nativeOutput=bundled.apply(await bundled.prepare(inputs)).get(file.name);
 assert.deepEqual(Buffer.from(nativeOutput.bytes),Buffer.from(output.bytes));
 console.log('PASS bundled Gadget and website produce byte-identical cabinet patches');
+
+// A contribution can use an existing cabinet variable through its own table
+// variable. Check only references used by the selected game on this board.
+const contribution={...record,format:'dof-game-1',rules:{8:'S3 @hit@/S4 @hit@',65:'hit=@pulse@'}};
+registry(db).validate([...db.records,contribution]);
+const withPulse=(value,color='Red=#FF0000FF')=>({...file,bytes:Buffer.from(
+ '[Colors DOF]\n'+color+'\n[Variables DOF]\nhit=@hit@\npulse='+value+'\n[Config DOF]\n# "Rom","Flipper Left"\n')});
+const proposed=vm.runInNewContext(code+'\ndofPatcher({...patchCatalog,records:[contribution]})',
+ {TextDecoder,TextEncoder,Uint8Array,contribution});
+for(const candidate of [dofPatcher({...db,records:[contribution]}),proposed]){
+ for(const [input,error] of [[withPulse('@pulse@'),/Circular reference/],[withPulse('@hit@'),/Circular reference/],
+  [withPulse(''),/Missing variable @pulse@/],[withPulse('Red','Red='),/Missing cabinet color Red/]]){
+  const review=await candidate.prepare([input]);
+  assert.throws(()=>candidate.apply(review),error);
+  assert.equal(candidate.apply(review,new Set()).size,0);
+ }
+ const valid=await candidate.prepare([withPulse('80 I30')]);
+ const update=candidate.apply(valid).get(file.name);
+ const index=indexDofIni(update.bytes);
+ for(const id of [contribution.rom,...contribution.aliases]){
+  assert.equal(index.variables.get(id).value,'hit=@pulse@');
+  assert.equal(index.rows.get(id).value,'S3 @hit@/S4 @hit@');
+ }
+ assert.equal(candidate.apply(await candidate.prepare([{...file,bytes:update.bytes}])).size,0);
+}
+console.log('PASS new game and aliases, table precedence, repeated references and unresolved dependencies in both patchers');
