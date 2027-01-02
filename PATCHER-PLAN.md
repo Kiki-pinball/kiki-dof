@@ -52,7 +52,8 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 - [x] Show detected files, a game selection list, conflicts and totals. Allow users to keep their version or accept the proposed game changes. Show exact affected IDs and ports on demand.
 - [x] Download changed INIs only, with their original names. Explain where to extract them, how to revert and when to reapply. Keep full configuration generation a distinct action.
 - [x] Document the two script exceptions, Aerosmith Pro and The Munsters Pro. Identify the reviewed King Kong conversion explicitly. No table file belongs in a cabinet patch.
-- [ ] Verify a distribution path for the corrected scripts before advertising those versions as ready.
+- [x] Verify that a script-only update works with the downloaded table packages.
+- [ ] Confirm where maintainers will distribute the corrected scripts before advertising those versions as ready.
 
 **Exit test** — A new visitor can patch a supported ZIP without signing in or opening the editor. A returning visitor can cancel or finish without altering their saved project. The offline page works with the same inputs.
 
@@ -74,7 +75,7 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 - [x] Find the active VPX DOF configuration directory, accounting for multiple installations and custom paths. Offer a folder picker when ambiguous. Show the resolved path and reuse the same game and conflict decisions as the browser.
 - [x] Add **Check DOF updates**, **Apply** and **Undo last patch**. Recheck inputs immediately before writing. Defer while VPX is playing, files are still being extracted or a controller file is locked. Stage changes and recover interrupted multi-file writes. Keep only the prior changed rows and file identity needed for undo. Never undo over subsequent user edits.
 - [x] Test Public and Members Gadget with the paired Gadget test command. Verify wrong-folder selection, read-only files, interrupted writes, undo, offline operation and identical web/Gadget output.
-- [ ] Verify normal play with Gadget closed.
+- [x] Verify normal play with Gadget closed. Dungeons & Dragons LE reached the end of ball one with the patched INI loaded.
 
 **Exit test** — A manual patch and undo restore the original INIs byte for byte. Later player edits survive an attempted undo. A failed apply leaves no partially updated cabinet.
 
@@ -96,20 +97,26 @@ Private replay on four controllers added 19 IDs per file and kept the two differ
 
 VPX 10.9 and libDOF 0.5.8 ran with both Gadget editions closed. The test used a two-port patch generated in no-feedback mode. The active INI contained zero output commands for both flippers. Logs showed that the initial B2S ID could be followed by the Kiki ID. The decisive message was libDOF confirming a matching game configuration. A separate run without `[Colors DOF]` failed to load the game list. The patcher now requires that section.
 
-Each row records the game ID from the script. A match means libDOF confirmed that exact ID. Attract mode was checked by VPX capture. No physical controllers were detected, so feedback timing, placement, intensity and shutdown still need cabinet tests.
+Each row records the game ID from the script. A match means libDOF confirmed that exact ID. VPX captured attract mode on the three tables that started. With Gadget still closed, the local Kiki control interface supplied coin, Start, flipper and Action inputs. The driver events below came from the emulated game. They do not measure cabinet output. No physical controllers were detected, so feedback timing, placement, intensity and shutdown still need cabinet tests.
 
 | Edition | Script | DOF ID | VPX result |
 | --- | --- | --- | --- |
 | Aerosmith Pro | Corrected VBS | `kiki_aerosmith_pro-1.16.0` | Matching ROM unavailable |
-| Dungeons & Dragons LE | Embedded | `kiki_dungeons_and_dragons_le-1.11.0` | Matched, attract capture passed |
+| Dungeons & Dragons LE | Embedded | `kiki_dungeons_and_dragons_le-1.11.0` | Matched, both flipper drivers fired and released, right flipper changed character selection, Action triggered the auto-plunger, ball one ended with a 34,180 bonus |
 | Foo Fighters Pro | Embedded | `kiki_foo_fighters_pro-1.06.0` | Matched, script stopped on missing trough sensors 15–21 |
 | John Wick LE | Embedded | `kiki_john_wick_le-1.02.0` | Matching ROM unavailable |
-| Jurassic Park LE | Embedded | `kiki_jurassic_park_le-1.16.0` | Matched, attract capture passed |
-| King Kong LE | Embedded, December 22 Full C VPMU | `kiki_king_kong_le-1.03.0` | Matched, attract capture passed |
+| Jurassic Park LE | Embedded | `kiki_jurassic_park_le-1.16.0` | Matched, attract capture passed, coin, Start and both flipper switches registered on two runs, no ball serve observed |
+| King Kong LE | Embedded, December 22 Full C VPMU | `kiki_king_kong_le-1.03.0` | Matched, started a game, gong and trough fired, ball reached the shooter lane |
 | The Munsters Pro | Corrected VBS | `kiki_munsters_pro-1.28.0` | Matching ROM unavailable |
 | Venom Pro | Embedded | `kiki_venom_pro-1.07.0` | Matched, script stopped on undefined `GameOnSolenoid` |
 
-Public distribution of the two corrected VBS files still needs confirmation from the maintainers. Publication and post-deployment checks are separate release steps.
+### Table script updates
+
+For Aerosmith Pro and The Munsters Pro, the downloaded releases contained a VPX and a same-name VBS. The local VPX files matched their respective releases byte for byte. Each corrected script passed a separate in-memory ZIP round trip with exactly one entry, the original VBS filename and the corrected bytes. The cabinet patch contained neither scripts nor tables.
+
+The table maintainer can ship `Aerosmith Pro (Kiki).vbs` or `The Munsters Pro (Kiki).vbs` with the matching release. With VPX closed, replace the matching sidecar beside the VPX. Preserve any personal script edits first. To revert, restore the original VBS from that release. These packages still need a confirmed distribution location and play testing with the matching firmware.
+
+Publication and post-deployment checks are separate release steps.
 
 ## Verification commands
 
