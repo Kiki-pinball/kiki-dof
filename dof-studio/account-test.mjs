@@ -1,6 +1,8 @@
 import {JSDOM} from 'jsdom';
 import assert from 'node:assert/strict';
 import {page,database} from './build.mjs';
+import {makeZip} from './engine.js';
+import dofImporter from './import-core.js';
 const db=database();
 assert(!page(db).includes('mockIC()'));
 const html=page(db,{mockIC:true});
@@ -122,6 +124,37 @@ if(process.argv.includes('--ic')){
  app.click('accept');await waitFor(()=>app.one('#stepError').textContent.includes('Could not save'));
  assert.equal(methods.filter(x=>x==='PUT').length,1);app.close();
  app=await open('Sky',transport);await app.useIC();assert.equal(app.one('#welcomeTitle').textContent,'Test bench');
+ const before=(await workspace()).setup;
+ const requests=methods.length;
+ const name='DirectOutputConfig.ini',source='[Colors DOF]\nRed=#FF0000FF\n[Config DOF]\n# "Rom","Flipper Left"\npersonal,S98\n';
+ const zip=makeZip(new Map([[name,Buffer.from(source)],['Cabinet.xml',Buffer.from('local')]]));
+ let download;
+ app.w.URL.createObjectURL=blob=>{download=blob;return 'blob:local'};
+ app.w.URL.revokeObjectURL=()=>{};
+ app.w.HTMLAnchorElement.prototype.click=()=>{};
+ app.click('patch');
+ for(const cancel of [true,false]){
+  app.one('#dropFiles').ondrop({preventDefault(){},dataTransfer:{files:[{
+   name:'controller.zip',size:zip.size,arrayBuffer:()=>zip.arrayBuffer()
+  }]}});
+  await waitFor(()=>app.one('.patch-game'));
+  if(cancel){
+   app.one('#stepBack').click();
+   assert(app.one('#dropFiles'));assert(!download);
+  }else{
+   app.one('.patch-panel button.primary').click();
+   await waitFor(()=>download);
+   const result=await dofImporter(db).unzip(new Uint8Array(await download.arrayBuffer()));
+   assert.deepEqual(result.map(f=>f.name),[name]);
+   const content=new TextDecoder().decode(result[0].bytes);
+   assert(content.startsWith(source)&&content.includes('kiki_king_kong_le-1.03.0,S3|S8'));
+  }
+  assert.equal(methods.length,requests);
+ }
+ app.one('#stepBack').click();app.click('explore');
+ assert.equal(app.one('#welcomeTitle').textContent,'Test bench');
+ assert.deepEqual((await workspace()).setup,before);
+ console.log('PASS signed-in ZIP cancellation and download leave the saved cabinet untouched without IC requests');
  player='second';
  app.w.dispatchEvent(new app.w.Event('focus'));
  await waitFor(()=>!app.one('#retryIC').hidden&&app.one('#icLock').open);
