@@ -131,3 +131,27 @@ for(const candidate of [dofPatcher({...db,records:[contribution]}),proposed]){
  assert.equal(candidate.apply(await candidate.prepare([{...file,bytes:update.bytes}])).size,0);
 }
 console.log('PASS new game and aliases, table precedence, repeated references and unresolved dependencies in both patchers');
+
+// Exercise an authored light show as a contribution without remapping it to
+// another game. Compare the complete MX row, including HD effects and shapes.
+const donor=db.tables.find(t=>t.rom==='mtl_180h');
+const mx=Object.entries(db.rules[donor.id]).filter(([id])=>db.toys[id][1]==='RGB Addressable');
+const show={...contribution,rules:Object.fromEntries(mx)};
+registry(db).validate([...db.records,show]);
+const strip={controller_id:30,outputs:db.devices[30][1],name:db.devices[30][0],
+ assignments:Object.fromEntries(mx.map(([toy],i)=>[1+3*i,+toy]))};
+const lights={...project,devices:[strip],combos:{},variables:{...db.defaults}};
+const original=full.render(lights,strip);
+const header=original.slice(0,original.indexOf('\r\n',original.indexOf('# "Rom"'))+2);
+const controller={name:full.file(strip.controller_id,false),bytes:Buffer.from(header)};
+const expected=indexDofIni(Buffer.from(original)).rows.get(donor.rom).value;
+const patchShow=dofPatcher({...db,records:[show]});
+const withoutShapes=await patchShow.prepare([controller]);
+assert.throws(()=>patchShow.apply(withoutShapes),/DirectOutputShapes/);
+const shapes=inputs.find(f=>f.name==='DirectOutputShapes.xml');
+const showReview=await patchShow.prepare([controller,shapes]);
+const withShow=patchShow.apply(showReview).get(controller.name).bytes;
+const showRows=indexDofIni(withShow).rows;
+for(const id of [show.rom,...show.aliases])assert.equal(showRows.get(id).value,expected);
+assert.equal(patchShow.apply(await patchShow.prepare([{...controller,bytes:withShow},shapes])).size,0);
+console.log('PASS Metallica MX effects match the original generator across',mx.length,'outputs');

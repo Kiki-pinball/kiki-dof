@@ -24,6 +24,19 @@ Submit the named JSON file to this repository for review. The build discovers it
 
 A wiring layout uses **Contribute → Create wiring profile** and [database/profiles](database/profiles/). A [profile](examples/bench-lights.json) contains controller IDs and port assignments. Keep personal projects, cabinet exports and generated files out of the change.
 
+## Author a light show
+
+Start with the events a player can recognize. For example, follow a ramp shot from its entrance to its exit on the side strips, then show the award on the back matrix. Check how the effect looks over the existing background, during multiball and when the game returns to attract mode. Test standard and HD layouts separately. List which effects someone has seen on a cabinet and which have only been checked in software.
+
+For a reissue, first compare the mechanisms and playfield. [Metallica Limited Edition](database/tables/742.json) has an authored show for `mtl_180h`. [Metallica Remastered](database/tables/1874.json) uses a different signal map. Even on similar playfields, an alias would send effects to the wrong events.
+
+1. Credit the original author and identify the source version. Share the toy rules and a mapping of old trigger, physical action, new trigger and evidence. Keep cabinet-specific output columns out of the submission.
+2. Verify each trigger against the active script and game. Preserve effect parameters such as layer, duration, position, shape and color. A token such as `L25` can specify a layer inside an effect. A global search and replace can corrupt the show.
+3. Identify unmapped triggers explicitly. Check individual alternatives in compound rules. Retain working mechanical rules when only the lights have been reviewed.
+4. Test the actual game ID and aliases with the matching shape files. Check overlapping effects, cabinet brightness and return to idle. Record which table, firmware and outputs were tested.
+
+Keep INI updates in the browser patch or optional Gadget workflow. A table script that rewrites cabinet files on launch can overwrite a personal edit or undo an approved change.
+
 ## Check the change
 
 Run these commands from the repository root with Node.js 22 or newer.
