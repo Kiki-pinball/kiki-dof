@@ -8,7 +8,7 @@ function dofImporter(catalog) {
   const decode=b=>{try{return new TextDecoder('utf-8',{fatal:true}).decode(b)}catch{return new TextDecoder('windows-1252').decode(b)}};
   const table=Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
   function crc32(b){let n=-1;for(const v of b)n=(n>>>8)^table[(n^v)&255];return (~n)>>>0}
-  async function unzip(b) {
+  async function unzip(b,includeShapes=false) {
     const d=new DataView(b.buffer,b.byteOffset,b.byteLength);
     const u16=p=>d.getUint16(p,true),u32=p=>d.getUint32(p,true);
     requireOK(b.length>=22,'Truncated ZIP.');
@@ -23,7 +23,7 @@ function dofImporter(catalog) {
       const flags=u16(p+8),method=u16(p+10),crc=u32(p+16),size=u32(p+20),expected=u32(p+24),nl=u16(p+28),at=u32(p+42);
       const name=base(decode(b.subarray(p+46,p+46+nl)));
       p+=46+nl+u16(p+30)+u16(p+32);
-      if(!fileRE.test(name))continue;
+      if(!fileRE.test(name)&&!(includeShapes&&/^DirectOutputShapes\.xml$/i.test(name)))continue;
       requireOK(!(flags&1)&&[0,8].includes(method)&&u32(at)===0x04034b50,'Unsupported ZIP entry.');
       total+=expected;requireOK(expected<=32*1024**2&&total<=96*1024**2,'ZIP exceeds import limit.');
       const start=at+30+u16(at+26)+u16(at+28);

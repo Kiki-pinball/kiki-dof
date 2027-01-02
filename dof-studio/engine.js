@@ -174,7 +174,7 @@ function createEngine(db) {
     if(a!=='FF'&&(mx||(+k>=20&&+k<=27)))s=s.replace(/(^|[\s/])([a-z_]+|#[0-9a-f]{6})(?=\s|\/|$)/ig,(_,sp,x)=>sp+(x[0]==='#'?x+a:colorLookup.has(x.toLowerCase())?pref+colorLookup.get(x.toLowerCase()):x));
     return s;
   }
-  function render(p,d,muted=false,base=header(p),cache=new Map()){
+  function portLayout(p,d){
     const labels=[],ports=[];
     let next=1;
     for(const [port,k] of Object.entries(d.assignments)){
@@ -182,12 +182,19 @@ function createEngine(db) {
       labels[port-1]=label(p,k);
       ports.push(k);next=+port+width(k,p);
     }
+    return {ports,labels};
+  }
+  function renderRow(p,ports,id,muted,changes=effective(p,id)){
+    return ports.map(k=>k?expression(p,id,k,muted,changes):'0').join(',');
+  }
+  function render(p,d,muted=false,base=header(p),cache=new Map()){
+    const {ports,labels}=portLayout(p,d);
     const lines=[base+'# "Rom",'+Array.from(labels,x=>'"'+(x||'')+'"').join(',')];
     const computed=new Map();
     for(const rom of order){
       const id=roms.get(rom);
       if(!cache.has(id))cache.set(id,effective(p,id));
-      if(!computed.has(id))computed.set(id,ports.map(k=>k?expression(p,id,k,muted,cache.get(id)):'0').join(','));
+      if(!computed.has(id))computed.set(id,renderRow(p,ports,id,muted,cache.get(id)));
       lines.push(rom+','+computed.get(id));
     }
     return lines.join(cr)+cr;
@@ -206,7 +213,7 @@ function createEngine(db) {
     for(const [n,s] of Object.entries(db.assets))result.set(n,Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
     return result;
   }
-  return {width,label,file,validate,customVariables,cabinetVariables,expression,effective,render,generate};
+  return {width,label,file,validate,customVariables,cabinetVariables,expression,effective,portLayout,renderRow,render,generate};
 }
 // Standard stored ZIP. Output is made in memory and never written to a DOF folder.
 function makeZip(files){
