@@ -6,7 +6,7 @@ Edit DirectOutput rules, map cabinet ports and generate configuration files. By 
 
 Choose **Patch existing configs**. Drop your original DOF ZIP or the complete labeled INIs from your active cabinet. Keep the `[Colors DOF]` section even for mono or no-feedback configurations. VPX can skip the entire game list when it is missing. Installed files preserve edits that a fresh upstream download cannot contain. Include the matching cabinet JSON for combinations and DirectOutputShapes.xml for shape effects. Confirm any missing output limits. Files stay on your device.
 
-Review the wiring and select games. Existing differences are kept unless you explicitly replace that ID across the listed controllers. The download contains only changed INIs. Close VPX, install the original export first if updating, then extract the patch into the active DOF folder. Restore the original inputs to undo. Reapply after a fresh upstream export.
+Review the wiring and select games. To replace a differing row, open **View details** and select the game ID and controller file. Other rows stay as they are. The download contains only changed INIs. Close VPX, install the original export first if updating, then extract the patch into the active DOF folder. Restore the original inputs to undo. Reapply after a fresh upstream export.
 
 For the reviewed Kiki conversions, Aerosmith Pro and The Munsters Pro require their corrected, same-name VBS files from the table maintainers. Verify availability before installing. King Kong refers to the December 22 Full C VPMU conversion. A config patch never includes table scripts or VPX files.
 
@@ -14,11 +14,13 @@ See the [VPX test results](PATCHER-PLAN.md#local-verification-record) before cho
 
 ## Optional Windows Gadget workflow
 
-In Full Gadget, open **Troubleshooting → DOF configurations**. Check the displayed path against the VPX installation you use. Choose the folder containing the active controller INIs if needed. Select **Cabinet JSON** for named combinations. Confirm any missing hardware limits, review the selected games and use **Apply and save choices** with VPX closed.
+In Full Gadget, open **Troubleshooting → DOF configurations**. Check the displayed path against the VPX installation you use. Choose the folder containing the active controller INIs if needed. Select **Cabinet JSON** for named combinations. Use **Check DOF updates** to preview the latest definitions. Confirm any missing hardware limits. With VPX closed, select games and click **Update selected games** once. If no files need changes, use **Save choices**.
 
-**Keep my DOF configurations updated** starts off. To enable it, check the box and apply. Gadget checks the approved folder at launch and after file changes settle. It waits while VPX runs. A refresh that removes all the rows Gadget added to a controller can be reapplied automatically when there were at least two. An individual deletion, changed wiring, missing file, new ID or edited rule requires review. Gadget uses the game definitions included with its build. Close Gadget whenever you want. The patched INIs work independently.
+Gadget remembers your games. Future updates can replace rows Gadget wrote if they still match. Personal edits and individual deletions stay in place. Use **View details** to replace or restore a specific row. New games start unchecked. Offline, Gadget uses your last saved definitions or the ones it shipped with.
 
-Uncheck the box to stop automatic updates immediately. To revert the last change, choose **Undo last patch**. Undo also turns off automatic updates. If a patched file has changed since then, Gadget leaves it alone and asks you to review it. A later update replaces the previous undo history.
+**Keep selected games updated automatically** starts off. To enable it, check the box before saving. Gadget checks for new definitions at launch and watches the approved folder for fresh exports while running. It waits for VPX to close. If the wiring changes or a controller goes missing, open **DOF configurations** to review the paused update. The patched INIs work with Gadget closed.
+
+Uncheck the box to stop automatic updates immediately. To revert the last change, choose **Undo last patch**. Undo also turns off automatic updates. If a patched file has changed since then, Gadget leaves it alone. A later update replaces the previous undo history.
 
 ## Shared SPIKE 2 definitions
 

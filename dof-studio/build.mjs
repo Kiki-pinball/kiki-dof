@@ -3,6 +3,7 @@ import path from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import registry from './records.js';
+import {publication} from './patch-bundle.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
@@ -152,11 +153,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       const site = path.join(root,hostedIC?'dist/ic-site':'dist/site');
       fs.mkdirSync(site, {recursive:true});
       for (const entry of fs.readdirSync(site, {withFileTypes:true})) {
-        if (!entry.isFile() || !['index.html','_headers'].includes(entry.name)) {
+        if (!entry.isFile() || !['index.html','_headers','dof-games.json'].includes(entry.name)) {
           fail('Unexpected site file: ' + entry.name);
         }
       }
       const headers=read('dof-studio/_headers');
+      fs.writeFileSync(path.join(site,'dof-games.json'),JSON.stringify(publication(db)));
       fs.writeFileSync(path.join(site,'index.html'),hostedIC?page(db,{hostedIC}):fs.readFileSync(file));
       fs.writeFileSync(path.join(site,'_headers'),hostedIC?headers.replace("default-src 'none';",m=>m+' '+icPolicy):headers);
       if(hostedIC){

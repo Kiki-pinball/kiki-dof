@@ -83,6 +83,15 @@ function registry(db) {
    }
   }
  }
+ function checkPublication(feed){
+  exact(feed,['format','revision','games']);
+  check(feed.format==='dof-games-1'&&typeof feed.revision==='string'&&/^[0-9a-f]{64}$/.test(feed.revision),
+   'Unsupported DOF definition version.');
+  check(Array.isArray(feed.games)&&feed.games.length>0&&feed.games.every(r=>r?.format==='dof-game-1'&&object(r.rules)&&Object.keys(r.rules).length),
+   'Expected community games with rules.');
+  validate(feed.games);
+  return feed;
+ }
  const toDevices=r=>r.controllers.map(({id,ports})=>({controller_id:id,outputs:db.devices[id][1],name:db.devices[id][0],assignments:{...ports}}));
  // Both the browser and command-line generator use the same game IDs and mappings.
  function materialize(records=db.records){
@@ -115,6 +124,6 @@ function registry(db) {
   next.assets[mapping]=btoa(str);
   return next;
  }
- return {verify,validate,toDevices,stableId,materialize};
+ return {verify,validate,checkPublication,toDevices,stableId,materialize};
 }
 if(typeof module!=='undefined')module.exports=registry;

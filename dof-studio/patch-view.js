@@ -30,12 +30,13 @@ function patchReview(root,patcher,plan,commit,preferences={}){
  if(plan.mixed)element(root,'p','Different config revisions detected. Check that these files belong together.','patch-warning');
  for(const game of patcher.games){
   const group=element(root,'div',undefined,'patch-game');
-  toggle(group,selected,game.slug,game.name);
+  toggle(group,selected,game.slug,game.name).value=game.slug;
   const rows=plan.boards.flatMap(b=>b.rows.filter(r=>r.slug===game.slug).map(r=>({...r,board:b})));
-  const conflicts=[...new Set(rows.filter(r=>r.state==='conflict').map(r=>r.rom))];
-  const summary=details(group,rows.filter(r=>r.state==='add').length+' additions · '+conflicts.length+' conflicting IDs · View changes');
-  for(const id of conflicts){
-   const box=toggle(group,replace,id,'Replace differing rows for '+id);
+  const conflicts=rows.filter(r=>r.state==='conflict');
+  const count=rows.filter(r=>r.state==='add'||r.state==='update').length;
+  const summary=details(group,count+' changes'+(conflicts.length?' · '+conflicts.length+' kept by default':'')+' · View details');
+  for(const row of conflicts){
+   const box=toggle(summary,replace,row.key,(row.old||row.vars?'Replace differing rows for ':'Restore missing rows for ')+row.rom+' in '+row.board.name);
    checks.push([game.slug,box]);
   }
   let current;
@@ -51,18 +52,20 @@ function patchReview(root,patcher,plan,commit,preferences={}){
    element(summary,'pre',row.state==='same'?old:(old?'Current\n'+old+'\n':'')+'Proposed\n'+next);
   }
  }
- const status=element(root,'p'),action=element(root,'button',preferences.label||'Download patch ZIP','primary');
+ const status=element(root,'p'),action=element(root,'button','Download patch ZIP','primary');
  action.type='button';
  const error=element(root,'p','','patch-warning');error.setAttribute('role','alert');
  function update(){
   for(const [slug,box] of checks)box.disabled=!selected.has(slug);
   const rows=plan.boards.flatMap(b=>b.rows).filter(r=>selected.has(r.slug));
-  const changes=rows.filter(r=>r.state==='add'||r.state==='conflict'&&replace.has(r.rom));
+  const changes=rows.filter(r=>r.state==='add'||r.state==='update'||r.state==='conflict'&&replace.has(r.key));
+  if(preferences.label)action.textContent=preferences.label(changes.length);
   const issues=[...new Set(changes.filter(r=>r.issue).map(r=>r.rom+' · '+r.issue))];
-  const kept=rows.filter(r=>r.state==='conflict'&&!replace.has(r.rom)).length;
+  const kept=rows.filter(r=>r.state==='conflict'&&!replace.has(r.key)).length;
   error.textContent=issues.join('\n');
+  const edits=changes.filter(r=>r.old||r.vars).length;
   status.textContent=!rows.length?'Select a game.':!changes.length&&!kept?'Already up to date':
-   changes.length+' game IDs to patch across files · '+kept+' conflicts kept';
+   (changes.length-edits)+' additions · '+edits+' replacements · '+kept+' conflicts kept';
   action.disabled=!!issues.length||!rows.length||(!changes.length&&!preferences.allowUnchanged);
  }
  action.onclick=async()=>{

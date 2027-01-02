@@ -81,9 +81,9 @@ Keep **Full editor**, new cabinet setup, saved projects and contribution tools a
 
 ### 6. Enable opt-in refresh
 
-- [x] Offer **Keep my DOF configurations updated**, off by default. Remember the approved folder, selected games and last applied values per controller. Check at launch and after a completed configuration refresh. Avoid continuous rescans and repeated notifications.
-- [x] Reapply missing selected rows after a recognized upstream refresh. Treat an individual deletion as a possible user edit. Update unchanged managed rows only. Pause on local edits, changed wiring, missing files or ambiguous settings and show the same review used for manual apply. Disabling automation stops further writes.
-- [x] Preview, apply and undo remain available with automation disabled. Ship a known-good catalog with Gadget. Use the existing release process for catalog updates initially. If independent updates are needed, distribute only reviewed, versioned definition data and retain the last working catalog on validation or network failure.
+- [x] Offer **Keep selected games updated automatically**, off by default. Remember the approved folder, selected games and last applied values per controller. Check at launch and after a completed configuration refresh. Avoid continuous rescans and repeated notifications.
+- [x] Reapply missing selected rows after a recognized upstream refresh. Treat an individual deletion as a possible user edit. Update unchanged managed rows only. Keep personal edits without interrupting updates to other rows. Pause quietly on changed wiring, missing files or ambiguous settings. Show the reason next time the player opens the tool. Disabling automation stops further writes.
+- [x] Preview, apply and undo remain available with automation disabled. Ship a known-good catalog with Gadget. Publish reviewed game data with the website. **Check DOF updates** previews the catalog. **Update selected games** saves permission for unchanged rows Gadget writes without a second prompt. Only opted-in players get automatic checks. Fall back to saved or bundled definitions on validation or network failure.
 
 **Release gate** — Replace the INIs with a fresh upstream export, confirm one clean reapplication, edit a managed row by hand and verify that it survives the next refresh. Test disabling the feature, restarting Gadget and recovering from a failed update. Release only after approval.
 
@@ -142,6 +142,6 @@ For Gadget changes, run `python -B tools/build_windows.py --test gadget` from th
 
 ## Ongoing game maintenance
 
-Each new game follows the [one-file contribution process](CONTRIBUTING.md#add-a-game). Review the signal map, aliases, required variables and cabinet test results. Verify the game appears in the patch preview and a second run changes nothing. Publish it through the normal website and Gadget release paths. If the upstream tool adopts a game, compare its rows first and offer to stop managing that game without deleting the player's configuration.
+Each new game follows the [one-file contribution process](CONTRIBUTING.md#add-a-game). Review the signal map, aliases, required variables and cabinet test results. Verify the game appears in the patch preview and a second run changes nothing. Publish it with the website and include it in the next Gadget bundle. If the upstream tool adopts a game, compare its rows first and offer to stop managing that game without deleting the player's configuration.
 
 **Finished means** a player can refresh their original DOF configuration, retain personal changes, add the supported games through either path and recover cleanly. A contributor can add the next game without editing either interface or the patch algorithm.

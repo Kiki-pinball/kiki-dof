@@ -3,7 +3,7 @@
 // (including legacy ANSI comments) never pass through a UTF-8 encoder.
 function indexDofIni(bytes,targets){
  const sections=new Map(),decoder=new TextDecoder(),rows=new Map(),variables=new Map();
- let section=null,eol='';
+ let section=null,eol='',otherRows=0;
  const start=bytes[0]===239&&bytes[1]===187&&bytes[2]===191?3:0;
  if(bytes.includes(0))throw Error('Choose a plain text DOF INI.');
  for(let pos=start;pos<bytes.length;){
@@ -26,21 +26,24 @@ function indexDofIni(bytes,targets){
   const comma=line.indexOf(',');
   if(comma<1)throw Error('Expected a labeled DOF row near byte '+from);
   const name=line.slice(0,comma).trim(),key=name.toLowerCase();
-  if(targets&&!targets.has(key))continue;
+  if(targets&&!targets.has(key)){
+   if(map===rows)otherRows++;
+   continue;
+  }
   if(map.has(key))throw Error('Duplicate ID '+name);
   map.set(key,{from,end,line,name,value:line.slice(comma+1)});
  }
  if(!sections.has('[config dof]'))throw Error('Missing [Config DOF].');
- return {rows,variables,sections,start,eol:eol||'\r\n'};
+ return {rows,variables,sections,start,otherRows,eol:eol||'\r\n'};
 }
 
 function previewDofRows(index,game,value){
  return [game.rom,...game.aliases].map(rom=>{
   const key=rom.toLowerCase(),old=index.rows.get(key),vars=index.variables.get(key);
   const name=old?.name||rom,table=game.rules[65]||'';
-  const conflict=old&&old.value!==value||vars&&(vars.value!==table||vars.name!==name);
+  const same=old&&old.value===value&&(table?vars?.value===table&&vars.name===name:!vars);
   return {rom,old,vars,line:name+','+value,table:table?name+','+table:'',
-   state:conflict?'conflict':!old||table&&!vars?'add':'same'};
+   state:same?'same':old||vars?'conflict':'add'};
  });
 }
 if(typeof module!=='undefined')module.exports={indexDofIni,previewDofRows};
@@ -162,7 +165,7 @@ function dofPatcher(base){
      const value=cells.join(','),outputs=cells.filter((_,i)=>ports[i]);
      let issue='';
      try{dependencies(value,ini,shapes,g.rules[65]||'')}catch(e){issue=e.message}
-     return previewDofRows(index,g,value).map(r=>({...r,slug:g.slug,issue,outputs}));
+     return previewDofRows(index,g,value).map(r=>({...r,key:name+'/'+r.rom,slug:g.slug,issue,outputs}));
     });
     boards.push({name,bytes,index,ini,rows,assignments,wiring});
    }catch(e){throw Error(name+' — '+e.message)}
@@ -176,7 +179,7 @@ function dofPatcher(base){
    const {bytes,index,rows,name}=board;
    const edits=[],add=[],vars=[];
    for(const r of rows){
-    if(!selected.has(r.slug)||r.state==='same'||r.state==='conflict'&&!replace.has(r.rom))continue;
+    if(!selected.has(r.slug)||r.state==='same'||r.state==='conflict'&&!replace.has(r.key))continue;
     if(r.issue)throw Error(name+' / '+r.rom+' — '+r.issue);
     for(const [old,line,extra] of [[r.old,r.line,add],[r.vars,r.table,vars]]){
      if(!old){if(line)extra.push(line);continue}

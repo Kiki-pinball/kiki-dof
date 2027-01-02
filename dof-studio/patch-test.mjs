@@ -27,13 +27,19 @@ const plan=await patch.prepare([file]);
 const result=patch.apply(plan).get(file.name);
 assert(result.bytes);
 const patched=Buffer.from(result.bytes).toString();
-assert.equal(patched,'\uFEFF'+palette+'[TableVariables]\r\nDemo,flash=Red\r\ndemo_v2,flash=Red\r\n[Config DOF]\r\n'+sample.replace('[Other]','demo_v2,S3\r\n[Other]'));
+assert.equal(patched,'\uFEFF'+palette+'[TableVariables]\r\ndemo_v2,flash=Red\r\n[Config DOF]\r\n'+sample.replace('[Other]','demo_v2,S3\r\n[Other]'));
+assert.equal(plan.boards[0].rows[0].state,'conflict','A missing table variable can be an intentional edit');
 assert.equal(patch.apply(await patch.prepare([{...file,bytes:result.bytes}])).size,0);
-const replace=patch.apply(plan,undefined,new Set(['demo_v1'])).get(file.name);
+const replace=patch.apply(plan,undefined,new Set([file.name+'/demo_v1'])).get(file.name);
 assert(Buffer.from(replace.bytes).toString().includes('DEMO_v1,S3'));
 let undone=Buffer.from(replace.bytes);
 for(const e of replace.undo.reverse())undone=Buffer.concat([undone.subarray(0,e.from),e.old,undone.subarray(e.from+e.length)]);
 assert.deepEqual(undone,bytes);
+const second={...file,name:'directoutputconfig30.ini'};
+const together=await patch.prepare([file,second]);
+const scoped=patch.apply(together,undefined,new Set([second.name+'/demo_v1']));
+assert.deepEqual(scoped.get(file.name).bytes,result.bytes);
+assert.deepEqual(scoped.get(second.name).bytes,replace.bytes);
 const muted={name:'DirectOutputConfig.nofeedback.ini',bytes:Buffer.from(palette.replaceAll('\r','')+'[Config DOF]\n# "Rom","Flipper Left"\n# \xe9\nfoo,S1\nfoo,S2','latin1')};
 const zip=makeZip(new Map([[file.name,bytes],[muted.name,muted.bytes],['Cabinet.xml',Buffer.from('private')]]));
 const zipped=await patch.prepare([{name:'cabinet.zip',bytes:new Uint8Array(await zip.arrayBuffer())}]);
@@ -98,10 +104,19 @@ assert.equal(written.rows.get('new_rom').line,'new_rom,S1');
 assert.equal(real.apply(await real.prepare([...inputs.slice(0,2),{...file,bytes:output.bytes}])).size,0);
 console.log('PASS independent RGB/MX cabinet layout, shape dependencies and parity with full output');
 
-import {patchBundle} from './patch-bundle.mjs';
+import {patchBundle,publication} from './patch-bundle.mjs';
 import vm from 'node:vm';
 const code=patchBundle().split('<script>')[1].split('</script>')[0];
 const bundled=vm.runInNewContext(code+'\ndofPatcher(patchCatalog)',{TextDecoder,TextEncoder,Uint8Array});
+const feed=publication(db);
+assert.deepEqual(feed.games,real.games);
+assert.equal(vm.runInNewContext(code+'\npatchCatalog.revision'),feed.revision);
+assert.deepEqual(Object.keys(feed).sort(),['format','games','revision']);
+assert.notEqual(publication({...db,records:db.records.slice(1)}).revision,feed.revision);
+for(const invalid of [{format:'unknown'},{games:[]},{project:{}},{games:[feed.games[0],feed.games[0]]},
+ {games:[{...feed.games[0],rules:{}}]},{games:[{...feed.games[0],rules:{8:'S1\nother,S1'}}]}]){
+ assert.throws(()=>registry(db).checkPublication({...feed,...invalid}));
+}
 const nativeOutput=bundled.apply(await bundled.prepare(inputs)).get(file.name);
 assert.deepEqual(Buffer.from(nativeOutput.bytes),Buffer.from(output.bytes));
 console.log('PASS bundled Gadget and website produce byte-identical cabinet patches');
