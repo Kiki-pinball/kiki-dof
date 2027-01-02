@@ -21,9 +21,15 @@ export function historyPage() {
   const clean = cell => cell.textContent.trim().replace(/\s+/g,' ');
   const table = document.querySelector('main table');
   const stats = [...document.links].find(a=>a.pathname==='/app/stats');
+  // Narrow layouts hide the pagination footer. The accessible count stays in the DOM.
+  const count = document.querySelector('main .fi-ta-content-ctn .fi-sr-only');
+  const results = (count && clean(count).match(/^([\d,]+) results$/i)) ||
+    clean(document.querySelector('main')).match(/of ([\d,]+) results/i);
+  const games = stats && clean(stats).match(/([\d,]+) Tables\b/);
+  if (!results || !games) throw Error('Missing public history or table count');
   return {
-    games: Number(clean(stats).match(/([\d,]+) Tables\b/)[1].replaceAll(',','')),
-    total: Number(document.querySelector('main').innerText.match(/of ([\d,]+) results/i)[1].replaceAll(',','')),
+    games: Number(games[1].replaceAll(',','')),
+    total: Number(results[1].replaceAll(',','')),
     columns: [...table.querySelectorAll('thead th')].map(clean),
     entries: [...table.tBodies[0].rows].map(tr=>{
       const row = [...tr.cells].map(clean);

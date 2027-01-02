@@ -19,9 +19,14 @@ const history = new JSDOM('<a href="/app/stats">Stats 2 Tables</a><main><table><
   columns.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody><tr>'+
   approval.row.map((v,i)=>i===3?'<td><a href="/app/table-configs?currentTable=6">New</a></td>':'<td>'+v+'</td>').join('')+
   '</tr></tbody></table></main>',{url:'https://example.org/app/histories'});
-history.window.document.querySelector('main').innerText = 'Showing 1 to 1 of 4 results';
+const main = history.window.document.querySelector('main');
+main.insertAdjacentHTML('beforeend','<footer>Showing 1 to 1 of 4 results</footer>');
 const page = read(history,historyPage);
 assert.deepEqual(JSON.parse(JSON.stringify(page)),{games:2,total:4,columns,entries:[approval]});
+main.querySelector('footer').remove();
+assert.throws(()=>read(history,historyPage),/Missing public history/);
+main.insertAdjacentHTML('afterbegin','<div class="fi-ta-content-ctn"><div class="fi-sr-only">4 results</div></div>');
+assert.equal(read(history,historyPage).total,4);
 const pages = n=>n===1?page:{...page,entries:[entry(13,5,'Old'),entry(11,6,'New'),entry(10,5,'Old')]};
 const reads = [];
 const files = await collect(db,14,pages,id=>{
