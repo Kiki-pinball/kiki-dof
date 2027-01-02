@@ -61,6 +61,11 @@ const stripGuide={
  about:'WS2811 lights can change color individually. A DOF port can control a whole strip or matrix.',
  where:'In Cabinet.xml, find the LedWizEquivalent for this controller. Match the toy name to its LedWizEquivalentOutputNumber. Use that number, even if the strip starts at a different pixel.'
 };
+const relayGuide={
+ title:'What is a SainSmart relay board?',
+ about:'A relay acts like an on/off switch. A port is the number of the relay controlling your device.',
+ where:'Find the relay connected to your device. For example, enter 4 for relay 4.'
+};
 const controllerGuides={
  1:ledWizGuide,2:ledWizGuide,
  8:{
@@ -89,11 +94,7 @@ const controllerGuides={
   where:'Check the LED connector in the Ultimate I/O wiring diagram. The switch input for the same button has a separate label.'
  },
  30:stripGuide,31:stripGuide,
- 40:{
-  title:'What is a SainSmart relay board?',
-  about:'A relay acts like an on/off switch. A port is the number of the relay controlling your device.',
-  where:'Find the relay connected to your device. For example, enter 4 for relay 4.'
- },
+ 40:relayGuide,41:relayGuide,
  51:{
   title:'What is Pinscape?',
   about:'Pinscape turns a KL25Z board into a cabinet controller. A port is an output number assigned in Pinscape.',
@@ -159,7 +160,7 @@ function controllerLabel(id){
 function controllerGrid(available,chosen){
  const names={
   1:'LED-Wiz 1',2:'LED-Wiz 2',11:'PinOne 1 · Main or Mini',19:'PAC Drive 1',20:'PacLED64 1',
-  27:'I-PAC Ultimate I/O 1',40:'SainSmart USB relay 1',51:'Pinscape 1 · KL25Z',
+  27:'I-PAC Ultimate I/O 1',40:'SainSmart USB relay 1',41:'SainSmart USB relay 2',51:'Pinscape 1 · KL25Z',
   70:'Philips Hue Bridge 1',80:'PinControl 1 · Unit 1',85:'PinControl 2 · Unit 1',
   90:'Dude’s Cab 1',120:'Pinscape Pico 1'
  };
@@ -219,7 +220,7 @@ function connections(){
 }
 function connectionLabel(d,port,k){
  const unit=isArtNet(d.controller_id)?'DMX channel':'Port';
- const range=engine.width(k)===3?'s '+port+'–'+(port+2):' '+port;
+ const range=engine.width(k,p)===3?'s '+port+'–'+(port+2):' '+port;
  return controllerName(d.controller_id,d.name)+' · '+unit+range;
 }
 
@@ -345,7 +346,7 @@ function connectionGuide(mode,back=home,fromMap){
   return selected.id===1?'Start button light':selected.label;
  }
  function portStep(){
-  const width=engine.width(selected.id),last=controller.outputs-width+1;
+  const width=engine.width(selected.id,draft),last=controller.outputs-width+1;
   const network=isArtNet(controller.controller_id);
   const unit=network?'DMX channel':'port';
   step('Which '+unit+(width===3?' comes first?':'?'),
@@ -357,7 +358,7 @@ function connectionGuide(mode,back=home,fromMap){
    fromMap?controllerStep:toyStep,{changeController:()=>{changing=true;controllerStep()},review:()=>{
     const n=Number(el('portNumber').value);
     if(!Number.isInteger(n)||n<1||n>last)return say('Enter a '+unit+' from 1 to '+last+'.');
-    if(slots(controller).slice(n-1,n-1+width).some(s=>s.k!==undefined||s.owner))return say('Already in use. Check the '+unit+' number.');
+    if(slots(controller,draft).slice(n-1,n-1+width).some(s=>s.k!==undefined||s.owner))return say('Already in use. Check the '+unit+' number.');
     port=n;confirmStep();
    }});
   el('portNumber').value=port;

@@ -1,6 +1,6 @@
 // VPX supplies a game identifier and signals. The cabinet maps toys to ports.
 const signalNames={L:'Lamp',S:'Coil',W:'Switch',G:'General illumination',E:'Table event'};
-const isKiki=t=>/^kiki_/i.test(t.rom);
+const isKiki=t=>[t.rom,...t.aliases].some(id=>/^kiki_/i.test(id));
 function gameHelp(t){
  return '<details><summary>How VPX connects</summary>'+
   '<p>DOF looks up this game ID.</p><pre>'+esc(t.rom)+'</pre>'+

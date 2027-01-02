@@ -8,6 +8,8 @@
 - **Compatibility** — Matching the files did not prove every setting matched. See T04 for a difference when restoring a template option.
 - **Continuity** — The [original version service](https://configtool.vpuniverse.com/api.php?query=version) returned 5613. Kiki contains 5606. Automatic downloads and public approvals are missing.
 
+**Update, January 1, 2027.** P10 now supports RGB and MX combinations in the editor and generator. Tests cover adjacent ports, overlap, no-feedback output, per-effect brightness and split channels. The December comparison and counts below describe the earlier version. Physical matrix output and original third-party combo exports still need cabinet verification.
+
 ## Read one area
 
 **Verified** means the stated check passed against a capture or a local test. **Partial** means the workflow has limits or a different result. **Missing** means no equivalent was found in this checkout. **Unknown** means the available evidence cannot settle the comparison.

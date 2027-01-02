@@ -123,15 +123,15 @@ function jsonFile(name,data){download(name+'.json',new Blob([JSON.stringify(data
 const profile=()=>jsonFile('DOF-Studio-project',{format:'dof-studio-1',project:p});
 const active=()=>p.devices[device],toyName=k=>engine.label(p,k),count=d=>Object.keys(d.assignments).length;
 const entries=()=>Object.keys(toys).filter(k=>k!='65').concat(Object.keys(p.combos)).sort((a,b)=>toyName(a).localeCompare(toyName(b)));
-const kind=k=>toys[k]?.[1]??(p.combos[k]?'Combination':'Unknown');
+const kind=k=>toys[k]?.[1]??(p.combos[k]?(engine.width(k,p)===3?'RGB / MX combination':'Mono combination'):'Unknown');
 const tone=k=>kind(k)==='RGB'?'rgb':kind(k)==='RGB Addressable'?'mx':'';
 const badge=k=>`<span class="badge ${tone(k)}">${esc(kind(k).replace('Mono NoFeedback','Mono · retained').replace('RGB Addressable','RGB · MX'))}</span>`;
-function slots(d){
+function slots(d,project=p){
  const a=Array.from({length:d.outputs},(_,i)=>({n:i+1}));
  for(const [n,k] of Object.entries(d.assignments)){
   if(!a[n-1])continue;
   a[n-1].k=k||'0';
-  for(let j=1;j<engine.width(k);j++)if(a[+n-1+j])a[+n-1+j].owner=+n;
+  for(let j=1;j<engine.width(k,project);j++)if(a[+n-1+j])a[+n-1+j].owner=+n;
  }
  return a;
 }
@@ -186,7 +186,7 @@ function assign(n){
  const update=()=>{
   const q=el('findToy').value.toLowerCase();
   el('toys').innerHTML=candidates.filter(k=>(toyName(k)+' '+kind(k)).toLowerCase().includes(q)).map(x=>{
-    const w=engine.width(x),bad=w===3&&(n+2>d.outputs||occupied.slice(n,n+2).some(o=>o.k||o.owner&&o.owner!==n));
+    const w=engine.width(x,p),bad=w===3&&(n+2>d.outputs||occupied.slice(n,n+2).some(o=>o.k||o.owner&&o.owner!==n));
     return `<button class="row" data-a="choose" data-v="${esc(x)}" ${bad?'disabled':''}><div>${esc(toyName(x))}${bad?'<p>Needs three adjacent ports</p>':''}</div>${x==k?icon('check'):badge(x)}</button>`;
   }).join('')||'<div class="empty">No matching toy</div>';
  };
@@ -230,12 +230,12 @@ function settings(){
  '<p>Values are saved as you change them. PWM, bell and chime controls are retained in the project. Their effects were not established in the captures.</p>';
 }
 function combinations(){
- main.innerHTML=section('Combinations','Join multiple mono toys on a single port.',btn('combo','New combination','add','primary'))+
+ main.innerHTML=section('Combinations','Combine mono toys on one port or RGB and MX toys on three consecutive ports.',btn('combo','New combination','add','primary'))+
  `<div class="panel">${Object.entries(p.combos).map(([id,c])=>`<div class="row"><div><b>${esc(c.name)}</b><p>${esc(c.toys.map(toyName).join(' + '))}</p></div>${btn('combo','Edit','edit','',id)}</div>`).join('')||'<div class="empty">No combinations yet. Create one, then select its name from the port list.</div>'}</div>`;
 }
 function editCombo(id){
  const c=p.combos[id];
- dialog('Mono combination',input('cname','Name',c?.name)+`<div class="list">${entries().filter(k=>toys[k]&&engine.width(k)===1).map(k=>`<div class="row">${check('toy'+k,toyName(k),c?.toys?.map(String).includes(k))}</div>`).join('')}</div>`+end('applyCombo','Save',id?btn('deleteCombo','Delete','','danger',id):''));
+ dialog('Combination',input('cname','Name',c?.name)+`<div class="list">${entries().filter(k=>toys[k]).map(k=>`<div class="row">${check('toy'+k,toyName(k),c?.toys?.map(String).includes(k))}${badge(k)}</div>`).join('')}</div>`+end('applyCombo','Save',id?btn('deleteCombo','Delete','','danger',id):''));
  modal.dataset.combo=id;
 }
 function templatePage(){
@@ -420,6 +420,10 @@ async function action(a,v){
   const name=value('cname'),ids=[...modal.querySelectorAll('input:checked')].map(x=>Number(x.id.slice(3)));
   if(!name||/[",\r\n]/.test(name)||ids.length<2)throw Error('Enter a name without commas or quotes and select at least two toys.');
   if(entries().some(id=>id!==k&&toyName(id).toLowerCase()===name.toLowerCase()))throw Error('Choose a unique name.');
+  const width=engine.width(ids[0]);
+  if(ids.some(id=>engine.width(id)!==width))throw Error('Select only mono toys or only RGB and MX toys.');
+  if(modal.dataset.combo&&engine.width(k,p)!==width&&p.devices.some(d=>Object.values(d.assignments).includes(+k)))
+   throw Error('Clear the assigned ports before changing the combination width.');
   p.combos[k]={combo:+k,name,toys:ids};commit();break;
  }
  case 'deleteCombo':

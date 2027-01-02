@@ -66,7 +66,9 @@ async function wait(fn){
  A.deepEqual(proposed,{...original,rules:{...original.rules,14:'S73'}});
  click('close');
  console.log('PASS generator source, history, rule trace, single-rule export and private edit isolation');
- click('nav','community');click('newGame');
+ click('nav','community');
+ A(one('a[href$="/database/tables/king-kong-le.json"]'));
+ click('newGame');
  one('#gName').value='Lab Test';one('#gRom').value='foo_500';one('#gAlias').value='foo_501';
  click('draftGame');click('addRecord');
  one('#rule').value='1';one('#expression').value='L25 Blink';click('applyRule');

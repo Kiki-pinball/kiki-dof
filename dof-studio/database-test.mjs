@@ -22,6 +22,51 @@ for (const t of catalog.tables) {
 }
 console.log('PASS offline page, history, ROM ordering and alias outputs');
 
+// The named editions use manual numbers. A legacy emulator may renumber coils.
+const mappings=new TextDecoder().decode(files.get('tablemappings.xml'));
+for(const record of db.records.filter(r=>r.rules)){
+  assert.ok(mappings.includes('<RomName>'+record.rom+'</RomName>'));
+  assert.ok(values.has(record.rom));
+}
+assert.equal(catalog.rules[1859][8],'S48');
+assert.equal(catalog.rules[registry(db).stableId('john-wick-le')][8],'S3');
+
+// RGB and addressable toys share one three-port span, including on unlit rows.
+const device = {controller_id:1, name:db.devices[1][0], outputs:db.devices[1][1], assignments:{1:1001,4:8}};
+const lighting = {...cabinet,devices:[device],combos:{1001:{name:'Back lighting',toys:[25,83]}},
+  variables:{...cabinet.variables,no_feedback:true,alpha_rgb_channel:'70',alpha_rgb_mx_channel:'90'}};
+const mixedFiles = await engine.generate(lighting);
+for (const [name,bytes] of mixedFiles) {
+  if (!name.endsWith('.ini')) continue;
+  const rows=new TextDecoder().decode(bytes).split('\r\n');
+  const row=rows.find(line=>line.startsWith('kkong_le,'));
+  const [,combined,flipper,...extra]=row.split(',');
+  assert.match(combined,/^ON #06241190 /);
+  assert.match(combined,/W67 LWhite 120/);
+  assert.match(combined,/L171\|L176 LGold .*\/L171\|L176 CGold F150$/);
+  assert.equal(flipper,name.includes('nofeedback')?'0':'S3|S8');
+  assert.deepEqual(extra,[]);
+  assert.ok(rows.includes(row.replace('kkong_le,','kiki_king_kong_le-1.03.0,')));
+}
+const combo=(members,assignment=device.assignments)=>({...lighting,devices:[{...device,assignments:assignment}],
+  combos:{1001:{name:'Test',toys:members}}});
+assert.deepEqual(engine.validate(combo([25,26])),[]);
+assert.deepEqual(engine.validate(combo([76,83])),[]);
+assert.match(engine.validate(combo([8,25]))[0],/mono/);
+assert.match(engine.validate(combo([25,26],{1:1001,3:9}))[0],/overlaps/);
+assert.match(engine.validate(combo([76,83],{[device.outputs-1]:1001}))[0],/out of range/);
+const lights=combo([25,26]);
+const expression=changes=>engine.expression(lights,208,1001,false,changes);
+assert.equal(expression({25:'',26:''}),'0,0,0');
+assert.equal(expression({25:'S3 Red',26:''}),'S3 CRed');
+assert.equal(expression({25:'@rgbsimple@ L1|L2|L3',26:'@rgbsimple@ L4|L5|L6'}),'L4/L1,L5/L2,L6/L3');
+assert.throws(()=>expression({25:'S3 Red',26:'@rgbsimple@ L4|L5|L6'}),/split channels/);
+console.log('PASS RGB and MX combinations, dimming, no-feedback, channel routing and overlap checks');
+
+const relayBoard={controller_id:41,name:db.devices[41][0],outputs:db.devices[41][1],assignments:{7:18,8:17}};
+const relays=await engine.generate({...cabinet,devices:[relayBoard]});
+assert.match(new TextDecoder().decode(relays.get('directoutputconfig41.ini')), /\r\njw_le,0,0,0,0,0,0,S6,S5\r\n/);
+
 // A board's number determines its file even if the user starts with board 2.
 const pair = [1,2].map(id => ({
   controller_id:id, name:db.devices[id][0], outputs:db.devices[id][1],
@@ -44,8 +89,9 @@ if (process.argv.includes('--reference')) {
     'DirectOutputShapes.png':'910ae86ec2eedbf72b40051ca1980b0f39cca2c639c8aa619fb3b4d95c6534b2',
     'DirectOutputShapes.xml':'af486eae26b8e69a002ff3f28db20d7cb40a9242119199984adf1cfdd7a51ecb'
   };
-  assert.equal(files.size,Object.keys(expected).length);
-  for (const [name,bytes] of files) {
+  const reference=await createEngine(db).generate(cabinet);
+  assert.equal(reference.size,Object.keys(expected).length);
+  for (const [name,bytes] of reference) {
     assert.equal(createHash('sha256').update(bytes).digest('hex'),expected[name],name);
   }
   console.log('PASS r5606 LedWiz reference files');

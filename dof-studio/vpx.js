@@ -105,14 +105,17 @@ const vpxReader=(()=>{
     const length=v.getUint32(at+8,true);
     check(length>0&&length<=4*MiB&&at+12+length<=data.length&&(size===4||size===8+length),
      'The script is empty, incomplete or larger than 4 MiB.');
-    const bytes=data.subarray(at+12,at+12+length);
-    check(!bytes.some(b=>b<9||b>13&&b<32),'The script is not readable plain text.');
-    try{return new TextDecoder('utf-8',{fatal:true}).decode(bytes)}
-    catch{return new TextDecoder('windows-1252').decode(bytes)}
+    return decodeScript(data.subarray(at+12,at+12+length));
    }
    at+=4+size;
   }
   throw Error('No embedded script found. External scripts are not read.');
+ }
+
+ function decodeScript(bytes){
+  check(!bytes.some(b=>b<9||b>13&&b<32),'The script is not readable plain text.');
+  try{return new TextDecoder('utf-8',{fatal:true}).decode(bytes)}
+  catch{return new TextDecoder('windows-1252').decode(bytes)}
  }
 
  // Mask quoted strings before splitting statements or looking for function names.
@@ -141,7 +144,7 @@ const vpxReader=(()=>{
   result.push(s.slice(start).trim());return result;
  }
  function analyze(script){
-  const calls=[],games=new Set(),notes=new Set();
+  const calls=[],games=new Set(),notes=new Set(),profiles=new Map();
   let proc='',pending='',start=0;
   const lines=script.split(/\r\n?|\n/);
   check(lines.length<=250000,'Too many script lines for this reader.');
@@ -161,9 +164,14 @@ const vpxReader=(()=>{
     if(/^\s*End\s+(Sub|Function|Property)\b/i.test(part)){proc='';continue}
     if(/\b(?:ExecuteGlobal|Execute|Eval|GetTextFile)\b/i.test(part))notes.add('Dynamic code or external scripts referenced. Their contents were not analyzed.');
     const game=/^(?:Const\s+)?cGameName\s*=\s*"([\w.-]+)"$/i.exec(original);
-    const kiki=/^(?:Call\s+)?LoadKiki\s*\(?\s*"([\w./-]+)"\s*\)?$/i.exec(original);
+    const constant=/^(?:(?:Public|Private)\s+)?Const\s+(\w+)\s*=\s*"([\w.-]+\/[\w./-]+)"$/i.exec(original);
+    if(!proc&&constant)profiles.set(constant[1].toLowerCase(),constant[2]);
+    const kiki=/^(?:Call\s+)?LoadKiki\s*\(?\s*(?:"([\w./-]+)"|(\w+))\s*\)?$/i.exec(original);
     if(game)games.add(game[1]);
-    if(kiki)games.add('kiki_'+kiki[1].replaceAll('/','-').toLowerCase());
+    if(kiki){
+     const profile=kiki[1]||profiles.get(kiki[2].toLowerCase());
+     if(profile)games.add('kiki_'+profile.replaceAll('/','-').toLowerCase());
+    }
     const pattern=/\b(SoundFXDOFALT|SoundFXDOF|KikiDOF|DOFALT|DOF|B2SSetData)\b/ig;
     let match,n=0;
     while((match=pattern.exec(part))){
@@ -184,6 +192,11 @@ const vpxReader=(()=>{
   if(pending)notes.add('The last continuation is incomplete.');
   return {games:[...games],calls,notes:[...notes]};
  }
- return {analyze,read:async file=>analyze(extract(await gameData(file)))};
+ async function read(file){
+  if(!/\.vbs$/i.test(file.name))return analyze(extract(await gameData(file)));
+  check(file.size>0&&file.size<=4*MiB,'Choose a nonempty script up to 4 MiB.');
+  return analyze(decodeScript(new Uint8Array(await file.arrayBuffer())));
+ }
+ return {analyze,read};
 })();
 if(typeof module!=='undefined')module.exports=vpxReader;

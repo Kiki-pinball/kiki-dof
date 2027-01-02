@@ -7,7 +7,7 @@ function createEngine(db) {
     tables.set(String(t.id),t);
     for(const r of [t.rom,...t.aliases])roms.set(r,String(t.id));
   }
-  const width=id=>toys[id]?.[1].startsWith('RGB')?3:1;
+  const width=(id,p)=>toys[p?.combos?.[id]?.toys?.[0]??id]?.[1].startsWith('RGB')?3:1;
   const label=(p,id)=>toys[id]?.[0]||p.combos?.[id]?.name||('Unknown toy '+id);
   const file=(id,muted=false)=>'directoutputconfig'+(+id===1?'':id)+(muted?'.nofeedback':'')+'.ini';
   const cr='\r\n';
@@ -22,16 +22,16 @@ function createEngine(db) {
       let last=0;
       for(const [port,k] of Object.entries(d.assignments)){
         count++;
-        if(!Number.isInteger(+port)||+port<=last||+port+width(k)-1>d.outputs)
+        if(!Number.isInteger(+port)||+port<=last||+port+width(k,p)-1>d.outputs)
           errors.push(d.name+' • Port '+port+' overlaps another assignment or is out of range.');
         if(k==65||(!toys[k]&&!p.combos?.[k]))errors.push(d.name+' • Resolve port '+port+' before generating.');
-        last=+port+width(k)-1;
+        last=+port+width(k,p)-1;
       }
     }
     if(!count)errors.push('Assign at least one port.');
     for(const [k,c] of Object.entries(p.combos||{})){
-      if(!/^[1-9]\d*$/.test(k)||toys[k]||!c.name||/[",\r\n]/.test(c.name)||!c.toys.length||c.toys.some(x=>!toys[x]||width(x)>1||x==65))
-        errors.push('Only named mono combinations are supported. Check '+c.name+'.');
+      if(!/^[1-9]\d*$/.test(k)||toys[k]||!c.name||/[",\r\n]/.test(c.name)||!Array.isArray(c.toys)||!c.toys.length||c.toys.some(x=>!toys[x]||width(x)!==width(k,p)||x==65))
+        errors.push('Use a named combination of either mono or three-channel toys. Check '+c.name+'.');
     }
     for(const n of ['fan','shaker'])if(+v[n+'_min']>+v[n+'_max'])errors.push('Check '+n+' minimum and maximum.');
     for(const [k,x] of Object.entries(db.defaults)){
@@ -110,7 +110,18 @@ function createEngine(db) {
   function expression(p,id,k,muted,changes){
     k=String(k);
     const combo=p.combos?.[k];
-    if(combo)return combo.toys.slice().reverse().map(t=>expression(p,id,t,muted,changes)).filter(x=>x!=='0').join('/')||'0';
+    if(combo){
+      const parts=combo.toys.slice().reverse().map(t=>expression(p,id,t,muted,changes));
+      if(width(k,p)===1)return parts.filter(x=>x!=='0').join('/')||'0';
+      // A color expression consumes three outputs. Explicit RGB channels occupy three fields.
+      const active=parts.filter(x=>x&&x!=='0'&&x!=='0,0,0');
+      if(!active.length)return '0,0,0';
+      if(!active.some(x=>x.includes(',')))return active.join('/');
+      const channels=active.map(x=>x.split(','));
+      if(channels.some(row=>row.length!==3))
+        throw Error(combo.name+' uses both split channels and color rules for '+tables.get(String(id)).rom+'. Use one RGB format for this game.');
+      return [0,1,2].map(i=>channels.map(row=>row[i]).filter(x=>x!=='0').join('/')||'0').join(',');
+    }
     const rgb=width(k)===3, v=p.variables;
     const raw=(changes[k]??rules[id][k]??'');
     const edited=tables.get(String(id))?.community||Object.hasOwn(changes,k)&&raw!==(rules[id][k]??'');
@@ -153,7 +164,7 @@ function createEngine(db) {
     for(const [port,k] of Object.entries(d.assignments)){
       while(next<+port){ports.push(null);next++}
       labels[port-1]=label(p,k);
-      ports.push(k);next=+port+width(k);
+      ports.push(k);next=+port+width(k,p);
     }
     const lines=[base+'# "Rom",'+Array.from(labels,x=>'"'+(x||'')+'"').join(',')];
     const computed=new Map();

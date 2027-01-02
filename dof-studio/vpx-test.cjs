@@ -60,6 +60,12 @@ const script=[
   ['SoundFXDOF',103,'DOFOff',7],['B2SSetData',44,'1',9],['DOF',105,null,10],['DOF',null,null,13]]);
  assert(expected.calls.every(c=>c.procedure==='Left_Hit'));
  assert.match(expected.notes[0],/Dynamic/);
+ const constant=reader.analyze('Const TableProfileId = "FOO_FIGHTERS_PRO/1.06.0"\nLoadKiki tableProfileID');
+ assert.deepEqual(constant.games,['kiki_foo_fighters_pro-1.06.0']);
+ assert.deepEqual(reader.analyze('x = "GAME/1.0"\nLoadKiki x').games,[]);
+ const sidecar=Object.assign(new Blob(['LoadKiki "AEROSMITH_PRO/1.16.0"']),{name:'Aerosmith.VBS'});
+ assert.deepEqual((await reader.read(sidecar)).games,['kiki_aerosmith_pro-1.16.0']);
+ await assert.rejects(reader.read({name:'big.vbs',size:4*1024*1024+1}),/4 MiB/);
  const branches=reader.analyze('If hit Then DOF 10, DOFOn Else DOF 10, DOFOff');
  assert.deepEqual(branches.calls.map(c=>c.state),['DOFOn','DOFOff']);
  assert.match(reader.analyze('Controller.B2SSetData lampId, active').calls[0].status,/dynamic/);
@@ -81,7 +87,7 @@ const script=[
  await w.eval(doc.scripts[1].textContent);
  one('[data-a="explore"]').click();one('[data-a="vpx"]').click();
  const file=Object.assign(table(script),{name:'demo.vpx'});
- Object.defineProperty(one('#vpxFile'),'files',{value:[file]});
+ const files=[file];Object.defineProperty(one('#vpxFile'),'files',{value:files});
  await one('#vpxFile').onchange();
  assert.match(one('#vpxReport').textContent,/7 call sites · 4 to review/);
  assert(!one('#vpxReport img'));assert(!one('#vpxReport script'));
@@ -89,6 +95,11 @@ const script=[
  const text=await report.text();
  assert.match(text,/Line 4 · Left_Hit/);assert.match(text,/E102 · DOFOn/);
  assert.match(text,/Unresolved \/ dynamic/);assert.match(text,/Indirect B2S/);
+ files[0]=sidecar;await one('#vpxFile').onchange();
+ const match=one('#vpxReport [data-a="table"]');
+ assert.match(match.textContent,/aero_pro/);match.click();
+ assert.match(one('#modal').textContent,/kiki_aerosmith_pro-1\.16\.0/);
+ assert.equal(one('#base').textContent,'L2');
  assert.equal(w.localStorage.length,0);w.close();
  console.log('PASS synthetic VPX streams, dynamic and literal calls, comments, safe text report and malformed tables');
 })().catch(e=>{console.error(e);process.exitCode=1});

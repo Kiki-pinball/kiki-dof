@@ -29,7 +29,7 @@
   },
   {
     "file": "sainsmart.jpeg",
-    "ids": [40],
+    "ids": [40, 41],
     "label": "SainSmart USB relay",
     "maker": "SainSmart",
     "aliases": "Cleveland Software Design CSD starter kit",

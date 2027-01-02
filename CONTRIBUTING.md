@@ -8,9 +8,17 @@ For a numbered game, open **Table JSON** and download the file. Replace the matc
 
 ## Add a game
 
+Choose a stable, lowercase game and edition ID. Keep the filename stable too. It identifies the game in saved projects. Use the same ID across emulators only when the signal numbers and behavior match. A code revision with the same wiring needs an alias. A different coil map needs separate rules.
+
+For example, [John Wick LE](database/tables/john-wick-le.json) uses `jw_le` with flippers on `S3` and `S4`. The existing [jw_102h](database/tables/1859.json) uses `S48` and `S46`. Aliasing those two would route feedback incorrectly. Check the controller's actual game ID, including namespace and version. [VPX DOF](https://github.com/vpinball/vpinball/blob/master/plugins/dof/DOFPlugin.cpp) looks for an exact `namespace_key` entry before falling back to the bare key.
+
+Use factory driver (`S`), switch (`W`), lamp (`L`) and GI (`G`) numbers. Reserve `E` for events the table actually sends. Avoid driving one effect from both a coil and its scripted copy. Check the active script, including a same-name VBS override, and verify numbers against each edition's manual. Include the tested IDs and describe any untested effects in your contribution.
+
 1. Select **Games → New game**. Enter the title, primary ROM or game ID and any aliases. Use a unique lowercase filename with letters, digits and internal hyphens.
 2. Choose a toy and save a rule. For example, `L3 Blue` uses lamp 3 to control a blue light. Check the actual signal number for the table.
 3. Open **Contribute → Review JSON** for the game. Save the file under [database/tables](database/tables/). See [the example game](examples/orbit-lab.json). For changes to an existing named game, keep its filename.
+
+Submit the named JSON file to this repository for review. The build discovers it automatically, checks for duplicate identifiers, adds each alias to generated INIs and links the source from **Contribute**. Include a link in the README for a new SPIKE 2 game. A local draft stays in the project until the file is contributed. The public editor receives accepted definitions on its next deployment. Existing local game records take priority over conflicting published entries in that project.
 
 A wiring layout uses **Contribute → Create wiring profile** and [database/profiles](database/profiles/). A [profile](examples/bench-lights.json) contains controller IDs and port assignments. Keep personal projects, cabinet exports and generated files out of the change.
 
@@ -32,4 +40,4 @@ The original numbered records use the Config Tool IDs. [order.json](database/ord
 
 The original editor and generated INI sometimes used different expressions. Each entry in [outputs](database/outputs/) stores the source rule and its generated forms. The build uses these forms only while the source matches. Cabinet overrides and templates are applied in [engine.js](dof-studio/engine.js). Toy 65 supplies table variables. The original two comma-containing expressions in table 1806 are retained.
 
-For a comparison with the original LedWiz export, run `node dof-studio/database-test.mjs --reference` after building. This checks the extracted INI, mapping XML and both shape files against the original hashes. Intentional changes to the database can change those hashes.
+For a comparison with the original LedWiz export, run `node dof-studio/database-test.mjs --reference` after building. This checks the extracted INI, mapping XML and both shape files against the original hashes. The reference comparison covers the numbered baseline. The normal test run also checks named records and aliases.

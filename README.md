@@ -2,6 +2,23 @@
 
 Edit DirectOutput rules, map cabinet ports and generate configuration files. By default the editor keeps cabinet settings in the browser. The connected build offers a separate Kiki IC workspace.
 
+## Shared SPIKE 2 definitions
+
+These games use the signal numbers in the machine manual. Any emulator that sends the same signals can use the primary ID. DOF Studio generates the same rules for each supported Kiki firmware alias. These are community IDs, with no claim of official PinMAME registration.
+
+| Game definition | Primary ID |
+| --- | --- |
+| [Aerosmith Pro](database/tables/aerosmith-pro.json) | `aero_pro` |
+| [Dungeons & Dragons LE](database/tables/dungeons-and-dragons-le.json) | `dnd_le` |
+| [Foo Fighters Pro](database/tables/foo-fighters-pro.json) | `ff_pro` |
+| [John Wick LE](database/tables/john-wick-le.json) | `jw_le` |
+| [Jurassic Park LE](database/tables/jurassic-park-le.json) | `jpark_le` |
+| [King Kong LE](database/tables/king-kong-le.json) | `kkong_le` |
+| [The Munsters Pro](database/tables/munsters-pro.json) | `munsters_pro` |
+| [Venom Pro](database/tables/venom-pro.json) | `venom_pro` |
+
+Flippers, slingshots, shaker, target hits and lights follow machine events. Colors, matrix patterns and the assignment of mechanisms to cabinet positions are editable choices. Check them on your cabinet. To [add a definition](CONTRIBUTING.md#add-a-game), contribute one JSON file. **Contribute** links each published record to its source.
+
 ## Run locally
 
 Use Node.js 22 or newer. From the repository root, run `node dof-studio/build.mjs` and open `dist/index.html`. The same file runs offline or on a static web server. No package installation or account is needed to build it.
@@ -34,17 +51,23 @@ Under **My connections**, choose **Add a connection** for a board already in the
 
 Use **Save files** to download your project. **Full editor** opens the complete workspace in dark mode by default. Choose **Light mode** or **Dark mode** in the header. This preference stays in your browser.
 
+## Combine outputs
+
+In **Full editor** open **Combinations**, choose **New combination** and select the effects. Assign its name in **Port assignments**. Mono combinations use one port. RGB and addressable MX effects can share a three-port span. Choose its first port. For example, combine PF Back Flashers MX with PF Back Effects MX on the back matrix. Matrix effects require compatible hardware.
+
+Each effect retains its own brightness settings. A game with no active RGB members emits three zeroes. Three explicit channel rules can combine channel by channel. If another member uses a single color expression for that game, change the conflicting rule or assign separate outputs before generating.
+
 ## Connect a VPX game
 
-Select **Browse games → Inspect a VPX table** or use the same button in **Games** in the full editor. Choose a local `.vpx` file. Expand a group to see the handler, line, statement, event and state, or choose **Save text report**. The first 100 entries per group appear on screen. The report includes all matches, with each statement shortened to 320 characters.
+Select **Browse games → Inspect a VPX table** or use the same button in **Games** in the full editor. Choose the active `.vbs` file when one overrides the table, or the `.vpx` file otherwise. Select a matching game to inspect its rules. Expand a group to see the handler, line, statement, event and state, or choose **Save text report**. The first 100 entries per group appear on screen. The report includes all matches, with each statement shortened to 320 characters.
 
-The reader follows the compound file directory to `GameStg/GameData` and reads the embedded [VPX script record](https://github.com/vpinball/vpinball/blob/master/src/parts/pintable.cpp). It reads plain text only and never runs or saves the table. It looks for `DOF`, `DOFALT`, `KikiDOF`, `SoundFXDOF` and `SoundFXDOFALT`. It lists `B2SSetData` separately as indirect. Literal calls suggest possible events. The reader cannot establish which paths run, resolve variables, infer custom helper behavior or see ROM events and external scripts. Unsupported containers, protected or missing scripts and oversized streams may be unreadable. Limits include 16 MiB of GameData and 4 MiB of script.
+The reader follows the compound file directory to `GameStg/GameData` and reads the embedded [VPX script record](https://github.com/vpinball/vpinball/blob/master/src/parts/pintable.cpp). It reads plain text only and never runs or saves the table. It looks for `DOF`, `DOFALT`, `KikiDOF`, `SoundFXDOF` and `SoundFXDOFALT`. It lists `B2SSetData` separately as indirect. Literal calls suggest possible events. The reader cannot establish which paths run, resolve variables, infer custom helper behavior or see live ROM events and other files. It recognizes quoted LoadKiki profiles and simple profile constants declared before use. Unsupported containers, protected or missing scripts and oversized streams may be unreadable. Limits include 16 MiB of GameData and 4 MiB of script.
 
 Choose **Browse games** and search for the game ID. **How VPX connects** shows which IDs share rules. For example, Flipper Left is toy 8 in the catalog. The AC/DC rule for `acd_170` uses coil `S15`, while Medieval Madness uses `S48`. Both use the same cabinet port you assigned to toy 8.
 
 Use **Add a game** for a missing ID or **Add an effect** for an existing game. Paste a literal `cGameName` assignment or a `LoadKiki` line to identify a game. The guide accepts one signal for an unused single-channel effect. Use the full editor for RGB or more complex rules.
 
-For example, `LoadKiki "MYGAME_LE/1.15.0"` selects `kiki_mygame_le-1.15.0`. Kiki forwards machine signals automatically. For custom left slingshot feedback, first check the existing hit handler. If it already calls `KikiDOF 103, DOFPulse`, map Slingshot Left to `E103`. Otherwise verify the number is free and add the call once in that handler if needed. The guide reads pasted text and saves local rules. It never runs code or changes the VPX file. Keep Kiki rows local.
+For example, `LoadKiki "MYGAME_LE/1.15.0"` selects `kiki_mygame_le-1.15.0`. Kiki forwards machine signals automatically. For custom left slingshot feedback, first check the existing hit handler. If it already calls `KikiDOF 103, DOFPulse`, map Slingshot Left to `E103`. Otherwise verify the number is free and add the call once in that handler if needed. The guide reads pasted text and saves local rules. It never runs code or changes the VPX file. For shared definitions, use a stable game ID and add each compatible Kiki ID as an alias.
 
 ## Bring an existing setup
 

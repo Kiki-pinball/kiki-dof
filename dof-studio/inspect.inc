@@ -39,9 +39,9 @@ function inspectTable(t,source){
   const draft={...p,overrides},changes=engine.effective(draft,id);
   const routes=[];
   for(const d of p.devices)for(const [port,toy] of Object.entries(d.assignments)){
-   if(String(toy)!==k)continue;
-   const last=Number(port)+engine.width(k)-1;
-   routes.push(d.name+' · '+(last==port?'port '+port:'ports '+port+'–'+last));
+   if(String(toy)!==k&&!p.combos[toy]?.toys.some(member=>String(member)===k))continue;
+   const last=Number(port)+engine.width(toy,p)-1;
+   routes.push(d.name+' · '+(last==port?'port '+port:'ports '+port+'–'+last)+(String(toy)===k?'':' via '+toyName(toy)));
   }
   el('route').textContent=k==='65'?'Table variables':routes.join(', ')||'No direct port assigned';
   const result=k==='65'?(unchanged?db.normalized[id]?.[k]??raw:raw):

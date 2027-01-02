@@ -107,7 +107,7 @@ async function load(files,accept=true){
  const hints={
   1:/LedWiz number/,2:/LedWiz number/,8:/firmware/,11:/PinOne configuration/,
   19:/PAC Drive/,20:/PacLED64/,27:/Ultimate I\/O/,30:/Cabinet\.xml/,31:/Cabinet\.xml/,
-  40:/relay 4/,51:/Pinscape Config Tool/,70:/7–9/,80:/PinControl 1/,85:/PinControl 2/,
+  40:/relay 4/,41:/relay 4/,51:/Pinscape Config Tool/,70:/7–9/,80:/PinControl 1/,85:/PinControl 2/,
   90:/Dude’s Cab/,100:/universe/,120:/GPIO/
  };
  for(const [id,[,outputs]] of Object.entries(require('../database/catalog.json').devices)){
@@ -167,7 +167,15 @@ async function load(files,accept=true){
  Object.assign(freshWindow,{Response,Blob,TextEncoder,TextDecoder,DecompressionStream,structuredClone,scrollTo(){}});
  freshWindow.HTMLDialogElement.prototype.close=function(){this.open=false};
  freshWindow.localStorage.setItem('kiki-dof.editor-theme',w.localStorage.getItem('kiki-dof.editor-theme'));
+ const oldGame={format:'dof-game-1',name:'My Kong',slug:'my-kong',rom:'kiki_king_kong_le-1.03.0',aliases:[],rules:{8:'E101'}};
+ freshWindow.localStorage.setItem('kiki-dof.project.1',JSON.stringify({...project(),records:[oldGame]}));
  await freshWindow.eval(freshWindow.document.scripts[1].textContent);
+ freshWindow.document.querySelector('[data-v="games"]').click();
+ const search=freshWindow.document.querySelector('#lookup');
+ search.value=oldGame.rom;search.dispatchEvent(new freshWindow.Event('input'));
+ A.match(freshWindow.document.querySelector('#matches').textContent,/My Kong/);
+ search.value='kiki_king_kong_le-1.01.0';search.dispatchEvent(new freshWindow.Event('input'));
+ A.match(freshWindow.document.querySelector('#matches').textContent,/kkong_le/);
  A.equal(freshWindow.document.documentElement.dataset.theme,'light');
  A.equal(freshWindow.document.getElementById('themeToggle').textContent,'Dark mode');
  reopened.window.close();
@@ -183,6 +191,14 @@ async function load(files,accept=true){
  A.equal(project().overrides[208][39],'E128');
  click('nav','combos');click('combo');input('#cname','Buttons');one('#toy1').click();one('#toy2').click();click('applyCombo');
  A.equal(project().combos[1001].name,'Buttons');
+ click('combo');input('#cname','Back lighting');one('#toy25').click();one('#toy83').click();
+ one('#toy1').click();click('applyCombo');await wait(()=>one('#msg').textContent.includes('mono'));
+ one('#toy1').click();click('applyCombo');
+ A.deepEqual(project().combos[1002].toys.sort((a,b)=>a-b),[25,83]);
+ click('nav','ports');click('assign',5);click('choose',1002);
+ A.match(one('tbody tr:nth-child(7)').textContent,/RGB.*Port 5/);
+ click('page',1);click('assign',32);A(one('[data-a="choose"][data-v="1002"]').disabled);click('close');
+ click('page',-1);click('assign',5);click('choose',0);
  click('nav','templates');click('template');click('applyTemplate');A.equal(project().templates.length,1);
  click('nav','variables');one('#no_feedback').click();input('#shaker_max','25','change');
  A.equal(project().variables.shaker_max,25);
@@ -293,6 +309,9 @@ async function load(files,accept=true){
  back();back();click('guide','addGame');
  input('#gameId','Const cGameName = "acd_168"');click('guide','identify');
  A(one('[data-v="openGame"]'));back();
+ input('#gameId','LoadKiki "KING_KONG_LE/1.03.0"');click('guide','identify');
+ click('guide','openGame');A.match(one('#paths').textContent,/kkong_le.*LoadKiki/);
+ back();click('guide','addGame');
  input('#gameTitle','Local Kiki test');input('#gameId','LoadKiki "MYGAME_LE/1.15.0"');
  click('guide','identify');input('#lookup','slingshot left');click('guide','item0');
  input('#trigger','KikiDOF n, DOFPulse');click('guide','reviewEffect');await wait(()=>one('#stepError').textContent);

@@ -1,6 +1,16 @@
 const checks=registry(base);
 const {stableId}=checks;
-function records(project){return [...base.records,...(project.records||[])]}
+function records(project){
+ const local=project.records||[];
+ if(!local.length)return base.records;
+ // A previously saved draft can become a published game between visits.
+ // Keep the local rules and stable IDs without claiming the same ROM twice.
+ const ids=new Set(local.filter(r=>r.rules).flatMap(r=>[r.rom,...r.aliases]).map(id=>id.toLowerCase()));
+ const published=base.records.filter(r=>!local.some(x=>x.format===r.format&&
+  (x.slug===r.slug||x.name.toLowerCase()===r.name.toLowerCase()))&&!(r.rules&&ids.has(r.rom.toLowerCase())));
+ return [...published.map(r=>r.aliases?.some(a=>ids.has(a.toLowerCase()))?
+  {...r,aliases:r.aliases.filter(a=>!ids.has(a.toLowerCase()))}:r),...local];
+}
 function rebuild(project){
  db=checks.materialize(records(project));
  tables=db.tables;engine=createEngine(db);
@@ -15,7 +25,9 @@ function community(){
  ['Additional games','Wiring profiles'].map((title,i)=>'<section class="panel"><div class="row"><h2>'+title+'</h2></div>'+list.map((r,j)=>{
   if(!!r.rules!==!i)return '';
   const id=stableId(r.slug);
-  return '<div class="row"><div><b>'+esc(r.name)+'</b><p>'+esc(r.rom||r.controllers.length+' controllers')+' · '+esc(r.slug)+'.json</p></div><div class="flex">'+(i?btn('loadWiring','Use profile','','',j):btn('table','Edit rules','edit','',id))+btn('share','Review JSON','export','',j)+'</div></div>';
+  const file=esc(r.slug)+'.json';
+  const source=base.records.some(x=>x.format===r.format&&x.slug===r.slug)&&!p.records?.includes(r)?'<a target="_blank" rel="noreferrer" href="https://github.com/Kiki-pinball/kiki-dof/blob/main/database/'+(i?'profiles':'tables')+'/'+file+'">'+file+'</a>':file;
+  return '<div class="row"><div><b>'+esc(r.name)+'</b><p>'+esc(r.rom||r.controllers.length+' controllers')+' · '+source+'</p></div><div class="flex">'+(i?btn('loadWiring','Use profile','','',j):btn('table','Edit rules','edit','',id))+btn('share','Review JSON','export','',j)+'</div></div>';
  }).join('')+'</section>').join('')+
  '<p>After reviewing a game, save its rules in the editor and return here to export it. Drafts and edits stay in your project.</p>';
 }
