@@ -52,3 +52,33 @@ const real=dofPatcher(db);
 const incomplete=await real.prepare([labeled('"PF Back Flashers MX"')]);
 assert.throws(()=>real.apply(incomplete),/Missing variable/);
 console.log('PASS byte-preserving patch, ZIP, no-feedback, alias variables, combo validation, repeat apply and inverse edits');
+
+const layout={name:'Matrix',controller_id:1,outputs:db.devices[1][1],assignments:{1:1001,4:114,7:96,10:33}};
+const project={devices:[layout],variables:{...db.defaults,alpha_rgb_mx_channel:'90'},mx:[],
+ combos:{1001:{name:'Matrix',toys:[76,82,83]}},templates:[],overrides:{}};
+const {createEngine}=await import('./engine.js');
+const registry=(await import('./records.js')).default;
+const full=createEngine(registry(db).materialize());
+const generated=full.render(project,layout);
+const inputs=[
+ {name:'cab.json',bytes:Buffer.from(JSON.stringify({type:'cabinet',...project}))},
+ {name:'DirectOutputShapes.xml',bytes:Buffer.from(db.assets['DirectOutputShapes.xml'],'base64')},
+ {...file,bytes:Buffer.from(generated.slice(0,generated.indexOf('\r\n',generated.indexOf('# "Rom"')))+'\r\nnew_rom,S1\r\n')}
+];
+const matrix=await real.prepare(inputs);
+const output=real.apply(matrix).get(file.name);
+const written=indexDofIni(output.bytes);
+for(const record of real.games)for(const id of [record.rom,...record.aliases]){
+ assert.equal(written.rows.get(id).line,indexDofIni(Buffer.from(generated)).rows.get(id).line);
+}
+assert.equal(written.rows.get('new_rom').line,'new_rom,S1');
+assert.equal(real.apply(await real.prepare([...inputs.slice(0,2),{...file,bytes:output.bytes}])).size,0);
+console.log('PASS independent RGB/MX cabinet layout, shape dependencies and parity with full output');
+
+import {patchBundle} from './patch-bundle.mjs';
+import vm from 'node:vm';
+const code=patchBundle().split('<script>')[1].split('</script>')[0];
+const bundled=vm.runInNewContext(code+'\ndofPatcher(patchCatalog)',{TextDecoder,TextEncoder,Uint8Array});
+const nativeOutput=bundled.apply(await bundled.prepare(inputs)).get(file.name);
+assert.deepEqual(Buffer.from(nativeOutput.bytes),Buffer.from(output.bytes));
+console.log('PASS bundled Gadget and website produce byte-identical cabinet patches');
